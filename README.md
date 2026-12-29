@@ -1,6 +1,6 @@
 # Context Index
 
-Context Index is intended to describe who does the work and where evidence applies. It will make this knowledge independently usable by software researchers and practitioners, with the distinctions needed to interpret and compare it.
+Context Index describes who is represented, which conditions were documented and what remains unknown. The 1.0.0 candidate includes [full records](knowledge/context.json), [executable knowledge](knowledge/knowledge.json), [reference cases](knowledge/cases.json) and [offline instructions](docs/release.md). Publication and current trust require a separate external decision.
 
 ## Development status
 
@@ -56,9 +56,7 @@ Versioned classification publishers, occupational surveys, scope documents and o
 
 ## Evidence and methodology
 
-Future work should identify authoritative primary sources for each kind of claim, inspect exact editions and relevant passages, and record provenance, scope, conditions and reuse restrictions. Claims need stable identities and revisions, explicit evidence and independent verification; preserve conflicting evidence and distinguish unknown, untested and inapplicable from negative results. Explain discovery methods, coverage, exclusions and remaining gaps without implying completeness. Publish reproducible versioned outputs with immutable references and qualification evidence only when applicable gates have been satisfied.
-
-The [index policy](https://github.com/software-commons/.github/blob/main/docs/INDEX_POLICY.md), [index repository standard](https://github.com/software-commons/.github/blob/main/docs/standards/INDEX_REPOSITORY_STANDARD.md), and [evidence standard](https://github.com/software-commons/.github/blob/main/docs/standards/EVIDENCE_STANDARD.md) govern future work. SCES adoption is required before substantive research. This charter does not claim those controls have already been implemented or passed.
+Use the [admission and screening register](research/closure.md), [operation register](docs/interpretation.md), [selection](sces/publication.json) and [candidate ledger](qualification/candidate.json) together. See [governance](docs/governance.md) for policy revisions. A successful build does not authorize a release.
 
 ## Relationship to Software Atlas
 

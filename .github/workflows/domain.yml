@@ -56,3 +56,11 @@ jobs:
           done
           diff -r first second
           python -I -B index/tools/offline.py first/package > replay.json
+      - name: Reproduce the selected product and receipts
+        run: |
+          python -B index/tools/product.py selected-a
+          python -B index/tools/product.py selected-b
+          diff -r selected-a selected-b
+          diff -r selected-a index/knowledge
+          python -B index/tools/audit_product.py
+          python -I -B index/tools/client.py index/knowledge > example.json
