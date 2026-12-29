@@ -1,0 +1,20 @@
+# CI-01 evidence inventory
+
+Read registry/coverage/current.json for the current admission snapshot. The 2026-12-29 initial intake contains 156 selected identities from 158 examined revisions. Two earlier cohort revisions failed independent review and remain inspectable. Dataset selection is separate. No inference of global completeness is supported.
+
+| Area | Initial admitted material and boundary | Reproduction or challenge |
+| --- | --- | --- |
+| C1 | 19 detailed 2010 and 21 detailed 2018 group 15 codes plus two one-hop endpoints. 38 O*NET 30.0 profiles. | Match the 2019 O*NET-SOC crosswalk to Occupation Data and select exact-code rows from Task Statements and Skills. 770 task rows across 36 profiles, 2,170 rating rows across 31. Missing rows do not establish absent skills. |
+| C2 | 2017 NAICS 511 and 2022 NAICS 513 each have seven detailed codes in scope. Three boundary codes expose the Internet publishing split. 35 employment bands plus the employer frame. | Compare the Census manual in both directions and the 2017 CBP list. Use both standard and detailed SUSB tables. Test different meanings of code 04. |
+| C3 | Eleven geographic, language and time records, including US, CA, NY, ACS and federal scope. | Census geographic API unavailable in discovery. Summary levels 010 and 040 are restricted to the cited Population Estimates program. Home language does not establish locale. Work location need not equal enterprise address. |
+| C4 | Eight original or revised accessibility descriptions plus two laboratory or field protocols. | Initial hardware citations truncated an exception and the end of the F/J distinction. Research extended the ranges through lines 5900 and 6024 of the cited notice. Fresh review covered all 19 place and federal records. Check the conditional correction separately. |
+| C5 | Two study recruitment frames with explicit restrictions. | Rempel practice screening differs from the test configuration. Cai everyday use is not a daily minimum. Review the retained first revisions and the corrected second revisions. |
+| C6 | 29 SOC and 15 NAICS directional links. | SOC forward and reverse group 15 scans have 28 rows each, with 27 shared pairs. The union includes 43-9011 and 13-1082. The NAICS 519130 boundary includes 516210 and 519290. Merge flags count only in-slice inputs. |
+
+## Interpretation limits
+
+The US occupational profiles carry analyst skill observations and publisher task descriptions, not a registry of intended outcomes. A study participant is a role. Their occupation and personal skill are unknown unless supplied separately. An organization can conduct a testing function without employing everyone under one occupation. A reported skill level is distinct from an explicit eligibility requirement. Keep IM and LV scales separate. Exclude low precision and irrelevant values from decisions (28 suppression flags, 96 irrelevance flags, two shared). Never infer a person's abilities, language, location, health, employment or status.
+
+The edition source for correspondence is the BLS 2018 manual, PDF pages 230 and 252, and the Census 2022 manual, PDF pages 618–619 and 630–632. Direct downloads on the primary hosts returned 403. The web reader provided the original PDFs, and separate executions inspected the same pages. Publisher mirrors supplied the employment size and CBP files. Do not count reverse tables, dependent editions or repeated captures as independent corroboration. Classification links report directional candidate sets. A one-to-one link alone cannot establish exact equivalence.
+
+The research cutoff limits the source editions. First-hand inspections occurred on 2026-12-29. Reopen the named sources by their locators and check retained byte digests where available. Review claims, conditions and limitations alongside each binding. Recheck by 2027-06-28 UTC or earlier upon any listed trigger. Scientific review of these records does not constitute approval of a package. Discovery remains open for additional study protocols.

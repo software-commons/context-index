@@ -1,0 +1,61 @@
+{
+  "type": "object",
+  "properties": {
+    "cutoff": {
+      "type": "string",
+      "minLength": 1
+    },
+    "snapshot": {
+      "type": "string",
+      "minLength": 1
+    },
+    "counts": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "admitted": {
+      "type": "integer"
+    },
+    "registeredRevisions": {
+      "type": "integer"
+    },
+    "failedRevisions": {
+      "type": "integer"
+    },
+    "selection": {
+      "type": "string",
+      "minLength": 1
+    },
+    "method": {
+      "type": "string",
+      "minLength": 1
+    },
+    "frame": {
+      "type": "object"
+    },
+    "limits": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "required": [
+    "cutoff",
+    "snapshot",
+    "counts",
+    "admitted",
+    "registeredRevisions",
+    "failedRevisions",
+    "selection",
+    "method",
+    "frame",
+    "limits"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}
