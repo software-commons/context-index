@@ -38,6 +38,14 @@ jobs:
           python -I -m pip install -r standard/tools/sces/requirements.txt setuptools==80.9.0 wheel==0.45.1
           python -I -m pip install --no-index --no-build-isolation --no-deps ./reader
           python -I -c "from commons_engine import VERSION; assert VERSION == '1.1.1'"
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          repository: software-commons/.github
+          ref: ab26f278422772f2d9e5d4dd016407d14372a710
+          path: baseline
+          persist-credentials: false
+      - name: Validate admissions against pinned evidence
+        run: python -B index/tools/registry.py baseline
       - name: Synthetic regression and reproducibility only
         run: |
           python -B -m unittest discover -s index/tests -v
