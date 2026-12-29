@@ -46,11 +46,30 @@ def build(folder):
     doc, raw = project(rows, ledger, ["method"], "0.1.0")
     (package / "knowledge.json").write_bytes(encode(doc))
     (package / "registry.json").write_bytes(raw)
-    (folder / "cases.json").write_bytes(encode(cases(doc)))
+    (folder / "cases.json").write_bytes(encode(cases()))
     return rows, doc
 
 
-def cases(doc):
+def expected_record(key):
+    """Lookup oracle specified separately from the input builder and projection."""
+    label, edition, code, edges = {
+        A: ("Old operators", "old", "X1", [("successor", B), ("successor", C)]),
+        B: ("Desk operators", "new", "X1", []),
+        C: ("Field operators", "new", "X2", [("parent", B)]),
+        D: ("Contested", "new", "X3", []),
+    }[key]
+    facts = dict(owner="test", scheme="jobs", edition=edition, code=code, kind="population",
+                 mapping="split" if key == A else "unmapped", active=True, device="keyboard",
+                 setting="field" if key == C else "lab", experience="experienced",
+                 geography="test-zone", assistive=None if key == B else "switch",
+                 basis="enterprise/headcount/test-year", minimum=10, maximum=50,
+                 frame="test-roster", low=10, high=20, start=100, end=200)
+    return dict(id=key, label=label, aliases=[code, f"test/jobs/{edition}/{code}"], evidence=[key],
+                links=[dict(relation=rel, id=target, evidence=[key]) for rel, target in edges],
+                facts={k: dict(value=v, evidence=[key]) for k, v in facts.items()})
+
+
+def cases():
     out = []
     categories = ("positive", "negative", "boundary", "conflict")
 
@@ -62,8 +81,8 @@ def cases(doc):
             out.append(dict(operation=name, case=category, inputs=inputs,
                             expect=dict(status=status, value=expected)))
 
-    rows = {r["id"]: r for r in doc["records"]}
-    four("lookup", [(dict(id=q), rows[k]) for q, k in [(A, A), (B, B), ("test/jobs/new/X2", C), (D, D)]])
+    four("lookup", [(dict(id=q), expected_record(k))
+                    for q, k in [(A, A), (B, B), ("test/jobs/new/X2", C), (D, D)]])
     four("search", [(dict(query=q), ids) for q, ids in
                     [("field", [C]), ("absent", []), ("X1", [B, A]), ("Contested", [D])]])
     four("ancestors", [(dict(id=k), ids) for k, ids in [(C, [B]), (B, []), (A, []), (D, [])]])

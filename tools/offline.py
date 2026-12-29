@@ -4,16 +4,36 @@ import sys
 from commons_engine import Engine, parse
 
 
+def usable(result, record):
+    """A lookup preserves history even when a population cannot be reused."""
+    ledger = result["trace"][0]["evidence"]
+    refs = set(record["evidence"])
+    for fact in record["facts"].values():
+        refs.update(fact["evidence"])
+    return (record["facts"]["active"]["value"] is True
+            and all(ledger[ref]["status"] in {"supported", "provisional"} for ref in refs))
+
+
 def demonstrate(path):
     engine, files = Engine.open_product(path)
     rich = parse(files["registry.json"])
     report = {}
     for edition in ("old", "new"):
         result = engine.run("lookup", id=f"test/jobs/{edition}/X1")
-        key = result["value"]["id"]
+        record = result["value"]
+        key = record["id"]
+        if not usable(result, record):
+            report[edition] = {"withheld": key, "status": result["status"], "trace": result["trace"]}
+            continue
         row = rich[key]
         scope = row["values"]
+        if (row["id"] != key or row["label"] != record["label"]
+                or row["mapping"] != record["facts"]["mapping"]["value"]
+                or any(scope.get(name) != fact["value"] for name, fact in record["facts"].items()
+                       if name not in {"mapping", "kind"})):
+            raise ValueError("inconsistent projection and registry")
         report[edition] = {
+            "status": result["status"], "trace": result["trace"],
             "workflow": {"population": key, "label": row["label"]},
             "workload": {k: scope[k] for k in ("basis", "minimum", "maximum")},
             "observation": {k: scope[k] for k in ("frame", "low", "high", "geography")},

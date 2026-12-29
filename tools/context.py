@@ -87,12 +87,15 @@ def load_registry(root, schema, selected):
         if selected.get(row["claim"]) != digest(encode(row)):
             raise ValueError("unselected or changed binding")
         rows[key] = row
+    if not rows or {row["claim"] for row in rows.values()} != set(selected):
+        raise ValueError("empty registry or missing selected binding")
     return rows
 
 
 def project(rows, evidence, rule_refs, edition):
     dependency_order({k: r['successors'] for k, r in rows.items()})
     records = []
+    scoped_codes = set()
     for key, row in sorted(rows.items()):
         if row["id"] != key or row["mapping"] not in RELATIONS:
             raise ValueError("inconsistent identity or mapping")
@@ -115,7 +118,17 @@ def project(rows, evidence, rule_refs, edition):
         if row.get("parent"):
             links.append(dict(relation="parent", id=row["parent"], evidence=refs))
         values = row["values"]
-        alias = "/".join(values[k] for k in ("owner", "scheme", "edition", "code"))
+        parts = [values[k] for k in ("owner", "scheme", "edition", "code")]
+        if any("/" in part or not part.strip() for part in parts):
+            raise ValueError("invalid scoped code component")
+        alias = "/".join(parts)
+        if alias.casefold() in scoped_codes:
+            raise ValueError("duplicate scoped code")
+        scoped_codes.add(alias.casefold())
+        if row.get("parent"):
+            parent = rows.get(row["parent"])
+            if not parent or any(parent["values"][k] != values[k] for k in ("owner", "scheme", "edition")):
+                raise ValueError("parent outside classification edition")
         aliases = sorted(set(row["aliases"] + [alias, values["code"]]))
         records.append(dict(id=key, label=row["label"], aliases=aliases, facts=facts,
                             links=links, evidence=refs))

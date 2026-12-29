@@ -99,6 +99,41 @@ class ContextTests(unittest.TestCase):
         with self.assertRaises(DataError):
             Engine.open(self.root / "package")
 
+    def test_missing_selected_row(self):
+        selected = {k: digest(encode(v)) for k, v in self.rows.items()}
+        registry = self.root / "entities"
+        (registry / D[:2] / (D + ".json")).rename(self.root / "omitted")
+        with self.assertRaisesRegex(ValueError, "missing selected"):
+            load_registry(registry, ROOT / "schemas/domain/entity.json", selected)
+
+    def test_scoped_codes(self):
+        for change in [dict(code="x1"), dict(owner="test/jobs"), dict(edition="old")]:
+            saved = deepcopy(self.rows[C])
+            self.rows[C]["values"].update(change)
+            with self.assertRaises(ValueError):
+                self.rebuild()
+            self.rows[C] = saved
+
+    def test_offline_withholding(self):
+        package = self.root / "package"
+        for state in ("withdrawn", "refuted", "conflicting", "insufficient", "unknown", "inapplicable"):
+            self.doc["evidence"][A]["status"] = state
+            (package / "knowledge.json").write_bytes(encode(self.doc))
+            demo = demonstrate(package)
+            self.assertEqual(demo["old"]["withheld"], A)
+            self.assertNotIn("workflow", demo["old"])
+            self.assertEqual(demo["new"]["workflow"]["population"], B)
+        self.doc["evidence"][A]["status"] = "provisional"
+        self.doc["records"][0]["facts"]["active"]["value"] = False
+        (package / "knowledge.json").write_bytes(encode(self.doc))
+        self.assertEqual(demonstrate(package)["old"]["withheld"], A)
+
+    def test_inconsistent_projection(self):
+        self.doc["records"][0]["facts"]["minimum"]["value"] = 15
+        (self.root / "package/knowledge.json").write_bytes(encode(self.doc))
+        with self.assertRaisesRegex(ValueError, "inconsistent projection"):
+            demonstrate(self.root / "package")
+
     def test_revision(self):
         before = encode(self.rows[C])
         self.rows[A]["aliases"].append(self.rows[A]["label"])
