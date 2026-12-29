@@ -4,7 +4,13 @@ Context Index is intended to describe who does the work and where evidence appli
 
 ## Development status
 
-This repository is in preparation for development. The descriptions and examples below describe intended scope; they do not assert that a dataset, implementation, research result, qualification process, or release exists.
+Development includes a [synthetic offline implementation](docs/fixtures.md) and [research plan](research/brief.md). No qualified dataset, license grant or publication is available. Ruleset 30766626 requires a reviewed PR, strict GitHub Actions evidence and domain checks, and prevents deletion and force pushes to main. Protected adoption and independent approval remain necessary before research.
+
+### Data layout and maintenance
+
+Reserve registry/candidates/ for stable candidate IDs and dispositions. Each registry/entities/xx/ID.json holds one opaque lowercase 32-hex-digit identity, where xx is the first two digits. Allocate independently of names and codes. See schemas/domain/entity.json for the fixture profile. Require a label, kind, owner, scheme, edition, code, active state, aliases, directional mapping and evidence binding. Canonical admission additionally requires qualified field and relationship revisions, rights and independent review. Preserve prior labels as aliases, allocate new identities for splits or merges, retain retired IDs and derive reverse links from forward edges. Never overwrite historical releases.
+
+Keep dated snapshots and current.json under registry/coverage/. Record methods in research/, evidence under sces/ and release selections separately from discovery. Generated views and offline packages are derived from frozen records. Add a compatible row or rule by issuing new immutable editions and replaying prior and new cases. Tests use isolated temporary directories. No synthetic inputs belong in the canonical registry.
 
 ## Purpose
 

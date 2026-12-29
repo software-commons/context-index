@@ -14,8 +14,36 @@ jobs:
     steps:
       - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
         with:
+          path: index
           persist-credentials: false
       - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405
         with:
           python-version: '3.12'
-      - run: python -I -B tools/validate.py
+      - run: python -I -B index/tools/validate.py
+
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          repository: software-commons/.github
+          ref: 2db0a594e7dbc50c62659c9e306e9c2e3c48a0da
+          path: standard
+          persist-credentials: false
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          repository: software-commons/commons-engine
+          ref: a86b40ced8a6c064b47033a14bcfcbd16f16a35f
+          path: reader
+          persist-credentials: false
+      - name: Install pinned fixture verifier
+        run: |
+          python -I -m pip install -r standard/tools/sces/requirements.txt setuptools==80.9.0 wheel==0.45.1
+          python -I -m pip install --no-index --no-build-isolation --no-deps ./reader
+          python -I -c "from commons_engine import VERSION; assert VERSION == '1.1.1'"
+      - name: Synthetic regression and reproducibility only
+        run: |
+          python -B -m unittest discover -s index/tests -v
+          for dir in first second; do
+            python -B index/tools/fixture.py "$dir"
+            python -I -B standard/tools/qualification/knowledge.py "$dir/package" "$dir/cases.json" --fixture
+          done
+          diff -r first second
+          python -I -B index/tools/offline.py first/package > replay.json
