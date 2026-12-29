@@ -25,9 +25,30 @@ def validate():
         raise ValueError("inconsistent adoption pins")
     if "sces/** -text" not in (ROOT / ".gitattributes").read_text().splitlines():
         raise ValueError("missing evidence byte preservation")
-    if (ROOT / "sces/publication.json").exists():
-        raise ValueError("install and require the pinned production knowledge caller before selection")
-    print("Adoption checks passed. No production qualification.")
+    from hashlib import sha256
+    selection = json.loads((ROOT / "sces/publication.json").read_bytes())
+    if selection["release"] != "context-v1-0-0":
+        raise ValueError("Reassess release and workflow pins")
+    report = ROOT / "sces/releases/context-v1-0-0/qualification.json"
+    pin = sha256(report.read_bytes()).hexdigest()
+    knowledge = (ROOT / ".github/workflows/knowledge-ci.yml").read_text()
+    if knowledge != f"""name: Actionable knowledge
+on:
+  pull_request:
+  merge_group:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  qualification:
+    uses: software-commons/.github/.github/workflows/knowledge.yml@{STANDARD}
+    with:
+      standard: {STANDARD}
+      report-sha256: {pin}
+""":
+        raise ValueError("Wrong production caller or report pin")
+    print("Production adoption pins match. Evidence and interpretation gates run separately.")
 
 
 if __name__ == "__main__":
