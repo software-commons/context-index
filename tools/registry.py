@@ -50,6 +50,19 @@ def audit(root, policy):
             or report["failedRevisions"] != sum(d["verification"] == "review-failed"
                                                  for d in evidence.dispositions.values())):
         raise ValueError("Coverage counts differ")
+    leads = {}
+    for path in (root / "registry/candidates/discovery").glob("*.json"):
+        lead = read(path)
+        number = lead["row"]
+        ids = lead["identities"]
+        if (path.stem != lead["id"] or number in leads or not set(ids) <= admitted
+                or bool(ids) != (lead["disposition"] == "admitted")
+                or (ids and sorted(rows[x]["kind"] for x in ids) != ["access", "cohort"])):
+            raise ValueError("Invalid screening disposition")
+        leads[number] = lead["disposition"]
+    frame = report["frame"]["literature"]
+    if set(leads) != set(range(frame["occurrences"])) or Counter(leads.values()) != frame["decisions"]:
+        raise ValueError("Unreconciled literature frame")
     snapshot = coverage / "snapshots" / (report["snapshot"] + ".json")
     if snapshot.parent != coverage / "snapshots" or snapshot.read_bytes() != encode(report):
         raise ValueError("Missing or stale coverage snapshot")
