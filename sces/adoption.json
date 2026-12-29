@@ -1,0 +1,113 @@
+{
+  "policy": "SCES-1.0",
+  "policy_sha256": "14da3f31f697ab828d4a4560f060dbe511861020db54bea7bc531e20ea0855ce",
+  "repository": "software-commons/context-index",
+  "mode": "index",
+  "predicates": {
+    "classification": {
+      "scope_dimensions": [
+        "owner",
+        "scheme",
+        "edition",
+        "code"
+      ],
+      "categories": [
+        "documented",
+        "historical"
+      ],
+      "targeted_review": true
+    },
+    "crosswalk": {
+      "scope_dimensions": [
+        "owner",
+        "scheme",
+        "edition",
+        "destination-edition",
+        "code"
+      ],
+      "categories": [
+        "historical",
+        "documented",
+        "derived"
+      ],
+      "targeted_review": true
+    },
+    "work-requirement": {
+      "scope_dimensions": [
+        "edition",
+        "population",
+        "function"
+      ],
+      "categories": [
+        "documented",
+        "reported"
+      ],
+      "targeted_review": true
+    },
+    "organization": {
+      "scope_dimensions": [
+        "edition",
+        "unit",
+        "period",
+        "basis"
+      ],
+      "categories": [
+        "documented",
+        "normative"
+      ],
+      "targeted_review": true
+    },
+    "place-time": {
+      "scope_dimensions": [
+        "edition",
+        "territory",
+        "period"
+      ],
+      "categories": [
+        "documented",
+        "normative"
+      ],
+      "targeted_review": true
+    },
+    "access": {
+      "scope_dimensions": [
+        "edition",
+        "population",
+        "setting"
+      ],
+      "categories": [
+        "documented",
+        "reported",
+        "observed"
+      ],
+      "targeted_review": true
+    },
+    "cohort": {
+      "scope_dimensions": [
+        "edition",
+        "universe",
+        "frame"
+      ],
+      "categories": [
+        "documented",
+        "reported",
+        "derived"
+      ],
+      "targeted_review": true
+    },
+    "applicability": {
+      "scope_dimensions": [
+        "edition",
+        "population",
+        "setting",
+        "period"
+      ],
+      "categories": [
+        "documented",
+        "normative",
+        "derived"
+      ],
+      "targeted_review": true
+    }
+  }
+}
