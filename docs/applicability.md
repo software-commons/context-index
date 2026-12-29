@@ -42,6 +42,8 @@ assert flags["results"]["naive"]["condition"] == "contradicted"
 assert flags["results"]["naive"]["role"] == "description"
 ```
 
+To compare the separate ability screen, pass {"natural-elite-or-similar-touch": {"amount": 40, "unit": "wpm"}} as the study-0 checklist input. It cannot resolve the configuration-a-net-10min practice score. An answer to one test supplies no answer to the other.
+
 Use protocol traversal to evaluate the paired setting separately. Missing device evidence does not disable a separately documented screen. The legacy conditions interface supplies missing cohort dimensions explicitly. Use checklist for all named facts, including separate injury sites. Use either the combined report or individual sites. Never silently merge inconsistent testimony. The site-screen clause tests the site route. The exclusions clause tests the combined report. A decisive result can coexist with missing fields. Retain that gap and any unresolved reader status. Direct engine calls require all typed arguments. Partial reports go through checklist or conditions.
 
 ## Family boundaries
