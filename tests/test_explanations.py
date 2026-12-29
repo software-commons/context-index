@@ -194,3 +194,41 @@ class Explanations(unittest.TestCase):
             self.assertTrue(set(link["manual"]) <= refs(answer["manual_evidence"]).keys())
             for result in answer["results"].values():
                 self.assertEqual(result["claim_sha256"], binding["digest"])
+
+    def test_internal_keys_are_not_publisher_codes(self):
+        inputs = {"code": dict(owner="BLS", scheme="SOC", edition="2018", code="15-2011")}
+        for uid, record in read("knowledge/context.json").items():
+            answer = conditions(self.reader, uid, inputs)["code"]
+            data = record["data"]
+            if "code" in data:
+                self.assertEqual(answer["expected"], {k: data[k] for k in inputs["code"]})
+                self.assertEqual(answer["role"], "description")
+            else:
+                self.assertIsNone(answer["expected"])
+                self.assertEqual(answer["role"], "unsupported")
+                self.assertEqual(answer["condition"], "unresolved")
+                self.assertNotIn(data["key"], answer["reason"])
+
+    def test_profile_dispositions(self):
+        counts = {"available": 0, "withheld": 0}
+        for uid, record in read("knowledge/context.json").items():
+            data = record["data"]
+            if data["kind"] != "profile":
+                continue
+
+            def ask(item):
+                return conditions(self.reader, uid, {"profile-item": {"item": item}})["profile-item"]
+
+            missing = ask("bogus")
+            self.assertEqual(missing["condition"], "unresolved")
+            self.assertIsNone(missing["expected"])
+            self.assertNotIn("disposition", missing)
+            for item in data["skills"]:
+                blocked = item["Not Relevant"] == "Y" or item["Recommend Suppress"] == "Y"
+                state = "withheld" if blocked else "available"
+                result = ask(item["Scale ID"] + "/" + item["Element ID"])
+                self.assertEqual(result["disposition"], state)
+                self.assertIn("disposition is " + state, result["reason"])
+                self.assertEqual(result["condition"], "contradicted" if blocked else "matched")
+                counts[state] += 1
+        self.assertEqual(counts, {"available": 2048, "withheld": 122})

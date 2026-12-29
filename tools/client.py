@@ -204,13 +204,15 @@ def conditions(reader, identity, scenario):
             refs = {k: v["status"] for part in trace for k, v in part["evidence"].items()}
             if fact["value"] is not None and all(refs.get(k) == "supported" for k in fact["evidence"]):
                 result.update(expected=fact["value"], role="description", sources=fact["evidence"])
-        elif name == "code" and row["facts"]["code"]["value"] is not None:
+        elif name == "code" and all(row["facts"][k]["value"] is not None for k in required):
             result.update(expected={k: row["facts"][k]["value"] for k in required}, role="description")
         elif name == "field-code" and supplied.get("field") in plan.get("codes", {}):
             result.update(expected=dict(field=supplied["field"], value=plan["codes"][supplied["field"]],
                                         edition=row["facts"]["edition"]["value"]), role="description")
         elif name == "profile-item" and row["facts"]["kind"]["value"] == "profile":
-            result.update(expected="available for description", role="description")
+            for state in ("available", "withheld"):
+                if supplied.get("item") in row["facts"][state]["value"]:
+                    result.update(expected={"available": True}, role="description", disposition=state)
         if absent:
             result.update(_missing(trace, absent))
         else:
@@ -221,7 +223,10 @@ def conditions(reader, identity, scenario):
                 date(int(day[:4]), int(day[4:6]), int(day[6:]))
             answer = reader.run(name, id=key, **supplied)
             result.update(_result(answer, answer["explanation"]))
-        if result["expected"] is not None:
+        if "disposition" in result:
+            result["reason"] = (f"Availability check for supplied item {supplied['item']}. "
+                                f"Recorded disposition is {result['disposition']}.")
+        elif result["expected"] is not None:
             label = "Described" if result["role"] == "description" else "Expected for comparison"
             result["reason"] = (f"{label} {result.get('term', name)} {json.dumps(result['expected'], sort_keys=True)}. "
                                 f"Supplied {json.dumps(supplied, sort_keys=True)}. " + result["reason"])
