@@ -2,7 +2,18 @@
 
 Use this edition for evaluation and historical comparison. No publication authorization accompanies these files. A true predicate is only a scoped result. Preserve unresolved conditions and the approval state returned by the interpreter.
 
-## Changes from the first candidate
+## Third candidate · explainable client
+
+This package supersedes both prior candidates for evaluation. It retains the RC2 knowledge, cases, interpreter and frozen evidence. The client, comparison receipts, tests and audit register changed. Use the new archive and ledger digests together with two fresh external decisions. Neither earlier decision applies. No tag, release or current authority accompanies RC3.
+
+| Historical package | Protected main | Archive SHA-256 |
+| --- | --- | --- |
+| RC1 | 26641f2ff43fe06e61caebd76c37579cd1c7be25 | 5749c62021c2333e0604035129bde7721dd708146358ecea5590a19d2d0c52f5 |
+| RC2 | c0cf10b88934ce7ae521cc0b6ff15c16bce94ee9 | 60e322889c2a44ea3e014a987029dddca0e3b0b77d882a53ce429c5f5bb4a7fe |
+
+Keep each historical archive, ledger and external decisions together. For the current client, inspect comparison and discovery in the demonstration output. Run tests/test_explanations.py via unittest discovery with the reviewed reader installed. See the [audit register](../research/functional-audit.md) for the scientific disposition and comparison paths.
+
+## RC2 changes from the first candidate
 
 The evidence remains unchanged. This candidate introduces projection schema and rules 1.1.0. Retain the first archive for historical replay only. Obtain new external decisions. A sufficient exclusion is decisive even with another answer missing. The client exposes both successor candidates.
 

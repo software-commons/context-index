@@ -16,9 +16,9 @@ def _validated(reader, identity):
         raise ValueError("Unavailable lookup")
     uid = row["id"]
     facts = row["facts"]
-    live = facts["active"]["value"] is True and all(
-        ref["status"] == "supported" for part in answer["trace"]
-        for key, ref in part["evidence"].items() if key == uid)
+    support = {ref["status"] for part in answer["trace"]
+               for key, ref in part["evidence"].items() if key == uid}
+    live = facts["active"]["value"] is True and support == {"supported"}
     raw = facts["plan"]["value"]
     return row, (parse(raw.encode()) if live and raw else {}), answer["trace"], live
 
@@ -39,57 +39,109 @@ def _missing(evidence, gaps, reason=None):
                 reason=reason or "Missing " + ", ".join(sorted(gaps)))
 
 
+def _definitions(plan):
+    """Describe comparisons without interpreting caller input."""
+    terms = {}
+    observed = set(plan.get("observed", []))
+
+    def define(term):
+        if term in terms:
+            return terms[term]
+        if term in plan["groups"]:
+            logic, left, right = plan["groups"][term]
+            expected = dict(logic=logic, terms=[left, right])
+            children = [define(k) for k in (left, right)]
+            if any(c["role"] == "description" for c in children):
+                observed.add(term)
+        elif term in plan["measures"]:
+            expected = plan["measures"][term]
+        else:
+            expected = term in plan["yes"]
+        role = "description" if term in observed else "condition"
+        terms[term] = dict(expected=expected, role=role)
+        return terms[term]
+
+    for term in sorted(set(plan["yes"] + plan["no"]) | plan["measures"].keys() | plan["groups"].keys()):
+        define(term)
+    return terms
+
+
+def _explain(term, definition, value, result):
+    expected = definition["expected"]
+    label = "Described" if definition["role"] == "description" else "Expected for comparison"
+    if isinstance(expected, bool):
+        target = "present" if expected else "absent"
+        actual = {True: "yes", False: "no", None: "unknown"}[value]
+    else:
+        upper = expected["high"]
+        target = f"at least {expected['low']}" if upper is None else f"{expected['low']} through {upper} inclusive"
+        target += " " + expected["unit"]
+        actual = "unknown" if value is None else f"{value['amount']} {value['unit']}"
+    reason = f"{label} {term} {target}. Supplied answer was {actual}."
+    if value is None:
+        reason += " Missing input."
+    elif result["condition"] == "unresolved":
+        if isinstance(expected, dict) and value["unit"] != expected["unit"]:
+            reason += " Incompatible unit."
+        elif isinstance(expected, dict) and value["amount"] in expected["uncertain"]:
+            reason += " Disputed threshold."
+        else:
+            reason += " No supported comparison."
+    result.update(definition, supplied=value, reason=reason)
+
+
+def _manual(reader, row, evidence, plan):
+    # Shared caveats can refer to either half of a study. Gate them on both.
+    for link in row["links"]:
+        if link["relation"] in ("protocol", "population"):
+            _, _, partner, live = _validated(reader, link["id"])
+            return (plan["manual"] if live else None), evidence + partner
+    return plan["manual"], evidence
+
+
 def checklist(reader, identity, scenario):
     """Boolean terms take bool. Measurements take {amount: int, unit: str}. Missing means unknown."""
     row, plan, evidence, live = _validated(reader, identity)
     if not live or not plan:
         return dict(id=row["id"], state="unavailable", results={}, evidence=evidence)
+    definitions = _definitions(plan)
     terms = set(plan["yes"] + plan["no"]) | set(plan["measures"])
     if not isinstance(scenario, dict) or scenario.keys() - terms:
         raise ValueError("Unrecognized or derived term for this record")
     results = {}
-    observed = set(plan.get("observed", []))
-
-    def evaluate(term):
-        if term in results:
-            return results[term]
+    for term, definition in definitions.items():
         value = scenario.get(term)
         if term in plan["groups"]:
             logic, first, second = plan["groups"][term]
-            a, b = evaluate(first), evaluate(second)
-            if first in observed or second in observed:
-                observed.add(term)
+            a, b = results[first], results[second]
             answer = reader.run("clause", id=row["id"], term=term, left=a["condition"], right=b["condition"])
-            result = _result(answer, f"{logic} of {first}, {second}", set(a["missing"] + b["missing"]))
-            result["components"] = {first: a["condition"], second: b["condition"]}
-            result["reason"] = f"{logic} of {first} ({a['condition']}) and {second} ({b['condition']})"
-        elif value is None:
-            result = _missing(evidence, [term])
-        elif term in plan["measures"]:
-            bounds = plan["measures"][term]
-            if not isinstance(value, dict) or set(value) != {"unit", "amount"}:
-                raise ValueError("Expected explicit amount and unit")
-            answer = reader.run("measure", id=row["id"], term=term, **value)
-            result = _result(answer, f"{term} in {bounds['unit']} with inclusive limits "
-                             f"{bounds['low']} to {bounds['high'] if bounds['high'] is not None else 'open'}")
-            if value["unit"] != bounds["unit"]:
-                result["reason"] = "Incompatible unit. Expected " + bounds["unit"]
-            elif value["amount"] in bounds["uncertain"]:
-                result["reason"] = "Disputed threshold. See the recorded limitation."
+            components = {first: a["condition"], second: b["condition"]}
+            result = _result(answer, answer["explanation"], set(a["missing"] + b["missing"]))
+            result.update(definition, components=components, supplied=None)
+            result["reason"] = (f"Compare {logic} of {first}, {second}. Derived from "
+                                f"{first} ({a['condition']}) and {second} ({b['condition']}).")
         else:
-            answer = reader.run("attribute", id=row["id"], term=term, present=value)
-            result = _result(answer, term + (" present" if term in plan["yes"] else " absent"))
-        result["role"] = "description" if term in observed else "condition"
+            if value is None:
+                result = _missing(evidence, [term])
+            elif term in plan["measures"]:
+                if (not isinstance(value, dict) or set(value) != {"unit", "amount"}
+                        or type(value["amount"]) is not int or not isinstance(value["unit"], str)):
+                    raise ValueError("Expected integer amount and explicit unit")
+                value = dict(value)
+                result = _result(reader.run("measure", id=row["id"], term=term, **value), "")
+            else:
+                if type(value) is not bool:
+                    raise ValueError("Expected a boolean property")
+                result = _result(reader.run("attribute", id=row["id"], term=term, present=value), "")
+            _explain(term, definition, value, result)
+        result["claim_sha256"] = plan["claim_sha256"]
         results[term] = result
-        return result
-
-    for term in sorted(terms | set(plan["groups"])):
-        evaluate(term)
     known = {results[k]["condition"] for k in plan.get("consistent", [])} - {"unresolved"}
     if len(known) > 1:
         raise ValueError("Conflicting aggregate and component evidence")
-    return dict(id=row["id"], state="dimensions-only", results=results, manual=plan["manual"],
-                protocol=plan.get("pair"), evidence=evidence)
+    manual, manual_evidence = _manual(reader, row, evidence, plan)
+    return dict(id=row["id"], state="dimensions-only", results=results, manual=manual,
+                manual_evidence=manual_evidence, protocol=plan.get("pair"), evidence=evidence)
 
 
 def conditions(reader, identity, scenario):
@@ -113,32 +165,73 @@ def conditions(reader, identity, scenario):
             if value is not None and type(value) is not {"string": str, "integer": int, "boolean": bool}[required[k]]:
                 raise ValueError(f"Invalid {name}.{k}")
         absent = sorted(k for k in required if supplied.get(k) is None)
+        result = dict(expected=None, supplied=dict(supplied), role="unsupported")
+        results[name] = result
         if not live:
-            results[name] = _missing(trace, absent, "Inactive or unsupported record")
+            result.update(_missing(trace, absent, "Inactive or unsupported record"))
             continue
-        if name == "exclusions" and absent and plan.get("legacy", {}).get(name):
+        if plan:
+            result["claim_sha256"] = plan["claim_sha256"]
+        legacy = plan.get("legacy", {})
+        if name == "exclusions" and legacy.get(name):
             _, first, second = plan["groups"][name]
             screen = checklist(reader, key, {first: supplied.get("injury"), second: supplied.get("difficulty")})
-            results[name] = screen["results"][name]
-            results[name]["missing"] = absent
+            details = screen["results"]
+            result.update(details[name], missing=absent, supplied=dict(supplied),
+                          operands={"injury": details[first], "difficulty": details[second]})
+            if not absent:
+                # Retain the original operation receipt for complete requests.
+                direct = _result(reader.run(name, id=key, **supplied), result["reason"])
+                if direct["condition"] != result["condition"]:
+                    raise ValueError("Inconsistent exclusion rule")
+                result.update(direct)
             continue
-        if absent:
-            results[name] = _missing(trace, absent)
-            continue
-        if name == "effective":
-            day = str(supplied["day"])
-            if len(day) != 8 or not day.isdecimal():
-                raise ValueError("Expected YYYYMMDD")
-            date(int(day[:4]), int(day[4:6]), int(day[6:]))
-        answer = reader.run(name, id=key, **supplied)
-        reason = answer["explanation"]
-        if name in ("days", "speed", "effective") and name in plan.get("legacy", {}):
-            term = plan["legacy"][name]
-            bound = plan["measures"][term]
-            reason = f"{term} requires at least {bound['low']} {bound['unit']}."
+        term = supplied.get("term")
+        if name in ("speed", "days", "effective"):
+            term = legacy.get(name)
+        if name in ("speed", "days", "exclusions") and name not in legacy and plan:
+            result["checklist"] = _definitions(plan)
+        if name in ("attribute", "measure", "clause", "speed", "days", "effective") and plan:
+            definition = _definitions(plan).get(term)
+            if definition:
+                target = definition["expected"]
+                kind = ("attribute" if isinstance(target, bool) else
+                        "clause" if "logic" in target else "measure")
+                if name == kind or name in ("speed", "days", "effective"):
+                    result.update(definition, term=term)
         elif name in ("setting", "device", "assistive", "geography"):
-            reason = f"Compare {name} with {row['facts'][name]['value']}."
-        results[name] = _result(answer, reason)
+            fact = row["facts"][name]
+            refs = {k: v["status"] for part in trace for k, v in part["evidence"].items()}
+            if fact["value"] is not None and all(refs.get(k) == "supported" for k in fact["evidence"]):
+                result.update(expected=fact["value"], role="description", sources=fact["evidence"])
+        elif name == "code" and all(row["facts"][k]["value"] is not None for k in required):
+            result.update(expected={k: row["facts"][k]["value"] for k in required}, role="description")
+        elif name == "field-code" and supplied.get("field") in plan.get("codes", {}):
+            result.update(expected=dict(field=supplied["field"], value=plan["codes"][supplied["field"]],
+                                        edition=row["facts"]["edition"]["value"]), role="description")
+        elif name == "profile-item" and row["facts"]["kind"]["value"] == "profile":
+            for state in ("available", "withheld"):
+                if supplied.get("item") in row["facts"][state]["value"]:
+                    result.update(expected={"available": True}, role="description", disposition=state)
+        if absent:
+            result.update(_missing(trace, absent))
+        else:
+            if name == "effective":
+                day = str(supplied["day"])
+                if len(day) != 8 or not day.isdecimal():
+                    raise ValueError("Expected YYYYMMDD")
+                date(int(day[:4]), int(day[4:6]), int(day[6:]))
+            answer = reader.run(name, id=key, **supplied)
+            result.update(_result(answer, answer["explanation"]))
+        if "disposition" in result:
+            result["reason"] = (f"Availability check for supplied item {supplied['item']}. "
+                                f"Recorded disposition is {result['disposition']}.")
+        elif result["expected"] is not None:
+            label = "Described" if result["role"] == "description" else "Expected for comparison"
+            result["reason"] = (f"{label} {result.get('term', name)} {json.dumps(result['expected'], sort_keys=True)}. "
+                                f"Supplied {json.dumps(supplied, sort_keys=True)}. " + result["reason"])
+        elif "checklist" in result:
+            result["reason"] += " Inspect checklist terms and units separately. No input was transferred."
     return results
 
 
@@ -181,7 +274,12 @@ def demonstrate(path):
                                                       same_code=x["data"]["code"] == code)
                                                  for x in candidates],
                                      ambiguous=len(candidates) != 1)
-    return dict(identity=reader.identity,
+    comparison = checklist(reader, "protocol-18-cohort", {
+        "touch-typist": False, "past-upper-extremity-disorder": True,
+        "touch-ability": {"amount": 45, "unit": "wpm"},
+        "errors": {"amount": 500, "unit": "basis-points"}})
+    discovery = conditions(reader, "protocol-18-cohort", {"speed": {"speed": 45}})
+    return dict(identity=reader.identity, comparison=comparison, discovery=discovery["speed"],
                 workflow=dict(role="study participant", population=study["id"],
                               protocol=setting["id"], sector_options=row("susb-frame")["data"]["sectors"]),
                 workload=dict(universe=study["data"]["universe"], entry=study["data"]["statement"],

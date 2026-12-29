@@ -1,0 +1,554 @@
+{
+  "baseline": "c0cf10b88934ce7ae521cc0b6ff15c16bce94ee9",
+  "cases": [
+    {
+      "expect": {
+        "touch-typist": "contradicted"
+      },
+      "record": "protocol-18-cohort",
+      "scenario": {
+        "touch-typist": false
+      }
+    },
+    {
+      "expect": {
+        "touch-typist": "matched"
+      },
+      "record": "protocol-18-cohort",
+      "scenario": {
+        "touch-typist": true
+      }
+    },
+    {
+      "expect": {
+        "touch-typist": "unresolved"
+      },
+      "record": "protocol-18-cohort",
+      "scenario": {}
+    },
+    {
+      "expect": {
+        "past-upper-extremity-disorder": "contradicted"
+      },
+      "record": "protocol-18-cohort",
+      "scenario": {
+        "past-upper-extremity-disorder": true
+      }
+    },
+    {
+      "expect": {
+        "past-upper-extremity-disorder": "matched"
+      },
+      "record": "protocol-18-cohort",
+      "scenario": {
+        "past-upper-extremity-disorder": false
+      }
+    },
+    {
+      "expect": {
+        "past-upper-extremity-disorder": "unresolved"
+      },
+      "record": "protocol-18-cohort",
+      "scenario": {}
+    },
+    {
+      "expect": {
+        "errors": "matched",
+        "performance": "contradicted",
+        "touch-ability": "contradicted"
+      },
+      "record": "protocol-18-cohort",
+      "scenario": {
+        "errors": {
+          "amount": 500,
+          "unit": "basis-points"
+        },
+        "touch-ability": {
+          "amount": 44,
+          "unit": "wpm"
+        }
+      }
+    },
+    {
+      "expect": {
+        "errors": "matched",
+        "performance": "matched",
+        "touch-ability": "matched"
+      },
+      "record": "protocol-18-cohort",
+      "scenario": {
+        "errors": {
+          "amount": 500,
+          "unit": "basis-points"
+        },
+        "touch-ability": {
+          "amount": 45,
+          "unit": "wpm"
+        }
+      }
+    },
+    {
+      "expect": {
+        "errors": "contradicted",
+        "performance": "contradicted",
+        "touch-ability": "matched"
+      },
+      "record": "protocol-18-cohort",
+      "scenario": {
+        "errors": {
+          "amount": 501,
+          "unit": "basis-points"
+        },
+        "touch-ability": {
+          "amount": 45,
+          "unit": "wpm"
+        }
+      }
+    },
+    {
+      "expect": {
+        "errors": "unresolved",
+        "performance": "unresolved",
+        "touch-ability": "matched"
+      },
+      "record": "protocol-18-cohort",
+      "scenario": {
+        "touch-ability": {
+          "amount": 45,
+          "unit": "wpm"
+        }
+      }
+    },
+    {
+      "expect": {
+        "errors": "unresolved",
+        "performance": "contradicted",
+        "touch-ability": "contradicted"
+      },
+      "record": "protocol-18-cohort",
+      "scenario": {
+        "touch-ability": {
+          "amount": 44,
+          "unit": "wpm"
+        }
+      }
+    },
+    {
+      "expect": {
+        "errors": "matched",
+        "performance": "contradicted",
+        "touch-ability": "contradicted"
+      },
+      "record": "protocol-19-cohort",
+      "scenario": {
+        "errors": {
+          "amount": 500,
+          "unit": "basis-points"
+        },
+        "touch-ability": {
+          "amount": 39,
+          "unit": "wpm"
+        }
+      }
+    },
+    {
+      "expect": {
+        "errors": "matched",
+        "performance": "matched",
+        "touch-ability": "matched"
+      },
+      "record": "protocol-19-cohort",
+      "scenario": {
+        "errors": {
+          "amount": 500,
+          "unit": "basis-points"
+        },
+        "touch-ability": {
+          "amount": 40,
+          "unit": "wpm"
+        }
+      }
+    },
+    {
+      "expect": {
+        "errors": "matched",
+        "performance": "unresolved",
+        "touch-ability": "unresolved"
+      },
+      "record": "protocol-18-cohort",
+      "scenario": {
+        "errors": {
+          "amount": 500,
+          "unit": "basis-points"
+        },
+        "touch-ability": {
+          "amount": 45,
+          "unit": "cpm"
+        }
+      }
+    },
+    {
+      "expect": {
+        "age": "contradicted"
+      },
+      "record": "protocol-18-cohort",
+      "scenario": {
+        "age": {
+          "amount": 50,
+          "unit": "years"
+        }
+      }
+    },
+    {
+      "discover": [
+        "touch-ability",
+        "errors",
+        "performance"
+      ],
+      "expect": {
+        "speed": "unresolved"
+      },
+      "interface": "conditions",
+      "record": "protocol-18-cohort",
+      "scenario": {
+        "speed": {
+          "speed": 45
+        }
+      }
+    },
+    {
+      "expect": {},
+      "record": "protocol-18-cohort",
+      "reject": true,
+      "scenario": {
+        "speed": true
+      }
+    },
+    {
+      "expect": {},
+      "record": "protocol-18-cohort",
+      "scenario": {
+        "touch-typist": true
+      },
+      "withdraw": true
+    },
+    {
+      "expect": {
+        "laboratory": "contradicted"
+      },
+      "record": "protocol-18-access",
+      "scenario": {
+        "laboratory": false
+      }
+    },
+    {
+      "expect": {
+        "naive": "contradicted",
+        "prior-eye-tracker": "contradicted",
+        "prior-gaze-keyboard": "unresolved"
+      },
+      "record": "protocol-47-cohort",
+      "scenario": {
+        "prior-eye-tracker": true
+      }
+    },
+    {
+      "expect": {
+        "exclusions": "contradicted"
+      },
+      "interface": "conditions",
+      "missing": [
+        "difficulty"
+      ],
+      "record": "study-0",
+      "scenario": {
+        "exclusions": {
+          "injury": true
+        }
+      }
+    },
+    {
+      "expect": {
+        "exclusions": "unresolved"
+      },
+      "interface": "conditions",
+      "missing": [
+        "difficulty"
+      ],
+      "record": "study-0",
+      "scenario": {
+        "exclusions": {
+          "injury": false
+        }
+      }
+    },
+    {
+      "expect": {
+        "exclusions": "contradicted"
+      },
+      "interface": "conditions",
+      "missing": [
+        "injury"
+      ],
+      "record": "study-0",
+      "scenario": {
+        "exclusions": {
+          "difficulty": true
+        }
+      }
+    },
+    {
+      "expect": {
+        "exclusions": "unresolved"
+      },
+      "interface": "conditions",
+      "missing": [
+        "injury"
+      ],
+      "record": "study-0",
+      "scenario": {
+        "exclusions": {
+          "difficulty": false
+        }
+      }
+    },
+    {
+      "expect": {},
+      "record": "study-0",
+      "reject": true,
+      "scenario": {
+        "current-arm-injury": true,
+        "current-head-neck-back-arm-injury": false
+      }
+    },
+    {
+      "expect": {},
+      "record": "study-0",
+      "reject": true,
+      "scenario": {
+        "current-arm-injury": false,
+        "current-back-injury": false,
+        "current-head-injury": false,
+        "current-head-neck-back-arm-injury": true,
+        "current-neck-injury": false
+      }
+    },
+    {
+      "expect": {
+        "configuration-a-net-10min": "unresolved",
+        "natural-elite-or-similar-touch": "matched"
+      },
+      "record": "study-0",
+      "scenario": {
+        "natural-elite-or-similar-touch": {
+          "amount": 40,
+          "unit": "wpm"
+        }
+      }
+    },
+    {
+      "expect": {
+        "configuration-a-net-10min": "matched",
+        "natural-elite-or-similar-touch": "unresolved"
+      },
+      "record": "study-0",
+      "scenario": {
+        "configuration-a-net-10min": {
+          "amount": 40,
+          "unit": "wpm"
+        }
+      }
+    },
+    {
+      "expect": {
+        "configuration-a-net-10min": "matched",
+        "natural-elite-or-similar-touch": "contradicted"
+      },
+      "record": "study-0",
+      "scenario": {
+        "configuration-a-net-10min": {
+          "amount": 40,
+          "unit": "wpm"
+        },
+        "natural-elite-or-similar-touch": {
+          "amount": 39,
+          "unit": "wpm"
+        }
+      }
+    },
+    {
+      "expect": {
+        "skr-4200u-practice": "matched"
+      },
+      "record": "study-0",
+      "scenario": {
+        "skr-4200u-practice": true
+      }
+    },
+    {
+      "expect": {
+        "modified-gtu-0077": "contradicted"
+      },
+      "record": "study-1",
+      "scenario": {
+        "modified-gtu-0077": false
+      }
+    },
+    {
+      "expect": {
+        "women-right-middle-length": "unresolved",
+        "women-right-pip-breadth": "unresolved",
+        "women-small": "unresolved"
+      },
+      "record": "protocol-6-cohort",
+      "scenario": {
+        "women-right-middle-length": {
+          "amount": 771,
+          "unit": "hundredth-cm"
+        },
+        "women-right-pip-breadth": {
+          "amount": 193,
+          "unit": "hundredth-cm"
+        }
+      }
+    },
+    {
+      "expect": {
+        "women-right-middle-length": "unresolved",
+        "women-right-pip-breadth": "matched",
+        "women-small": "matched"
+      },
+      "record": "protocol-6-cohort",
+      "scenario": {
+        "women-right-middle-length": {
+          "amount": 771,
+          "unit": "hundredth-cm"
+        },
+        "women-right-pip-breadth": {
+          "amount": 192,
+          "unit": "hundredth-cm"
+        }
+      }
+    },
+    {
+      "expect": {
+        "women-right-middle-length": "unresolved",
+        "women-right-pip-breadth": "contradicted",
+        "women-small": "unresolved"
+      },
+      "record": "protocol-6-cohort",
+      "scenario": {
+        "women-right-middle-length": {
+          "amount": 771,
+          "unit": "hundredth-cm"
+        },
+        "women-right-pip-breadth": {
+          "amount": 194,
+          "unit": "hundredth-cm"
+        }
+      }
+    }
+  ],
+  "contract": "Default interface checklist. Compare supplied literal value with the named expected property, inclusive bounds and unit, or grouped child decisions. Omission is unknown. Description names the source role only. All unlisted roles are condition. Every decision traces its record. Reject conflicts and unsupported terms. Withdraw means no usable plan or comparison.",
+  "description": [
+    "age",
+    "laboratory",
+    "prior-eye-tracker",
+    "prior-gaze-keyboard",
+    "naive",
+    "skr-4200u-practice",
+    "modified-gtu-0077"
+  ],
+  "evidence": {
+    "protocol-18-access": "ac5fb80ea12c43c792ed3a03ec56abbc",
+    "protocol-18-cohort": "74e8149937d44405acfcce1cde88cd6c",
+    "protocol-19-cohort": "e016b86d4741461bb28f2fd86c57b30c",
+    "protocol-47-cohort": "83a550fc6f9a4b94a7b27228d0cb0a10",
+    "protocol-6-cohort": "e50f09fbac44493689a41c5d27306984",
+    "study-0": "c713144162aa467d85928ed2ddf30db2",
+    "study-1": "4edd562a32c24cba925e82b0e08b2bf0"
+  },
+  "expected": {
+    "age": [
+      21,
+      49,
+      "years"
+    ],
+    "configuration-a-net-10min": [
+      40,
+      null,
+      "wpm"
+    ],
+    "current-head-neck-back-arm-injury": false,
+    "difficulty-typing-entire-day": false,
+    "errors": [
+      0,
+      500,
+      "basis-points"
+    ],
+    "exclusions": [
+      "all",
+      "current-head-neck-back-arm-injury",
+      "difficulty-typing-entire-day"
+    ],
+    "laboratory": true,
+    "modified-gtu-0077": true,
+    "naive": [
+      "all",
+      "prior-eye-tracker",
+      "prior-gaze-keyboard"
+    ],
+    "natural-elite-or-similar-touch": [
+      40,
+      null,
+      "wpm"
+    ],
+    "past-upper-extremity-disorder": false,
+    "performance": [
+      "all",
+      "touch-ability",
+      "errors"
+    ],
+    "prior-eye-tracker": false,
+    "prior-gaze-keyboard": false,
+    "skr-4200u-practice": true,
+    "speed": null,
+    "touch-ability": [
+      45,
+      null,
+      "wpm"
+    ],
+    "touch-typist": true,
+    "women-right-middle-length": [
+      1,
+      770,
+      "hundredth-cm",
+      [
+        771
+      ]
+    ],
+    "women-right-pip-breadth": [
+      1,
+      192,
+      "hundredth-cm",
+      [
+        193
+      ]
+    ],
+    "women-small": [
+      "any",
+      "women-right-middle-length",
+      "women-right-pip-breadth"
+    ]
+  },
+  "overrides": {
+    "protocol-19-cohort": {
+      "touch-ability": [
+        40,
+        null,
+        "wpm"
+      ]
+    }
+  },
+  "source": "Selected cohort and apparatus statements, limitations and reviewed plans. Synthetic caller inputs only. No engine output used."
+}

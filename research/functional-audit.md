@@ -25,3 +25,29 @@ A sufficient exclusion survives an omitted second answer. Negative reports on a 
 A separate scientific challenge passed 2,261 mechanical probes yet found two incorrect assignments. Bind the practice keyboard to the screening claim and the test device to its apparatus. Distinguish the participating Italian center from the cohort-specific tertiary description. Preserve diagnosed learning difficulties, concurrent same-limb neuropathy, surgical candidacy and nonoperative treatment qualifiers. Include attempted finger movement in the intracortical setup. Review these corrections on the final artifacts.
 
 Preserve both external decisions outside the kit. Recheck corrected or withdrawn evidence and issue linked successors through protected review.
+
+## RC3 disposition of the eight predicates
+
+CI-01 requires targeted review of every adopted predicate. The eight remain enabled with targeted review. Independent scientific execution 01a2c365-67aa-7920-ad95-8167acd1e462 inspected the selected closure and all 64 plans against the RC2 evidence, including five reopened primary studies. It accepted the distinction below and flagged cross-record manual notes and ambiguous answers. The RC3 client gates paired notes on both records, separates target and input, and preserves missing answers. A separate final decision must bind the changed client and its exact archive.
+
+| Predicate | Selected | Scope of comparison and targeted disposition |
+| --- | ---: | --- |
+| classification | 31 | Exact edition, owner, scheme and code. Preserve unresolved alternatives. |
+| crosswalk | 28 | Official directed mappings. No unique reassignment from splits. |
+| work-requirement | 38 | Task and rating availability within the profile, preserving flags. No inference of personal skill. |
+| organization | 36 | Employer frame and compatible intervals only. No distinct-user count. |
+| place-time | 11 | Geographic field and edition or documented date boundary. No inferred jurisdiction or current legal conclusion. |
+| access | 30 | Eight federal descriptions and 22 apparatus records. Keep conditional branches and apparatus scoped. |
+| cohort | 22 | Tested sample, documented eligibility, exclusion and descriptive terms. No inferred recruitment rule. |
+| applicability | 0 | Reviewed and reserved for an independent factual assertion of applicability with edition, population, setting and period. None selected. |
+
+The eighth review concerns whether a new premise has entered any comparison. A caller provides a scenario. The client compares it with existing facts and returns a scoped result. The scenario is hypothetical, the Boolean combination and wording are editorial, and no result asserts that an intervention works in a new population. The brief's eight-predicate review is satisfied on that basis. There is no positive factual witness for applicability. Withhold any future generalization until its premise is admitted and independently reviewed under the adopted policy.
+
+### Reconstruct a decision
+
+1. Use qualification/candidate.json predicates to enumerate all 196 IDs, including the empty applicability list. Follow bindings by ID to the exact claim digest, source dependencies, locators and targeted disposition. Follow the disposition's review reference for source adjudication. Preserve the qualification report and selection.
+2. For the 64 named plans, comparison.plan points to the hashed file with expected polarity, measurement limits, disputed equalities, role flags and ordered groups. The ledger build checks equality with the projected plan and digest. Follow comparison.inherited for device or setting and comparison.manual for shared scope notes. The other 132 records use typed family comparisons above. Operation receipts bind the executable rules. Client and test hashes bind the explanation logic.
+3. For protocol-18-cohort, follow 74e8149937d44405acfcce1cde88cd6c. The earlier two contradictions printed only the target polarity. The client now preserves false against expected true for touch typing and true against expected false for past disorder. The 44/45 WPM boundary at 500 basis points remains intact. No generic speed verdict is substituted. See docs/applicability.md for reproduction.
+4. The independent preimplementation oracle in tests/oracles/explanations.json freezes 34 synthetic caller scenarios. tests/test_explanations.py adds every Boolean polarity, omitted terms, incompatible units, disputed boundaries, group roles, conflicting reports, both partial exclusions and withdrawal in both directions. The original 176 requests and all evidence bytes remain unchanged. Require fresh external scientific and technical decisions with the delivered ledger and archive pins before acceptance.
+
+During RC3 review, the general client exposed internal fallback keys as expected codes on 64 records without a publisher vocabulary. It also described the availability question as a favorable profile fact. Require all four code fields and distinguish available, withheld and unknown items explicitly. Regression checks cover 196 code requests, 2,170 ratings and unknown inputs on all 38 profiles.

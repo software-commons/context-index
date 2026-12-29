@@ -1,4 +1,4 @@
-# Applicability audit · second candidate
+# Applicability audit · third candidate
 
 The evidence and rich schema remain at 1.0.0. The projection schema and rules are 1.1.0. The new condition tables are interpretation inputs, checked against exact claims, inventoried in the ledger and reviewed with the product. Retain the first candidate at Git revision 26641f2ff43fe06e61caebd76c37579cd1c7be25 for historical comparison only. Never reuse its decisions.
 
@@ -56,3 +56,38 @@ Use protocol traversal to evaluate the paired setting separately. Missing device
 ## Extension
 
 Add an identity, admission, immutable research, targeted independent decision and coverage snapshot. For a new population or scope record add a condition file sharded by the same ID. Pin the exact claim digest and follow schemas/domain/conditions.json. Pair points to a protocol by stable key. Classification and profile rows use their typed fields directly. No global list of study IDs or executable callback is needed. Add independent examples and rerun all gates. Never place code in a condition file. Reject stale bindings and invalidate previous trust after changes. Search and traversal return candidates. Inspect traces and current authorization before using any result.
+
+## Reading a comparison in RC3
+
+A caller can inspect an answer without parsing prose. The field names below refer to one entry in checklist results.
+
+| Field | Interpretation |
+| --- | --- |
+| expected | Boolean polarity, inclusive integer bounds with unit and disputed points, or a logical operator and two ordered term names. An option in an any group can fail while the group matches. |
+| supplied | The caller's exact Boolean or amount and unit. Null means no direct answer, including for derived groups. Never treat a supplied answer as source evidence. |
+| condition | matched, contradicted or unresolved for this comparison only. |
+| role | condition identifies a comparison criterion. description identifies a documented characteristic or procedure. Neither field establishes recruitment, personal ability or an actual observation of the caller. |
+| components | Child verdicts for a group. Follow each child name in results for original inputs and evidence. |
+| missing | Unanswered inputs, including any still missing after a decisive result. |
+| evidence and claim_sha256 | Reader trace and exact plan claim. Follow each source ID in the candidate ledger. Operation and input hashes apply to executed comparisons. Missing inputs retain lookup evidence. |
+| status and reason | Preserve reader qualification separately from the verdict. Prose labels the comparison target and caller response. |
+
+The general conditions interface preserves the supplied argument object, including omissions. For exclusions, operands binds injury and difficulty to their individual explanations. A direct clause combines statuses supplied by the caller. Use checklist for evidence-backed evaluation of both children. An unsupported dimension has null expected and role unsupported. A wrong unit or disputed point leaves the target visible but the comparison unresolved. Unsupported checklist names and contradictory aggregate reports raise errors.
+
+```python
+general = conditions(reader, "protocol-18-cohort", {"speed": {"speed": 45}})["speed"]
+assert general["condition"] == "unresolved"
+plan = general["checklist"]
+assert plan["touch-ability"]["expected"]["unit"] == "wpm"
+assert plan["performance"]["expected"]["terms"] == ["touch-ability", "errors"]
+answers = checklist(reader, "protocol-18-cohort", {
+    "touch-typist": False, "past-upper-extremity-disorder": True,
+    "touch-ability": {"amount": 45, "unit": "wpm"},
+    "errors": {"amount": 500, "unit": "basis-points"}
+})["results"]
+assert answers["touch-typist"]["expected"] is True
+assert answers["touch-typist"]["supplied"] is False
+assert answers["performance"]["condition"] == "matched"
+```
+
+The checklist returned for unsupported legacy screens is a catalog of this record's supported terms. The caller chooses the intended comparison and supplies fresh inputs. Nothing maps speed to ability automatically. Protocol 18 describes 45 WPM and protocol 19 describes 40 WPM, each with at most 500 basis points of errors. These reported sample criteria do not establish the recruitment process. Look up the separate protocol for the apparatus and the cohort for its sampling frame. Shared notes carry manual_evidence for both records and are withheld if either loses support.
