@@ -33,7 +33,7 @@ jobs:
           ref: a86b40ced8a6c064b47033a14bcfcbd16f16a35f
           path: reader
           persist-credentials: false
-      - name: Install pinned fixture verifier
+      - name: Install pinned verifier
         run: |
           python -I -m pip install -r standard/tools/sces/requirements.txt setuptools==80.9.0 wheel==0.45.1
           python -I -m pip install --no-index --no-build-isolation --no-deps ./reader
@@ -46,9 +46,10 @@ jobs:
           persist-credentials: false
       - name: Validate admissions against pinned evidence
         run: python -B index/tools/registry.py baseline
+      - name: Domain and mutation tests
+        run: python -B -m unittest discover -s index/tests -v
       - name: Synthetic regression and reproducibility only
         run: |
-          python -B -m unittest discover -s index/tests -v
           for dir in first second; do
             python -B index/tools/fixture.py "$dir"
             python -I -B standard/tools/qualification/knowledge.py "$dir/package" "$dir/cases.json" --fixture

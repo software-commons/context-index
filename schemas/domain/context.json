@@ -1,0 +1,369 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "minProperties": 1,
+  "propertyNames": {
+    "pattern": "^[0-9a-f]{32}$"
+  },
+  "additionalProperties": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[0-9a-f]{32}$"
+      },
+      "kind": {
+        "type": "string",
+        "minLength": 1
+      },
+      "label": {
+        "type": "string",
+        "minLength": 1
+      },
+      "claim": {
+        "type": "object",
+        "properties": {
+          "kind": {
+            "const": "claim"
+          },
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]*$"
+          },
+          "revision": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "required": [
+          "kind",
+          "id",
+          "revision"
+        ],
+        "additionalProperties": false
+      },
+      "decision": {
+        "type": "object",
+        "properties": {
+          "kind": {
+            "const": "disposition"
+          },
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9-]*$"
+          },
+          "revision": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "required": [
+          "kind",
+          "id",
+          "revision"
+        ],
+        "additionalProperties": false
+      },
+      "sha256": {
+        "type": "string",
+        "pattern": "^[0-9a-f]{64}$"
+      },
+      "aliases": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uniqueItems": true
+      },
+      "status": {
+        "enum": [
+          "active",
+          "retired"
+        ]
+      },
+      "data": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "code": {
+            "type": "string"
+          },
+          "edition": {
+            "type": "string"
+          },
+          "key": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string"
+          },
+          "owner": {
+            "type": "string"
+          },
+          "scheme": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          },
+          "frame": {
+            "type": "string"
+          },
+          "limitations": {
+            "type": "string"
+          },
+          "predicate": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          },
+          "statement": {
+            "type": "string"
+          },
+          "universe": {
+            "type": "string"
+          },
+          "basis": {
+            "type": "string"
+          },
+          "period": {
+            "type": "string"
+          },
+          "population": {
+            "type": "string"
+          },
+          "setting": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "occupation": {
+            "type": "string"
+          },
+          "id": {
+            "type": "string"
+          },
+          "governmentException": {
+            "type": "string"
+          },
+          "locationUnit": {
+            "type": "string"
+          },
+          "unit": {
+            "type": "string"
+          },
+          "links": {
+            "type": "array"
+          },
+          "successors": {
+            "type": "array"
+          },
+          "skills": {
+            "type": "array"
+          },
+          "tasks": {
+            "type": "array"
+          },
+          "bindings": {
+            "type": "array"
+          },
+          "exclude": {
+            "type": "array"
+          },
+          "sectors": {
+            "type": "array"
+          },
+          "scope": {
+            "type": "object"
+          },
+          "conditions": {
+            "type": "object"
+          },
+          "scales": {
+            "type": "object"
+          },
+          "models": {
+            "type": "object"
+          },
+          "boundary": {
+            "type": "boolean"
+          },
+          "aggregate": {
+            "type": "boolean"
+          },
+          "minimum": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "maximum": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "key",
+          "kind",
+          "label"
+        ],
+        "oneOf": [
+          {
+            "properties": {
+              "kind": {
+                "const": "occupation"
+              }
+            },
+            "required": [
+              "owner",
+              "scheme",
+              "edition",
+              "code",
+              "boundary",
+              "links",
+              "successors"
+            ]
+          },
+          {
+            "properties": {
+              "kind": {
+                "const": "industry"
+              }
+            },
+            "required": [
+              "owner",
+              "scheme",
+              "edition",
+              "code",
+              "boundary",
+              "links",
+              "successors"
+            ]
+          },
+          {
+            "properties": {
+              "kind": {
+                "const": "size"
+              }
+            },
+            "required": [
+              "owner",
+              "scheme",
+              "edition",
+              "code",
+              "basis",
+              "period",
+              "minimum",
+              "maximum",
+              "aggregate"
+            ]
+          },
+          {
+            "properties": {
+              "kind": {
+                "const": "cohort"
+              }
+            },
+            "required": [
+              "universe",
+              "frame",
+              "statement",
+              "limitations"
+            ]
+          },
+          {
+            "properties": {
+              "kind": {
+                "const": "access"
+              }
+            },
+            "required": [
+              "predicate",
+              "statement",
+              "limitations"
+            ]
+          },
+          {
+            "properties": {
+              "kind": {
+                "const": "profile"
+              }
+            },
+            "required": [
+              "owner",
+              "scheme",
+              "edition",
+              "code",
+              "occupation",
+              "skills",
+              "tasks",
+              "scales"
+            ]
+          },
+          {
+            "properties": {
+              "kind": {
+                "const": "frame"
+              }
+            },
+            "required": [
+              "unit",
+              "period",
+              "sectors",
+              "models"
+            ]
+          },
+          {
+            "properties": {
+              "kind": {
+                "const": "place-time"
+              }
+            },
+            "required": [
+              "predicate",
+              "statement",
+              "limitations",
+              "scope"
+            ]
+          }
+        ]
+      },
+      "scope": {
+        "type": "object"
+      },
+      "conditions": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "limitations": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      }
+    },
+    "required": [
+      "id",
+      "kind",
+      "label",
+      "claim",
+      "decision",
+      "sha256",
+      "aliases",
+      "status",
+      "data",
+      "scope",
+      "conditions",
+      "limitations"
+    ],
+    "additionalProperties": false
+  }
+}

@@ -1,9 +1,10 @@
 """Compile the frozen registry into inspectable data and a Commons Engine product."""
+import argparse
 from collections import defaultdict
 from pathlib import Path
 import re
 
-from commons_engine import Engine, digest, encode, parse
+from commons_engine import Engine, VERSION, digest, encode, parse
 from jsonschema import Draft202012Validator
 from context import field, arg, expr
 
@@ -86,6 +87,8 @@ def associations(rows, keys):
             connect(uid, keys[target], "successor", "predecessor")
         if "occupation" in data:
             connect(uid, keys[data["occupation"]], "classified-under", "profile")
+        if data["key"].startswith("protocol-") and data["kind"] == "cohort":
+            connect(uid, keys[data["key"].removesuffix("cohort") + "access"], "protocol", "population")
         if data["key"] in ("study-0", "study-2"):
             connect(uid, keys[{"study-0": "study-1", "study-2": "study-3"}[data["key"]]],
                     "protocol", "population")
@@ -137,11 +140,11 @@ def rules(keys):
     add("bands", "filter", "Keep incompatible units, periods and invalid inputs unresolved.",
         inputs=size_args, expression=expr("if", in_scope, inside, field("undecided")))
     disjoint = expr("any", expr("lte", arg("upper"), field("minimum")),
-                    expr("all", expr("not", field("open")), expr("lte", field("maximum"), arg("lower"))))
+                    expr("if", field("open"), const(False), expr("lte", field("maximum"), arg("lower"))))
     contains = expr("all", expr("lte", field("minimum"), arg("lower")),
                     expr("if", field("open"), const(True), expr("lte", arg("upper"), field("maximum"))))
-    within = expr("all", expr("not", field("open")), expr("lte", arg("lower"), field("minimum")),
-                  expr("lte", field("maximum"), arg("upper")))
+    within = expr("if", field("open"), const(False), expr("all", expr("lte", arg("lower"), field("minimum")),
+                  expr("lte", field("maximum"), arg("upper"))))
     bad = expr("any", expr("lt", arg("lower"), const(0)), expr("lte", arg("upper"), arg("lower")))
     relation = choose(expr("all", contains, within), "equal",
                       choose(contains, "contains", choose(within, "within", const("partial"))))
@@ -150,16 +153,25 @@ def rules(keys):
          choose(bad, "invalid", choose(expr("not", equal("frame")), "unknown",
                 choose(disjoint, "disjoint", relation))), output="string")
     keyboard = [keys["study-0"], keys["study-1"]]
+    vocabulary = {
+        "device": ("modified-GTU-0077", "SKR-4200U", "GTU-0077", "standard"),
+        "setting": ("laboratory", "field"),
+        "geography": ("US-CA", "US-NY"),
+        "assistive": ("eye-gaze-AAC", "switch"),
+    }
     for name, explanation in [
         ("device", "Match the modified split test keyboard, distinct from the practice model."),
         ("setting", "Limit consideration to the recorded study setting."),
         ("geography", "Compare the documented geographic scope. Do not infer it from an employer."),
         ("assistive", "Compare the explicit access condition. Absence cannot establish ability.")
     ]:
-        rule(name, explanation, {name: "string"}, equal(name))
+        known = expr("any", *(expr("eq", arg(name), const(x)) for x in vocabulary[name]))
+        rule(name, explanation, {name: "string"},
+             expr("if", known, equal(name), field("undecided")))
     for name, why in [("days", "At least three days of split-keyboard experience."),
                       ("speed", "At least 40 net WPM in the specified ten-minute practice screen.")]:
-        rule(name, why, {name: "integer"}, expr("lte", field(name), arg(name)), keyboard)
+        rule(name, why, {name: "integer"}, expr("if", expr("lt", arg(name), const(0)),
+             field("undecided"), expr("lte", field(name), arg(name))), keyboard)
     rule("exclusions", "Self-reported current injury in the listed areas or difficulty typing all day excludes.",
          dict(injury="boolean", difficulty="boolean"),
          expr("if", expr("eq", field("code"), const("study-0")),
@@ -174,6 +186,7 @@ def project(rows, keys, snapshot, edition):
     ledger = {"policy": dict(status="policy", revision=RULES, locator="context/interpretation")}
     edges = associations(rows, keys)
     output = []
+    aliases_seen = set()
     for uid, row in sorted(rows.items()):
         claim = row["claim"]
         ledger[uid] = dict(status="supported", revision=str(claim["revision"]),
@@ -199,7 +212,11 @@ def project(rows, keys, snapshot, edition):
                 facts[k]["evidence"].append(keys["study-1"])
         aliases = {key, *row["aliases"]}
         if "code" in d:
-            aliases.update([d["code"], "/".join(d[k] for k in ("owner", "scheme", "edition", "code"))])
+            scoped = "/".join(d[k] for k in ("owner", "scheme", "edition", "code"))
+            if scoped.casefold() in aliases_seen:
+                raise ValueError("Duplicate scoped code")
+            aliases_seen.add(scoped.casefold())
+            aliases.update([d["code"], scoped])
         output.append(dict(id=uid, label=row["label"], aliases=sorted(aliases), facts=facts,
                            links=sorted(edges[uid], key=lambda x: (x["relation"], x["id"])), evidence=[uid]))
     ops = rules(keys)
@@ -215,3 +232,47 @@ def project(rows, keys, snapshot, edition):
                                          "sum": "No proof of distinct membership or population counts"}))
     Engine(doc)
     return doc, rich
+
+
+def build(root, destination, *, check=False):
+    if VERSION != "1.1.1":
+        raise ValueError("Use the pinned Commons Engine reader")
+    selection = read(root / "sces/publication.json")
+    if not re.fullmatch("[a-z][a-z0-9-]*", selection["release"]):
+        raise ValueError("Invalid release identity")
+    report_dir = root / "sces/releases" / selection["release"]
+    report = read(report_dir / "qualification.json")
+    if (report["selection_sha256"] != digest((root / "sces/publication.json").read_bytes())
+            or report["source_commit"] != selection["source_commit"]
+            or report["synthetic"] is not False
+            or report["claims"] != sorted(selection["claims"], key=lambda x: x["id"])
+            or report["artifacts"] != [{"path": f"sces/releases/{selection['release']}/claims.json",
+                                         "sha256": digest((report_dir / "claims.json").read_bytes())}]):
+        raise ValueError("Invalid evidence report binding")
+    if selection["dataset"] != DATASET or selection["schema_version"] != PROFILE:
+        raise ValueError("Wrong dataset or profile")
+    rows, keys = inventory(root, selection)
+    doc, rich = project(rows, keys, selection["source_commit"], selection["dataset_version"])
+    Draft202012Validator(read(root / "schemas/domain/context.json")).validate(parse(rich))
+    from oracles import cases
+    outputs = {"context.json": rich, "knowledge.json": encode(doc), "cases.json": encode(cases(doc, keys))}
+    for name, content in outputs.items():
+        path = destination / name
+        if check:
+            if path.is_symlink() or path.read_bytes() != content:
+                raise ValueError(f"Stale output {name}")
+        else:
+            destination.mkdir(parents=True, exist_ok=True)
+            path.write_bytes(content)
+    if set(destination.iterdir()) != {destination / k for k in outputs}:
+        raise ValueError("Unexpected product file")
+    Engine.open_product(destination)
+    return {k: digest(v) for k, v in outputs.items()}
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("destination", type=Path)
+    parser.add_argument("--check", action="store_true")
+    args = parser.parse_args()
+    print(build(ROOT, args.destination, check=args.check))
