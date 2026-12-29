@@ -1,0 +1,34 @@
+{
+  "claim_sha256": "ae29ba09e1c0e9456631ce3fc9eba29d43a5657abe99958956206b7c00605c3c",
+  "groups": {
+    "novice": [
+      "all",
+      "novice-right-handed",
+      "novice-pilot"
+    ]
+  },
+  "legacy": {},
+  "manual": "Novice terms only in non-pilot arm. Invitation of five top pilot performers does not prove expertise or participation.",
+  "measures": {
+    "age": {
+      "high": 25,
+      "low": 21,
+      "uncertain": [],
+      "unit": "years"
+    }
+  },
+  "no": [
+    "novice-pilot"
+  ],
+  "observed": [
+    "headset-experience",
+    "novice-right-handed",
+    "novice-pilot",
+    "age"
+  ],
+  "pair": "protocol-2-access",
+  "yes": [
+    "headset-experience",
+    "novice-right-handed"
+  ]
+}

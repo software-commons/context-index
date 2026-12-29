@@ -1,0 +1,22 @@
+{
+  "claim_sha256": "5d1dd8e29558eae91be4b38569ef460f54e8cd9982b9d9d425cee1f80544f9ba",
+  "groups": {},
+  "legacy": {
+    "setting": "laboratory"
+  },
+  "manual": "Phalen and/or Tinel logic ambiguous. Questionnaire is a procedure. Standard keyboard exposure differs from split experience. Recruitment unclear.",
+  "measures": {},
+  "no": [],
+  "observed": [
+    "laboratory",
+    "qwerty",
+    "wedge-slope",
+    "within-participant"
+  ],
+  "yes": [
+    "laboratory",
+    "qwerty",
+    "wedge-slope",
+    "within-participant"
+  ]
+}

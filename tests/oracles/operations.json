@@ -1,0 +1,479 @@
+[
+  {
+    "op": "lookup",
+    "want": "reject",
+    "args": {
+      "id": "15-2011"
+    },
+    "mutation": null
+  },
+  {
+    "op": "lookup",
+    "want": "98faa7cfd4ca46a98bc3c89e85ff83d6",
+    "args": {
+      "id": "Census/SUSB-detail/2017/04"
+    },
+    "mutation": null
+  },
+  {
+    "op": "search",
+    "want": [
+      "2cbdd752dc3640fbbcceb757d0a8eb93",
+      "3f692801e18545888eea715903f4d9e0",
+      "f3e479f0874a4a9880718da3ec80f8d7"
+    ],
+    "args": {
+      "query": "15-2011"
+    },
+    "mutation": null
+  },
+  {
+    "op": "successors",
+    "want": [
+      "d3b62914e5c448d6ad1988add157cd62",
+      "fcf11757268d4283908d8d80e1c761a5"
+    ],
+    "args": {
+      "id": "SOC-2010-15-1134"
+    },
+    "mutation": null
+  },
+  {
+    "op": "predecessors",
+    "want": [
+      "1d39acd6279140c49d451174055158d9"
+    ],
+    "args": {
+      "id": "SOC-2018-15-1254"
+    },
+    "mutation": null
+  },
+  {
+    "op": "profiles",
+    "want": [
+      "62e993a242354f18901673fd66baaee2"
+    ],
+    "args": {
+      "id": "SOC-2018-15-1254"
+    },
+    "mutation": null
+  },
+  {
+    "op": "hierarchy",
+    "want": [
+      "d3b62914e5c448d6ad1988add157cd62"
+    ],
+    "args": {
+      "id": "onet-15-1254.00"
+    },
+    "mutation": null
+  },
+  {
+    "op": "protocol",
+    "want": [],
+    "args": {
+      "id": "SOC-2010-15-1134"
+    },
+    "mutation": null
+  },
+  {
+    "op": "size",
+    "want": "inside",
+    "args": {
+      "id": "SUSB-detail-04",
+      "count": 14,
+      "basis": "enterprise-employment",
+      "edition": "2017"
+    },
+    "mutation": null
+  },
+  {
+    "op": "size",
+    "want": "outside",
+    "args": {
+      "id": "SUSB-detail-04",
+      "count": 15,
+      "basis": "enterprise-employment",
+      "edition": "2017"
+    },
+    "mutation": null
+  },
+  {
+    "op": "size",
+    "want": "reject",
+    "args": {
+      "id": "SUSB-detail-04",
+      "count": true,
+      "basis": "enterprise-employment",
+      "edition": "2017"
+    },
+    "mutation": null
+  },
+  {
+    "op": "size",
+    "want": "withhold",
+    "args": {
+      "id": "SOC-2010-15-1134",
+      "count": 14,
+      "basis": "enterprise-employment",
+      "edition": "2017"
+    },
+    "mutation": null
+  },
+  {
+    "op": "size",
+    "want": "withhold",
+    "args": {
+      "id": "SUSB-detail-04",
+      "count": 14,
+      "basis": "",
+      "edition": "2017"
+    },
+    "mutation": null
+  },
+  {
+    "op": "size",
+    "want": "withhold",
+    "args": {
+      "id": "SUSB-detail-04",
+      "count": 14,
+      "basis": "enterprise-employment",
+      "edition": "2017"
+    },
+    "mutation": "retire"
+  },
+  {
+    "op": "overlap",
+    "want": "disjoint",
+    "args": {
+      "id": "SUSB-detail-04",
+      "frame": "SUSB-2017-enterprise-employment",
+      "lower": 9,
+      "upper": 10
+    },
+    "mutation": null
+  },
+  {
+    "op": "overlap",
+    "want": "partial",
+    "args": {
+      "id": "SUSB-detail-26",
+      "frame": "SUSB-2017-enterprise-employment",
+      "lower": 4999,
+      "upper": 5001
+    },
+    "mutation": null
+  },
+  {
+    "op": "overlap",
+    "want": "withhold",
+    "args": {
+      "id": "SUSB-detail-04",
+      "frame": "SUSB-2017-enterprise-employment",
+      "lower": 9,
+      "upper": 10
+    },
+    "mutation": "retire"
+  },
+  {
+    "op": "overlap",
+    "want": "withhold",
+    "args": {
+      "id": "SOC-2010-15-1134",
+      "frame": "SUSB-2017-enterprise-employment",
+      "lower": 9,
+      "upper": 10
+    },
+    "mutation": null
+  },
+  {
+    "op": "bands",
+    "want": [
+      "matched",
+      "excluded"
+    ],
+    "args": {
+      "count": 16,
+      "basis": "enterprise-employment",
+      "edition": "2017"
+    },
+    "mutation": null
+  },
+  {
+    "op": "bands",
+    "want": [
+      "matched",
+      "unresolved"
+    ],
+    "args": {
+      "count": 14,
+      "basis": "enterprise-employment",
+      "edition": "2017"
+    },
+    "mutation": "retire"
+  },
+  {
+    "op": "bands",
+    "want": [
+      "matched",
+      "unresolved"
+    ],
+    "args": {
+      "count": 14,
+      "basis": "enterprise-employment",
+      "edition": "2017"
+    },
+    "mutation": "withdraw-band"
+  },
+  {
+    "op": "days",
+    "want": null,
+    "args": {
+      "id": "study-0",
+      "days": -2
+    },
+    "mutation": null
+  },
+  {
+    "op": "speed",
+    "want": null,
+    "args": {
+      "id": "study-0",
+      "speed": -1
+    },
+    "mutation": null
+  },
+  {
+    "op": "setting",
+    "want": null,
+    "args": {
+      "id": "study-0",
+      "setting": "not reported"
+    },
+    "mutation": null
+  },
+  {
+    "op": "device",
+    "want": null,
+    "args": {
+      "id": "study-0",
+      "device": "keyboard"
+    },
+    "mutation": null
+  },
+  {
+    "op": "geography",
+    "want": null,
+    "args": {
+      "id": "study-0",
+      "geography": "US-NY"
+    },
+    "mutation": null
+  },
+  {
+    "op": "assistive",
+    "want": null,
+    "args": {
+      "id": "study-2",
+      "assistive": "switch plus eye gaze"
+    },
+    "mutation": null
+  },
+  {
+    "op": "exclusions",
+    "want": "reject",
+    "args": {
+      "id": "study-0",
+      "injury": false
+    },
+    "mutation": null
+  },
+  {
+    "op": "effective",
+    "want": "reject",
+    "args": {
+      "id": "ci01-delay",
+      "day": 20230229
+    },
+    "mutation": null
+  },
+  {
+    "op": "effective",
+    "want": "reject",
+    "args": {
+      "id": "ci01-delay",
+      "day": 201703210
+    },
+    "mutation": null
+  },
+  {
+    "op": "effective",
+    "want": true,
+    "args": {
+      "id": "ci01-delay",
+      "day": 20240229
+    },
+    "mutation": null
+  },
+  {
+    "op": "device",
+    "want": null,
+    "args": {
+      "id": "study-0",
+      "device": "modified-GTU-0077"
+    },
+    "mutation": "withdraw-protocol"
+  },
+  {
+    "op": "days",
+    "want": true,
+    "args": {
+      "id": "study-0",
+      "days": 3
+    },
+    "mutation": "withdraw-protocol"
+  },
+  {
+    "op": "exclusions",
+    "want": false,
+    "args": {
+      "id": "study-0",
+      "injury": true,
+      "difficulty": false
+    },
+    "mutation": "withdraw-protocol"
+  },
+  {
+    "op": "device",
+    "want": null,
+    "args": {
+      "id": "study-0",
+      "device": "modified-GTU-0077"
+    },
+    "mutation": "conflict"
+  },
+  {
+    "op": "size",
+    "want": "withhold",
+    "args": {
+      "id": "SUSB-detail-04",
+      "count": 14,
+      "basis": "enterprise-employment",
+      "edition": "2017"
+    },
+    "mutation": "withdraw-band"
+  },
+  {
+    "op": "client",
+    "want": "contradicted",
+    "args": {
+      "exclusions": {
+        "injury": true
+      }
+    },
+    "mutation": null
+  },
+  {
+    "op": "client",
+    "want": "contradicted",
+    "args": {
+      "exclusions": {
+        "difficulty": true,
+        "injury": null
+      }
+    },
+    "mutation": null
+  },
+  {
+    "op": "client",
+    "want": "unresolved",
+    "args": {
+      "exclusions": {
+        "difficulty": false
+      }
+    },
+    "mutation": null
+  },
+  {
+    "op": "client",
+    "want": "reject",
+    "args": {
+      "exclusions": {
+        "difficulty": "yes"
+      }
+    },
+    "mutation": null
+  },
+  {
+    "op": "client",
+    "want": "reject",
+    "args": {
+      "size": {}
+    },
+    "mutation": null
+  },
+  {
+    "op": "client",
+    "want": "unresolved",
+    "args": {
+      "setting": {}
+    },
+    "mutation": null
+  },
+  {
+    "op": "client",
+    "want": "unresolved",
+    "args": {
+      "days": {
+        "days": null
+      }
+    },
+    "mutation": null
+  },
+  {
+    "op": "client",
+    "want": "unresolved",
+    "args": {
+      "device": {
+        "device": "modified-GTU-0077"
+      }
+    },
+    "mutation": "withdraw-protocol"
+  },
+  {
+    "op": "client",
+    "want": "unresolved",
+    "args": {
+      "setting": {
+        "setting": "field"
+      }
+    },
+    "mutation": "conflict"
+  },
+  {
+    "op": "client",
+    "want": "reject",
+    "args": {
+      "effective": {
+        "day": 20170229
+      }
+    },
+    "mutation": null
+  },
+  {
+    "op": "omitted",
+    "want": "unresolved",
+    "args": {
+      "days": {
+        "days": 3
+      }
+    },
+    "mutation": null
+  },
+  {
+    "op": "demo",
+    "want": true,
+    "args": {},
+    "mutation": null
+  }
+]

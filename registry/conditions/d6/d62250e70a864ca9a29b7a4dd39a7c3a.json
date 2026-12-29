@@ -1,0 +1,17 @@
+{
+  "claim_sha256": "33c185ea36508b040ee6e735cdb7fe3953051637d85e1dcba3ebdbd8269f65e9",
+  "groups": {},
+  "manual": "Measured minimum 39 descriptive only. Keep Experiment 2 separate. No evidence of split exposure.",
+  "measures": {},
+  "no": [],
+  "observed": [
+    "keyboard-deconstruction",
+    "regular-and-altered",
+    "experiment-1"
+  ],
+  "yes": [
+    "keyboard-deconstruction",
+    "regular-and-altered",
+    "experiment-1"
+  ]
+}

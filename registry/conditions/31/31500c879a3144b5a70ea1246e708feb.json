@@ -1,0 +1,84 @@
+{
+  "claim_sha256": "0346d1070f0e0ca6a33c6203a6a9b53bd295475fd182b4e9e7475af6b36b8b28",
+  "groups": {
+    "additional": [
+      "all",
+      "psychiatric-disorder",
+      "illiteracy"
+    ],
+    "electrophysiology": [
+      "any",
+      "moderate-positive-electrophysiology",
+      "severe-positive-electrophysiology"
+    ],
+    "exclusions-clear": [
+      "all",
+      "prior",
+      "additional"
+    ],
+    "hand": [
+      "any",
+      "dominant-hand-cts",
+      "writing-hand-cts"
+    ],
+    "prior": [
+      "all",
+      "surgically-treated-recurrent-cts",
+      "concurrent-compressive-neuropathy-same-limb"
+    ],
+    "smartphone": [
+      "all",
+      "daily-smartphone-communication",
+      "daily-smartphone-recreation"
+    ],
+    "symptoms": [
+      "any",
+      "persistent-despite-nonoperative-care",
+      "worsening-despite-nonoperative-care"
+    ]
+  },
+  "legacy": {},
+  "manual": "January–June 2021 cohort. Italian wording ambiguous. Overlapping frequency bands at 3 and 5 cannot assign unique group. Use times per week, never days. No diagnosis inferred.",
+  "measures": {
+    "age": {
+      "high": 70,
+      "low": 18,
+      "uncertain": [],
+      "unit": "years"
+    },
+    "electronic-typing": {
+      "high": null,
+      "low": 2,
+      "uncertain": [],
+      "unit": "times-per-week"
+    },
+    "qwerty-use": {
+      "high": null,
+      "low": 4,
+      "uncertain": [],
+      "unit": "times-per-week"
+    }
+  },
+  "no": [
+    "surgically-treated-recurrent-cts",
+    "concurrent-compressive-neuropathy-same-limb",
+    "psychiatric-disorder",
+    "illiteracy"
+  ],
+  "observed": [
+    "italian-tertiary-center"
+  ],
+  "pair": "protocol-32-access",
+  "yes": [
+    "dominant-hand-cts",
+    "writing-hand-cts",
+    "open-surgery-candidate",
+    "moderate-positive-electrophysiology",
+    "severe-positive-electrophysiology",
+    "persistent-despite-nonoperative-care",
+    "worsening-despite-nonoperative-care",
+    "daily-smartphone-communication",
+    "daily-smartphone-recreation",
+    "italian-tertiary-center"
+  ]
+}

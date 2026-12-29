@@ -1,6 +1,6 @@
 # Integration controls
 
-The owner authorized the Measurement Index review model for Context Index on 2026-12-29. Repository ruleset 30766626 targets refs/heads/main. It requires PRs, resolution of review threads, a current base, Context validation and Evidence / SCES validation from GitHub Actions application 15368. Deletion and non-fast-forward updates are blocked. There are no bypass actors. Required GitHub approvals are zero and mandatory last-push approval is disabled.
+The owner authorized the Measurement Index review model for Context Index on 2026-12-29. Repository ruleset 30766626 targets refs/heads/main. It requires PRs, resolution of review threads, a current base, Context validation, Evidence / SCES validation and qualification / Knowledge conformance from GitHub Actions application 15368. Deletion and non-fast-forward updates are blocked. There are no bypass actors. Required GitHub approvals are zero and mandatory last-push approval is disabled.
 
 GitHub therefore does not enforce independent review through collaborator approvals. Require a separate authenticated Codex execution for technical control changes and preserve exact candidate, underlying execution and decision. Require independent scientific inspection of every material assertion. Check source, controls, workflow pins, job identity and results again on integration. A passing check cannot grant publication rights. Never use fixture verification as production acceptance.
 

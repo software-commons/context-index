@@ -1,0 +1,15 @@
+{
+  "claim_sha256": "a80d41219e0919887a3c089d8a2c876e5ac2283a78a76949c79a3ae0d1db2e53",
+  "groups": {},
+  "manual": "Health wording requires direct confirmation. Screening does not establish diagnosis. Fixed split, adjustable split and vertically inclined arms separate. Recruitment and job history descriptive.",
+  "measures": {},
+  "no": [],
+  "observed": [
+    "qwerty-control",
+    "one-random-alternative"
+  ],
+  "yes": [
+    "qwerty-control",
+    "one-random-alternative"
+  ]
+}

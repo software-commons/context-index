@@ -1,0 +1,17 @@
+{
+  "claim_sha256": "c91a21d351533d6e57b138c39f1035d9fd7fd000d4e2b22c7532dbe00e33f455",
+  "groups": {},
+  "manual": "Reported characteristics only. Non-touch input does not imply no keyboard use.",
+  "measures": {},
+  "no": [],
+  "observed": [
+    "pc",
+    "e-prime",
+    "overlapping-and-nonoverlapping-mappings"
+  ],
+  "yes": [
+    "pc",
+    "e-prime",
+    "overlapping-and-nonoverlapping-mappings"
+  ]
+}

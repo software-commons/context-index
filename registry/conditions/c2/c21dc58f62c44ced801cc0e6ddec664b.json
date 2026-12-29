@@ -1,0 +1,32 @@
+{
+  "claim_sha256": "5363fb467a43215bfc2d15d10293eff9613bead4d16aaa334623608c7cc2f4a3",
+  "groups": {
+    "method": [
+      "all",
+      "consistent-alphabetic-japanese-input",
+      "touch-typing"
+    ]
+  },
+  "legacy": {},
+  "manual": "Reported characteristics only. Non-touch input does not imply no keyboard use.",
+  "measures": {},
+  "no": [
+    "touch-typing"
+  ],
+  "observed": [
+    "native-japanese",
+    "college-student",
+    "course-requirement",
+    "normal-or-corrected-vision",
+    "consistent-alphabetic-japanese-input",
+    "touch-typing"
+  ],
+  "pair": "protocol-42-access",
+  "yes": [
+    "native-japanese",
+    "college-student",
+    "course-requirement",
+    "normal-or-corrected-vision",
+    "consistent-alphabetic-japanese-input"
+  ]
+}

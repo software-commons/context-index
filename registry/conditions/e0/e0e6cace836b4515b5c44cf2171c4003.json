@@ -1,0 +1,14 @@
+{
+  "claim_sha256": "1e73ad892eaa7988dd4b54605a449375ad39fc7e1363f0624fff8d48af51a18f",
+  "groups": {},
+  "legacy": {},
+  "manual": "Experiment 1 only. Pool and measured 16.4–109.8 WPM descriptive. Separate Dvorak experiment. No measured recruitment floor. Formal training and reported ability are recruitment requests.",
+  "measures": {},
+  "no": [],
+  "observed": [],
+  "pair": "protocol-7-access",
+  "yes": [
+    "formal-touch-training",
+    "self-reported-40-wpm-ability"
+  ]
+}

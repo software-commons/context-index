@@ -7,12 +7,14 @@ import re
 from commons_engine import Engine, VERSION, digest, encode, parse
 from jsonschema import Draft202012Validator
 from context import field, arg, expr
+from applicability import EXTRA, catalog, project_plan, expand, valid_date, select
 
 ROOT = Path(__file__).resolve().parents[1]
 DATASET = "context-index"
 PROFILE = "1.0.0"
-RULES = "1.0.0"
+RULES = "1.1.0"
 TYPES = dict.fromkeys("kind scheme edition code basis frame device setting geography assistive".split(), "string")
+TYPES.update(EXTRA)
 TYPES.update(dict.fromkeys("minimum maximum days speed effective".split(), "integer"))
 TYPES.update({"undecided": "boolean", "open": "boolean", "aggregate": "boolean", "active": "boolean"})
 
@@ -48,6 +50,8 @@ def inventory(root, selection=None):
         if uid in rows or path != registry / uid[:2] / f"{uid}.json":
             raise ValueError("Duplicate ID or invalid shard")
         claim = resolve(root, item["claim"])
+        if item["status"] != "active":
+            raise ValueError("Retired record in active inventory")
         if digest(encode(claim)) != item["sha256"] or claim["subject"] != "e-" + uid:
             raise ValueError(f"Stale claim {uid}")
         data = parse(claim["value"].encode())
@@ -74,7 +78,7 @@ def inventory(root, selection=None):
     return rows, keys
 
 
-def associations(rows, keys):
+def associations(rows, keys, plans):
     edges = defaultdict(list)
 
     def connect(a, b, relation, inverse):
@@ -87,15 +91,12 @@ def associations(rows, keys):
             connect(uid, keys[target], "successor", "predecessor")
         if "occupation" in data:
             connect(uid, keys[data["occupation"]], "classified-under", "profile")
-        if data["key"].startswith("protocol-") and data["kind"] == "cohort":
-            connect(uid, keys[data["key"].removesuffix("cohort") + "access"], "protocol", "population")
-        if data["key"] in ("study-0", "study-2"):
-            connect(uid, keys[{"study-0": "study-1", "study-2": "study-3"}[data["key"]]],
-                    "protocol", "population")
+        if "pair" in plans.get(data["key"], {}):
+            connect(uid, keys[plans[data["key"]]["pair"]], "protocol", "population")
     return edges
 
 
-def rules(keys):
+def rules(plans, rows):
     ops = {}
 
     def add(name, kind, explanation, evidence=None, **spec):
@@ -114,7 +115,14 @@ def rules(keys):
         relation="protocol")
 
     def rule(name, why, inputs, expression, evidence=None, output="boolean"):
-        add(name, "rule", why, evidence, inputs=inputs, expression=expression, output=output)
+        fallback = field("unknownText" if output == "string" else "undecided")
+        active = field("active")
+        if name in {"size", "overlap"}:
+            active = expr("all", active, expr("eq", field("kind"), {"const": "size"}),
+                          *(expr("not", expr("eq", arg(k), {"const": ""}))
+                            for k in inputs if inputs[k] == "string"))
+        add(name, "rule", why, evidence, inputs=inputs, expression=select(active, expression, fallback),
+            output=output)
 
     def const(value):
         return {"const": value}
@@ -152,39 +160,32 @@ def rules(keys):
          dict(frame="string", lower="integer", upper="integer"),
          choose(bad, "invalid", choose(expr("not", equal("frame")), "unknown",
                 choose(disjoint, "disjoint", relation))), output="string")
-    keyboard = [keys["study-0"], keys["study-1"]]
     vocabulary = {
         "device": ("modified-GTU-0077", "SKR-4200U", "GTU-0077", "standard"),
         "setting": ("laboratory", "field"),
         "geography": ("US-CA", "US-NY"),
         "assistive": ("eye-gaze-AAC", "switch"),
     }
-    for name, explanation in [
-        ("device", "Match the modified split test keyboard, distinct from the practice model."),
-        ("setting", "Limit consideration to the recorded study setting."),
-        ("geography", "Compare the documented geographic scope. Do not infer it from an employer."),
-        ("assistive", "Compare the explicit access condition. Absence cannot establish ability.")
-    ]:
-        known = expr("any", *(expr("eq", arg(name), const(x)) for x in vocabulary[name]))
-        rule(name, explanation, {name: "string"},
-             expr("if", known, equal(name), field("undecided")))
-    for name, why in [("days", "At least three days of split-keyboard experience."),
-                      ("speed", "At least 40 net WPM in the specified ten-minute practice screen.")]:
-        rule(name, why, {name: "integer"}, expr("if", expr("lt", arg(name), const(0)),
-             field("undecided"), expr("lte", field(name), arg(name))), keyboard)
-    rule("exclusions", "Self-reported current injury in the listed areas or difficulty typing all day excludes.",
+    for name, terms in vocabulary.items():
+        known = expr("contains", const(list(terms)), arg(name))
+        rule(name, f"Compare the recorded {name} only where a controlled value is supplied.",
+             {name: "string"}, select(known, equal(name)))
+    for name in ("days", "speed"):
+        rule(name, f"Compare {name} only against the specified screen and unit for this record.",
+             {name: "integer"}, select(expr("lte", const(0), arg(name)), expr("lte", field(name), arg(name))))
+    rule("exclusions", "Where this exclusion screen applies, either positive report is sufficient.",
          dict(injury="boolean", difficulty="boolean"),
-         expr("if", expr("eq", field("code"), const("study-0")),
-              expr("not", expr("any", arg("injury"), arg("difficulty"))), field("undecided")), keyboard)
-    rule("effective", "Check the delayed effective date of the revised text, distinct from compliance. "
-         "This lower bound gives no current legal determination.",
-         dict(day="integer"), expr("lte", field("effective"), arg("day")), [keys["ci01-delay"]])
+         select(field("exclusions"), expr("not", expr("any", arg("injury"), arg("difficulty")))))
+    rule("effective", "Historical lower bound only where recorded. No determination of current effect.",
+         dict(day="integer"), select(valid_date(arg("day")), expr("lte", field("effective"), arg("day"))))
+    expand(rule, plans, rows)
     return ops
 
 
 def project(rows, keys, snapshot, edition):
     ledger = {"policy": dict(status="policy", revision=RULES, locator="context/interpretation")}
-    edges = associations(rows, keys)
+    plans = catalog(rows, keys)
+    edges = associations(rows, keys, plans)
     output = []
     aliases_seen = set()
     for uid, row in sorted(rows.items()):
@@ -198,18 +199,13 @@ def project(rows, keys, snapshot, edition):
                       active=row["status"] == "active")
         if d["kind"] == "size":
             values.update(open=d["maximum"] is None, frame="SUSB-2017-enterprise-employment")
-        if key == "study-0":
-            values.update(device="modified-GTU-0077", setting="laboratory", days=3, speed=40)
-        if key == "study-2":
-            values.update(assistive="eye-gaze-AAC")
-        if key in ("ci01-state-ca", "ci01-state-ny"):
-            values.update(geography=row["scope"]["territory"])
-        if key == "ci01-delay":
-            values.update(effective=20170321)
+        project_plan(d, plans, values)
         facts = {k: dict(value=values.get(k), evidence=[uid]) for k in TYPES}
-        if key == "study-0":
+        if d["kind"] == "cohort":
+            pair = plans[key]["pair"]
             for k in ("device", "setting"):
-                facts[k]["evidence"].append(keys["study-1"])
+                if k in plans[pair].get("legacy", {}):
+                    facts[k] = dict(value=plans[pair]["legacy"][k], evidence=[uid, keys[pair]])
         aliases = {key, *row["aliases"]}
         if "code" in d:
             scoped = "/".join(d[k] for k in ("owner", "scheme", "edition", "code"))
@@ -219,11 +215,11 @@ def project(rows, keys, snapshot, edition):
             aliases.update([d["code"], scoped])
         output.append(dict(id=uid, label=row["label"], aliases=sorted(aliases), facts=facts,
                            links=sorted(edges[uid], key=lambda x: (x["relation"], x["id"])), evidence=[uid]))
-    ops = rules(keys)
+    ops = rules(plans, rows)
     rich = encode(rows)
     doc = dict(contract="software-commons/1.0", dataset=DATASET, edition=edition, source=snapshot,
                attachments={"context.json": digest(rich)}, requires=sorted({v["kind"] for v in ops.values()}),
-               schema=dict(id="context-index/conditions", edition=PROFILE, fields=TYPES),
+               schema=dict(id="context-index/conditions", edition="1.1.0", fields=TYPES),
                rules=dict(edition=RULES, operations=ops), records=output, evidence=ledger,
                coverage=dict(scope="US occupational and publishing slices and documented study populations",
                              limitations=["Eligibility for consideration only", "Use context.json for original conditions, sampling, exclusions, uncertainty and directional cardinalities."],

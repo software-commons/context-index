@@ -1,0 +1,155 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "claim_sha256": {
+      "pattern": "^[a-f0-9]{64}$",
+      "type": "string"
+    },
+    "codes": {
+      "additionalProperties": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "type": "object"
+    },
+    "consistent": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 2,
+      "minItems": 2,
+      "type": "array",
+      "uniqueItems": true
+    },
+    "groups": {
+      "additionalProperties": {
+        "items": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "maxItems": 3,
+        "minItems": 3,
+        "type": "array"
+      },
+      "type": "object"
+    },
+    "legacy": {
+      "additionalProperties": false,
+      "properties": {
+        "assistive": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "days": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "device": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "effective": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "exclusions": {
+          "const": true
+        },
+        "geography": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "setting": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "speed": {
+          "minLength": 1,
+          "type": "string"
+        }
+      },
+      "required": [],
+      "type": "object"
+    },
+    "manual": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "measures": {
+      "additionalProperties": {
+        "additionalProperties": false,
+        "properties": {
+          "high": {
+            "minimum": 0,
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "low": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "uncertain": {
+            "items": {
+              "minimum": 0,
+              "type": "integer"
+            },
+            "type": "array",
+            "uniqueItems": true
+          },
+          "unit": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": [
+          "high",
+          "low",
+          "uncertain",
+          "unit"
+        ],
+        "type": "object"
+      },
+      "type": "object"
+    },
+    "no": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "type": "array",
+      "uniqueItems": true
+    },
+    "observed": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "type": "array",
+      "uniqueItems": true
+    },
+    "pair": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "yes": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "type": "array",
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "claim_sha256",
+    "groups",
+    "manual",
+    "measures",
+    "no",
+    "yes"
+  ],
+  "type": "object"
+}

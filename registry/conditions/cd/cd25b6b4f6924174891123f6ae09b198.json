@@ -1,0 +1,56 @@
+{
+  "claim_sha256": "dcbc3b923f1c5a277a91cdbf1bdbb2f760c63f80769bc41ff76ab284020dca4a",
+  "groups": {
+    "activity": [
+      "any",
+      "creation",
+      "operation"
+    ],
+    "agency-activity": [
+      "all",
+      "covered-federal-agency",
+      "activity"
+    ],
+    "alternative": [
+      "any",
+      "nonvisual-operation-and-retrieval",
+      "assistive-support-for-blind-or-visually-impaired"
+    ],
+    "bounded-route": [
+      "all",
+      "agency-activity",
+      "exceptions-reviewed-and-cleared"
+    ],
+    "creation": [
+      "any",
+      "develop",
+      "procure"
+    ],
+    "operation": [
+      "any",
+      "maintain",
+      "use"
+    ]
+  },
+  "manual": "Historical scope only. Agency coverage, exceptions and equivalent facilitation need separate evidence. Activity alternatives are disjunctive. An alternative must be confirmed. Original standard only.",
+  "measures": {
+    "original-effective": {
+      "high": null,
+      "low": 20010220,
+      "uncertain": [],
+      "unit": "YYYYMMDD"
+    }
+  },
+  "no": [],
+  "observed": [],
+  "yes": [
+    "covered-federal-agency",
+    "develop",
+    "procure",
+    "maintain",
+    "use",
+    "nonvisual-operation-and-retrieval",
+    "assistive-support-for-blind-or-visually-impaired",
+    "exceptions-reviewed-and-cleared"
+  ]
+}

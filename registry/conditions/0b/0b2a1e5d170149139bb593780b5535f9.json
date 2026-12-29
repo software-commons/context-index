@@ -1,0 +1,27 @@
+{
+  "claim_sha256": "130c33c88888b474e7f74c8b47bdc255efe76cba8527935e6d5c267091ae3d20",
+  "groups": {},
+  "manual": "Use only the named arm. School recruitment descriptive. Prior keyboard use possible. Data loss separate from eligibility. School breaks 2020/21 or 2021/22. Device unspecified.",
+  "measures": {
+    "training": {
+      "high": 2,
+      "low": 2,
+      "uncertain": [],
+      "unit": "weeks"
+    }
+  },
+  "no": [],
+  "observed": [
+    "middle-row-qwertz",
+    "holiday-training",
+    "baseline-corrections-allowed",
+    "baseline-no-spelling-or-prediction",
+    "training"
+  ],
+  "yes": [
+    "middle-row-qwertz",
+    "holiday-training",
+    "baseline-corrections-allowed",
+    "baseline-no-spelling-or-prediction"
+  ]
+}

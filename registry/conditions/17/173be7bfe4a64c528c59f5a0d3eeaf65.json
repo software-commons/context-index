@@ -1,0 +1,19 @@
+{
+  "claim_sha256": "332c6ff5deaea56a1212ff947c887f199124f934f4e043fd4894d1af9424e18d",
+  "groups": {},
+  "manual": "Sample description only. Target mobility population untested. Experience and recruitment unknown.",
+  "measures": {},
+  "no": [],
+  "observed": [
+    "personalizable-interface",
+    "calibration",
+    "click-test",
+    "regular-and-alternative-text-entry"
+  ],
+  "yes": [
+    "personalizable-interface",
+    "calibration",
+    "click-test",
+    "regular-and-alternative-text-entry"
+  ]
+}

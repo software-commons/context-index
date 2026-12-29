@@ -1,0 +1,29 @@
+{
+  "claim_sha256": "1e4fbe872bbfdf98922bc38eca26a220664baa90f559afb028872b39eaf62efa",
+  "groups": {},
+  "legacy": {
+    "effective": "effective"
+  },
+  "manual": "Historical scope only. Delayed lower bound only. Do not use March 20.",
+  "measures": {
+    "compliance": {
+      "high": null,
+      "low": 20180118,
+      "uncertain": [],
+      "unit": "YYYYMMDD"
+    },
+    "effective": {
+      "high": null,
+      "low": 20170321,
+      "uncertain": [],
+      "unit": "YYYYMMDD"
+    }
+  },
+  "no": [
+    "section-255"
+  ],
+  "observed": [],
+  "yes": [
+    "section-508"
+  ]
+}

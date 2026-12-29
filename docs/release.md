@@ -2,9 +2,13 @@
 
 Use this edition for evaluation and historical comparison. No publication authorization accompanies these files. A true predicate is only a scoped result. Preserve unresolved conditions and the approval state returned by the interpreter.
 
+## Changes from the first candidate
+
+The evidence remains unchanged. This candidate introduces projection schema and rules 1.1.0. Retain the first archive for historical replay only. Obtain new external decisions. A sufficient exclusion is decisive even with another answer missing. The client exposes both successor candidates.
+
 ## Read without code
 
-Read registry/coverage/current.json and research/closure.md for denominators. Inspect knowledge/context.json for complete records and knowledge/knowledge.json for the declarative projection and evidence ledger. The [register](interpretation.md) defines all 18 operations, units, controlled terms, exclusions and roles. knowledge/cases.json has 84 reference requests. Follow each ID through qualification/candidate.json to its exact claim, source and review paths. The same file lists input, operation, result and artifact hashes. Its own digest and the offline archive digest belong in external custody. The SCES selection binds the pre-selection Git commit. SCES claims and qualification reports live under sces/releases/context-v1-0-0/.
+Read registry/coverage/current.json and research/closure.md for denominators. Inspect knowledge/context.json for complete records and knowledge/knowledge.json for the declarative projection and evidence ledger. The [register](interpretation.md) and [applicability supplement](applicability.md) define all 24 operations, units, controlled terms, exclusions and roles. knowledge/cases.json has 176 reference requests. Follow each ID through qualification/candidate.json to its exact claim, source and review paths. The same file lists input, operation, result and artifact hashes. Its own digest and the offline archive digest belong in external custody. The SCES selection binds the pre-selection Git commit. SCES claims and qualification reports live under sces/releases/context-v1-0-0/.
 
 ## Offline replay
 
@@ -46,7 +50,7 @@ A host must obtain an authenticated current allowlist separately. Verify status,
 
 ## Provenance
 
-The frozen source is a3b10a38aea102d0794d2490d2ea49ab9b7b123d. Technical execution 01a2c058-f6d0-7dd2-964a-ee5f50d98449 reviewed the identical tree at 79ac33c3f2cb8cbeabb9a49f6167237b0beff92e and reproduced 196 admissions and 19 tests. Scientific execution 01a2c059-0d45-7603-8388-93274d17f4a6 independently reconstructed all 84 reference outcomes and checked original evidence for key thresholds. The 196 individual decision paths remain authoritative for record-level scope. These source reviews precede output review.
+The frozen evidence source is a3b10a38aea102d0794d2490d2ea49ab9b7b123d. Technical execution 01a2c058-f6d0-7dd2-964a-ee5f50d98449 reviewed the identical tree at 79ac33c3f2cb8cbeabb9a49f6167237b0beff92e and reproduced 196 admissions and 19 tests. Scientific execution 01a2c059-0d45-7603-8388-93274d17f4a6 independently reconstructed the original 84 reference outcomes and checked original evidence for key thresholds. The 196 individual decision paths remain authoritative for record-level scope. These source reviews precede output review.
 
 Original code is Apache-2.0. Original data and documentation are CC BY 4.0. See LICENSE, LICENSES, NOTICE and the individual source records for upstream terms. The 20 supplemental studies contribute structured methods facts and citations only. Follow publisher attribution and third-party restrictions for original material. No licensed article text or participant-level data is supplied as an attachment.
 

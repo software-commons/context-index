@@ -1,0 +1,33 @@
+{
+  "claim_sha256": "d5f067ba733204e6a2c843823a45ca22196a9e588f371dbf84007d090f1c58fc",
+  "groups": {
+    "universe": [
+      "all",
+      "age",
+      "work"
+    ],
+    "work": [
+      "all",
+      "worker",
+      "at-work-reference-week"
+    ]
+  },
+  "manual": "ACS item 31. Multiple-site routing requires schedule information and the applicable branch. Residence and headquarters cannot determine actual workplace.",
+  "measures": {
+    "age": {
+      "high": null,
+      "low": 16,
+      "uncertain": [],
+      "unit": "years"
+    }
+  },
+  "no": [],
+  "observed": [],
+  "yes": [
+    "worker",
+    "at-work-reference-week",
+    "actual-worksite",
+    "most-hours-site",
+    "regular-daily-multiple-starting-address"
+  ]
+}

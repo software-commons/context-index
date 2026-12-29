@@ -1,0 +1,42 @@
+{
+  "claim_sha256": "97a97eeccd967d03ac2c2cf30d69c6f2dff6a5b7e724c67f42d3190a8bc33ca7",
+  "groups": {},
+  "legacy": {},
+  "manual": "Sample features and laptop confirmation. Do not equate desktop and laptop tests. Prior tablet experience not implied. Position assignment distinct from ability.",
+  "measures": {
+    "age": {
+      "high": 31,
+      "low": 20,
+      "uncertain": [],
+      "unit": "years"
+    },
+    "laptop-touch-10min": {
+      "high": null,
+      "low": 3501,
+      "uncertain": [],
+      "unit": "hundredth-wpm"
+    },
+    "prior-week-maximum-lift": {
+      "high": 5000,
+      "low": 0,
+      "uncertain": [],
+      "unit": "grams"
+    }
+  },
+  "no": [
+    "neck-back-buttocks-extremities-musculoskeletal-history",
+    "same-regions-nonspecific-pain-six-months"
+  ],
+  "observed": [
+    "right-handed",
+    "neck-back-buttocks-extremities-musculoskeletal-history",
+    "same-regions-nonspecific-pain-six-months",
+    "age",
+    "prior-week-maximum-lift",
+    "laptop-touch-10min"
+  ],
+  "pair": "protocol-46-access",
+  "yes": [
+    "right-handed"
+  ]
+}

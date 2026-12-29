@@ -1,0 +1,33 @@
+{
+  "claim_sha256": "70b8e33dc38519b5e417e0b3cd28e4e5a0d088ca257aa4677a8ca27af1b2be09",
+  "groups": {},
+  "manual": "Government exceptions require industry and edition review. Zero employment possible. Small multi-unit structures may be missed. Do not backdate glossary to 2017.",
+  "measures": {
+    "multi-unit": {
+      "high": null,
+      "low": 2,
+      "uncertain": [],
+      "unit": "establishments"
+    },
+    "single-unit": {
+      "high": 1,
+      "low": 1,
+      "uncertain": [],
+      "unit": "establishments"
+    }
+  },
+  "no": [
+    "self-employed",
+    "private-household-employee",
+    "railroad-employee",
+    "agricultural-production-employee"
+  ],
+  "observed": [],
+  "yes": [
+    "business-register",
+    "enterprise-employment",
+    "establishment-location",
+    "march-12-pay-period",
+    "government-511130-exception"
+  ]
+}

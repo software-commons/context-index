@@ -20,7 +20,8 @@ def ledger(root):
     report = read(report_dir / "qualification.json")
     if report["policy_sha256"] != BUNDLE or reader.identity["approval"] is not None:
         raise ValueError("Policy or preapproval state changed")
-    if check(rich) != 44:
+    coverage = read(root / "registry/coverage/current.json")["frame"]
+    if check(rich) != coverage["socLinks"] + coverage["naicsLinks"]:
         raise ValueError("Reconcile directional inventory")
     bindings = {}
     deadlines = set()
@@ -60,7 +61,7 @@ def ledger(root):
         raise ValueError("Missing operation receipts")
     paths = [root / name for name in ("sces/publication.json", "sces/adoption.json",
              "registry/coverage/current.json", "LICENSE", "NOTICE", "AGENTS.md", "README.md")]
-    for folder in [package, report_dir, root / "schemas/domain", root / "docs", root / "LICENSES",
+    for folder in [package, report_dir, root / "registry/conditions", root / "schemas/domain", root / "docs", root / "LICENSES",
                    root / ".github/workflows", root / "tools", root / "tests", root / "research"]:
         paths.extend(p for p in folder.rglob("*") if p.is_file() and "__pycache__" not in p.parts)
     return dict(status="candidate", published=False, identity=reader.identity,

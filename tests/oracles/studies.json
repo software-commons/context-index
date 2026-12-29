@@ -1,0 +1,1435 @@
+{
+  "snapshot": "17a7a040157cd988f7b800980ae56b5cf5ee90bb111970c15e9e0d78db347138",
+  "audit": "Independent synthetic expectations grounded in paired context records only. No engine run, source certification or approval. Absence is unresolved unless an alternative independently suffices or a decisive contradiction exists.",
+  "semantics": {
+    "eligibility": "published screens only; satisfying a screen does not establish enrollment",
+    "observed": "sample characteristics and selection frame only; no implicit exclusion",
+    "setting": "reported access or procedure only",
+    "match": "specified dimension supported",
+    "contradicted": "incompatible with named dimension only",
+    "unknown": "missing, unestablished or conflicting; never a confirmed exclusion"
+  },
+  "studies": [
+    {
+      "keys": [
+        "study-0",
+        "study-1"
+      ],
+      "source": "CDC216459",
+      "claim_refs": [
+        {
+          "id": "c-c713144162aa467d85928ed2ddf30db2",
+          "kind": "claim",
+          "revision": 2
+        },
+        {
+          "id": "c-4edd562a32c24cba925e82b0e08b2bf0",
+          "kind": "claim",
+          "revision": 1
+        }
+      ],
+      "frame": "Flyers on campus, at a local temporary employment agency and in the community. Of 24 participants, 17 came from university staff, students or the public and seven from a temporary agency.",
+      "eligibility": [
+        "split use >=3 days",
+        "touch ability 40 WPM on Microsoft Natural Elite or similar split",
+        "exclude reported current injury separately for head, neck, back, arm",
+        "exclude reported difficulty typing entire day",
+        "10 min net >=40 WPM KeyOvation SKR-4200U A, Typing Workshop Deluxe"
+      ],
+      "observed": [
+        "24 selected, 17 university/public and 7 temporary agency"
+      ],
+      "setting": [
+        "lab touch",
+        "modified wider KeyOvation GTU-0077",
+        "two wrist supports",
+        "seven conditions changing opening, slope and height"
+      ],
+      "risks": [
+        "The recruitment description gives no probability sampling plan or numeric definition of an entire day. The speed test does not establish day-long endurance. The reported exclusions do not establish clinical findings.",
+        "No field, standard-only keyboard, novice or voice-only test in those seven conditions. Assistive status unspecified."
+      ],
+      "cases": [
+        {
+          "dimension": "current injury exclusion",
+          "value": "arm yes, head neck back absent",
+          "expected": "contradicted",
+          "reason": "one report suffices"
+        },
+        {
+          "dimension": "current injury exclusion",
+          "value": "neck and back no, head and arm omitted",
+          "expected": "unknown",
+          "reason": "negative subset cannot clear all sites"
+        },
+        {
+          "dimension": "practice",
+          "value": "40 net on A with correct time and device",
+          "expected": "match",
+          "reason": "below 40 excluded"
+        },
+        {
+          "dimension": "endurance",
+          "value": "10 min practice speed 62",
+          "expected": "unknown",
+          "reason": "no day-long evidence"
+        },
+        {
+          "dimension": "exposure",
+          "value": "2 days split plus 6 years standard",
+          "expected": "contradicted",
+          "reason": "standard does not count"
+        }
+      ]
+    },
+    {
+      "keys": [
+        "study-2",
+        "study-3"
+      ],
+      "source": "PMC11530652",
+      "claim_refs": [
+        {
+          "id": "c-bf131cdb521045aba69101f62c46bd73",
+          "kind": "claim",
+          "revision": 2
+        },
+        {
+          "id": "c-1bbd9a38e84543218b2b06dbfd828ffe",
+          "kind": "claim",
+          "revision": 1
+        }
+      ],
+      "frame": "Two opportunistically recruited AAC participants, separate from 19 non-AAC touchscreen participants. User study sessions ran from late 2021 to late 2022.",
+      "eligibility": [
+        "eye-gaze AAC experience",
+        "everyday communication via eye-tracking AAC",
+        "author-defined cognitive criterion"
+      ],
+      "observed": [
+        "two experienced Tobii users",
+        "19 non-AAC touchscreen participants separate"
+      ],
+      "setting": [
+        "SpeakFaster late 2021 to late 2022",
+        "lab Tobii I-16 integrated tracker AND history cleared OR field PCEye Mini IS4 Surface AND history retained"
+      ],
+      "risks": [
+        "Par67 gives no minimum frequency of use, experience duration, cognitive test or separate exclusion list. Individual descriptions do not establish additional eligibility criteria or permit inferences about personal health.",
+        "Distinct users, hardware and prediction history. No isolated setting effect. Par71 names TD Control while Par72 describes the Windows Control keyboard, so no claim of software identity."
+      ],
+      "cases": [
+        {
+          "dimension": "field configuration",
+          "value": "Surface PCEye Mini IS4 with prediction history retained",
+          "expected": "match",
+          "reason": "correct pairing"
+        },
+        {
+          "dimension": "lab configuration",
+          "value": "I-16 integrated tracker, prediction retained",
+          "expected": "contradicted",
+          "reason": "crossed histories"
+        },
+        {
+          "dimension": "field configuration",
+          "value": "Surface with PCEye Mini IS4, history omitted",
+          "expected": "unknown",
+          "reason": "field history matters"
+        },
+        {
+          "dimension": "daily life communication",
+          "value": "uses tracking for games only",
+          "expected": "contradicted",
+          "reason": "experience alone insufficient"
+        },
+        {
+          "dimension": "cognitive criterion",
+          "value": "everyday AAC user",
+          "expected": "unknown",
+          "reason": "cannot infer from usage"
+        },
+        {
+          "dimension": "software identity",
+          "value": "TD Control equals Windows Control",
+          "expected": "unknown",
+          "reason": "different text in Par71 and Par72"
+        }
+      ]
+    },
+    {
+      "keys": [
+        "protocol-2-cohort",
+        "protocol-2-access"
+      ],
+      "source": "doi:10.1109/TVCG.2022.3203101",
+      "claim_refs": [
+        {
+          "id": "c-dbba8363bdcc437994b54393917ebd1d",
+          "kind": "claim",
+          "revision": 1
+        },
+        {
+          "id": "c-a23f9cba089d47dbb9469994f12cf167",
+          "kind": "claim",
+          "revision": 1
+        }
+      ],
+      "frame": "Five pilot high performers invited alongside novices who had not participated in pilots, 10 total.",
+      "eligibility": [],
+      "observed": [
+        "headset experience both groups",
+        "21 to 25",
+        "right-handed non-pilot novices vs invited top five pilot performers"
+      ],
+      "setting": [
+        "six daily sessions",
+        "HTC Vive Focus 3 controller entry"
+      ],
+      "risks": [
+        "Novice here refers to pilot exposure. Prior headset experience was present in both groups. Avoid adding pilot and follow-up counts."
+      ],
+      "cases": [
+        {
+          "dimension": "novice arm",
+          "value": "right-handed, experienced headset, no pilots",
+          "expected": "match",
+          "reason": "novice refers to pilot participation"
+        },
+        {
+          "dimension": "novice arm",
+          "value": "right-handed, pilot once",
+          "expected": "contradicted",
+          "reason": "participation rules out nonpilot"
+        },
+        {
+          "dimension": "expert arm",
+          "value": "any pilot",
+          "expected": "unknown",
+          "reason": "performance and invitation missing"
+        }
+      ]
+    },
+    {
+      "keys": [
+        "protocol-4-cohort",
+        "protocol-4-access"
+      ],
+      "source": "PMC6904487",
+      "claim_refs": [
+        {
+          "id": "c-4198724ef6e04a0c90c17c4ade442557",
+          "kind": "claim",
+          "revision": 1
+        },
+        {
+          "id": "c-420d36a467e749a1a2c969d354628a2a",
+          "kind": "claim",
+          "revision": 2
+        }
+      ],
+      "frame": "Experiment 1, 17 volunteers. Source pool unspecified in passage.",
+      "eligibility": [],
+      "observed": [
+        "Experiment 1 volunteers",
+        "QWERTY familiar",
+        "BCI naive"
+      ],
+      "setting": [
+        "noninvasive visual QWERTY speller",
+        "28 keys",
+        "initial template training and classification only"
+      ],
+      "risks": [
+        "Keyboard familiarity does not establish BCI experience or AAC reliance. Keep the second social BCI experiment separate.",
+        "Limited to the initial speller stages. Excludes subsequent tasks and Experiment 2. No inference about reliance on communication aids."
+      ],
+      "cases": [
+        {
+          "dimension": "stage",
+          "value": "Experiment 1 initial template training",
+          "expected": "match",
+          "reason": "inside initial stages"
+        },
+        {
+          "dimension": "sample",
+          "value": "QWERTY familiar, extensive BCI use",
+          "expected": "contradicted",
+          "reason": "sample new to BCI"
+        },
+        {
+          "dimension": "BCI experience",
+          "value": "QWERTY expert only",
+          "expected": "unknown",
+          "reason": "separate familiarity"
+        },
+        {
+          "dimension": "stage",
+          "value": "Experiment 2 training",
+          "expected": "contradicted",
+          "reason": "different experiment"
+        }
+      ]
+    },
+    {
+      "keys": [
+        "protocol-6-cohort",
+        "protocol-6-access"
+      ],
+      "source": "CDC200370",
+      "claim_refs": [
+        {
+          "id": "c-e50f09fbac44493689a41c5d27306984",
+          "kind": "claim",
+          "revision": 1
+        },
+        {
+          "id": "c-b97b630c8a954de9b53cf47fa931bbe7",
+          "kind": "claim",
+          "revision": 1
+        }
+      ],
+      "frame": "Two 26-person laboratory groups. Recruitment channel unresolved.",
+      "eligibility": [
+        "18 through 65",
+        "no upper extremity symptoms",
+        "women right middle finger length <7.71 OR PIP breadth <1.93 cm, equality disputed",
+        "men right middle finger length >=8.37 OR PIP breadth >=2.24 cm"
+      ],
+      "observed": [
+        "experienced touch typists",
+        "26 per hand and sex group"
+      ],
+      "setting": [
+        "laboratory",
+        "five principally vertical spacing conditions"
+      ],
+      "risks": [
+        "Abstract uses ≤ where Methods specifies < for women. Equality remains unresolved. Do not borrow Part 1 thresholds, recruitments or eligibility. Sampling route unresolved. Hand dimensions and group confounded."
+      ],
+      "cases": [
+        {
+          "dimension": "women cm",
+          "value": "7.71 and 2.0",
+          "expected": "unknown",
+          "reason": "abstract includes equality methods do not"
+        },
+        {
+          "dimension": "women cm",
+          "value": "7.71 and 1.92",
+          "expected": "match",
+          "reason": "breadth sufficient under both"
+        },
+        {
+          "dimension": "women cm",
+          "value": "7.72 and 1.94",
+          "expected": "contradicted",
+          "reason": "neither passes"
+        },
+        {
+          "dimension": "men cm",
+          "value": "length missing breadth 2.24",
+          "expected": "match",
+          "reason": "inclusive alternative"
+        },
+        {
+          "dimension": "men cm",
+          "value": "length 8.36 breadth missing",
+          "expected": "unknown",
+          "reason": "cannot rule out breadth"
+        }
+      ]
+    },
+    {
+      "keys": [
+        "protocol-7-cohort",
+        "protocol-7-access"
+      ],
+      "source": "doi:10.3758/s13414-013-0548-4",
+      "claim_refs": [
+        {
+          "id": "c-e0e6cace836b4515b5c44cf2171c4003",
+          "kind": "claim",
+          "revision": 1
+        },
+        {
+          "id": "c-0965a8c4959e4dd4817b6c4ebbab8f94",
+          "kind": "claim",
+          "revision": 1
+        }
+      ],
+      "frame": "Vanderbilt web subject pool including students and community, 100 for Experiment 1.",
+      "eligibility": [
+        "reported formal touch training",
+        "reported ability to type 40 WPM"
+      ],
+      "observed": [
+        "Experiment 1 Vanderbilt students and community volunteers",
+        "measured 16.4 to 109.8 WPM"
+      ],
+      "setting": [
+        "QWERTY free recall then typing",
+        "separate Experiment 4 Dvorak instruction"
+      ],
+      "risks": [
+        "Measured minimum contradicts treating reported ability as measured threshold. No split-device experience inferred. Do not transfer the first recruitment rule to all experiments."
+      ],
+      "cases": [
+        {
+          "dimension": "reported ability",
+          "value": "reports 40 measures 16.4",
+          "expected": "match",
+          "reason": "actual speed not screen"
+        },
+        {
+          "dimension": "reported ability",
+          "value": "measures 70 only",
+          "expected": "unknown",
+          "reason": "report absent"
+        },
+        {
+          "dimension": "experiment",
+          "value": "fourth as first",
+          "expected": "contradicted",
+          "reason": "different study procedure"
+        }
+      ]
+    },
+    {
+      "keys": [
+        "protocol-8-cohort",
+        "protocol-8-access"
+      ],
+      "source": "CDC194970",
+      "claim_refs": [
+        {
+          "id": "c-8720ec51e6c64958bfc15df341a8a569",
+          "kind": "claim",
+          "revision": 2
+        },
+        {
+          "id": "c-d7cb6b0e271d4c78b0d2c2561b3958ef",
+          "kind": "claim",
+          "revision": 2
+        }
+      ],
+      "frame": "Campus and community flyers and participants from prior studies. 37 tested.",
+      "eligibility": [
+        "men",
+        "18 through 65",
+        "touch >=30 WPM",
+        "middle finger length >=8.7 OR PIP breadth >=2.3 cm",
+        "exclude reported current upper extremity musculoskeletal disorder"
+      ],
+      "observed": [
+        "37 participants including earlier studies in recruitment pool"
+      ],
+      "setting": [
+        "Part 1",
+        "five conventional QWERTY spacing conditions"
+      ],
+      "risks": [
+        "Part 1 only. Prior use of split keyboards remains unknown. The exclusion concerns reported current disorders and cannot be extended to all symptoms."
+      ],
+      "cases": [
+        {
+          "dimension": "hand cm",
+          "value": "8.6 and 2.30",
+          "expected": "match",
+          "reason": "inclusive breadth suffices"
+        },
+        {
+          "dimension": "hand cm",
+          "value": "8.37 and 2.24",
+          "expected": "contradicted",
+          "reason": "Part 2 limits inapplicable"
+        },
+        {
+          "dimension": "reported current disorder",
+          "value": "symptoms only",
+          "expected": "unknown",
+          "reason": "symptoms do not establish disorder"
+        },
+        {
+          "dimension": "reported current disorder",
+          "value": "yes, age omitted",
+          "expected": "contradicted",
+          "reason": "decisive exclusion"
+        }
+      ]
+    },
+    {
+      "keys": [
+        "protocol-13-cohort",
+        "protocol-13-access"
+      ],
+      "source": "CDC191584",
+      "claim_refs": [
+        {
+          "id": "c-8d08b84df3a64af7831a91fde6867384",
+          "kind": "claim",
+          "revision": 1
+        },
+        {
+          "id": "c-5786a21a31e944eea1b9dfc43c3e6f39",
+          "kind": "claim",
+          "revision": 1
+        }
+      ],
+      "frame": "10 participants. Screening before scheduling. Recruitment channel unconfirmed.",
+      "eligibility": [
+        "standard keyboard >=20 h/week",
+        "ten-digit touch >=45 WPM",
+        "Nordic Questionnaire",
+        "negative Phalen and/or Tinel",
+        "no reported median nerve symptoms",
+        "exclude work-related MSD signs, severe hand injury, severe wrist injury, arthritis or anti-inflammatory use"
+      ],
+      "observed": [
+        "ten experienced typists screened before scheduling"
+      ],
+      "setting": [
+        "within participant laboratory QWERTY wedge slope"
+      ],
+      "risks": [
+        "Standard keyboard exposure is distinct from split experience. Recruitment and interpretation of and/or require recheck."
+      ],
+      "cases": [
+        {
+          "dimension": "keyboard hours",
+          "value": "20 hours standard per week",
+          "expected": "match",
+          "reason": "inclusive minimum"
+        },
+        {
+          "dimension": "tests",
+          "value": "negative Phalen positive Tinel",
+          "expected": "unknown",
+          "reason": "and/or uncertain"
+        },
+        {
+          "dimension": "exclusion",
+          "value": "anti-inflammatory use yes all other exclusions missing",
+          "expected": "contradicted",
+          "reason": "one suffices"
+        },
+        {
+          "dimension": "exclusion",
+          "value": "no arthritis only",
+          "expected": "unknown",
+          "reason": "other screens unknown"
+        },
+        {
+          "dimension": "keyboard hours",
+          "value": "18 standard plus 5 split",
+          "expected": "contradicted",
+          "reason": "standard hours insufficient"
+        }
+      ]
+    },
+    {
+      "keys": [
+        "protocol-18-cohort",
+        "protocol-18-access"
+      ],
+      "source": "doi:10.1016/s0268-0033(00)00012-7",
+      "claim_refs": [
+        {
+          "id": "c-74e8149937d44405acfcce1cde88cd6c",
+          "kind": "claim",
+          "revision": 1
+        },
+        {
+          "id": "c-ac5fb80ea12c43c792ed3a03ec56abbc",
+          "kind": "claim",
+          "revision": 1
+        }
+      ],
+      "frame": "15 tested. Recruitment source unconfirmed.",
+      "eligibility": [
+        "touch >=45 WPM",
+        "errors <=5%",
+        "no past upper extremity disorders"
+      ],
+      "observed": [
+        "21 to 49"
+      ],
+      "setting": [
+        "lab alternate keyboard",
+        "ten conditions",
+        "final comfort adjustment"
+      ],
+      "risks": [
+        "Adjacent study has 40 WPM threshold. Recruitment source and sample overlap unknown, similar composition cannot justify pooling."
+      ],
+      "cases": [
+        {
+          "dimension": "speed and errors",
+          "value": "45 WPM 5%",
+          "expected": "match",
+          "reason": "both boundaries inclusive"
+        },
+        {
+          "dimension": "speed and errors",
+          "value": "42 WPM 5%",
+          "expected": "contradicted",
+          "reason": "study-specific minimum 45 and inclusive error cap"
+        },
+        {
+          "dimension": "errors",
+          "value": "5.01%",
+          "expected": "contradicted",
+          "reason": "above cap"
+        },
+        {
+          "dimension": "disorder history",
+          "value": "no current symptoms",
+          "expected": "unknown",
+          "reason": "history missing"
+        },
+        {
+          "dimension": "disorder history",
+          "value": "past disorder resolved",
+          "expected": "contradicted",
+          "reason": "past counts"
+        }
+      ]
+    },
+    {
+      "keys": [
+        "protocol-19-cohort",
+        "protocol-19-access"
+      ],
+      "source": "doi:10.1016/s0268-0033(00)00011-5",
+      "claim_refs": [
+        {
+          "id": "c-e016b86d4741461bb28f2fd86c57b30c",
+          "kind": "claim",
+          "revision": 1
+        },
+        {
+          "id": "c-7842ba6fdb3648fab674ac98afa99bad",
+          "kind": "claim",
+          "revision": 1
+        }
+      ],
+      "frame": "15 volunteers. Recruitment source unconfirmed.",
+      "eligibility": [
+        "touch >=40 WPM",
+        "errors <=5%",
+        "no past upper extremity disorders"
+      ],
+      "observed": [
+        "19 to 50",
+        "none primarily data entry, most regular keyboard users"
+      ],
+      "setting": [
+        "lab keyboard angle and separation"
+      ],
+      "risks": [
+        "At least 40 WPM differs from adjacent study. Regular keyboard use described for most, employment description is not an exclusion rule."
+      ],
+      "cases": [
+        {
+          "dimension": "speed and errors",
+          "value": "40 WPM 5%",
+          "expected": "match",
+          "reason": "both boundaries inclusive"
+        },
+        {
+          "dimension": "speed and errors",
+          "value": "42 WPM 5%",
+          "expected": "match",
+          "reason": "study-specific minimum 40 and inclusive error cap"
+        },
+        {
+          "dimension": "errors",
+          "value": "5.01%",
+          "expected": "contradicted",
+          "reason": "above cap"
+        },
+        {
+          "dimension": "disorder history",
+          "value": "no current symptoms",
+          "expected": "unknown",
+          "reason": "history missing"
+        },
+        {
+          "dimension": "disorder history",
+          "value": "past disorder resolved",
+          "expected": "contradicted",
+          "reason": "past counts"
+        }
+      ]
+    },
+    {
+      "keys": [
+        "protocol-20-cohort",
+        "protocol-20-access"
+      ],
+      "source": "CDC191592",
+      "claim_refs": [
+        {
+          "id": "c-230ad1fc809f48d1bfe4946af3017a9a",
+          "kind": "claim",
+          "revision": 1
+        },
+        {
+          "id": "c-6068ae7950ee48b4b43291f5bc58f768",
+          "kind": "claim",
+          "revision": 2
+        }
+      ],
+      "frame": "90 drawn from government, hospitals, teaching institutions and companies.",
+      "eligibility": [],
+      "observed": [
+        "professional ten-digit touch",
+        "conventional keyboard work use >=2 h/workday",
+        "age 21 to 58",
+        "2 to 45 years typing job",
+        "healthy and free of musculoskeletal symptoms or pain interfering with typing",
+        "carpal tunnel screening",
+        "government hospitals teaching institutions companies"
+      ],
+      "setting": [
+        "conventional QWERTY control",
+        "one random QWERTY alternative of fixed-angle split, adjustable-angle split, vertical incline",
+        "30 per group"
+      ],
+      "risks": [
+        "Work history range does not define eligibility minimum or device experience. Do not convert screening procedures to diagnostic findings.",
+        "The reported work history range does not establish a minimum experience requirement. No diagnostic inference."
+      ],
+      "cases": [
+        {
+          "dimension": "work exposure",
+          "value": "120 minutes per workday conventional",
+          "expected": "match",
+          "reason": "inclusive"
+        },
+        {
+          "dimension": "work exposure",
+          "value": "1 work hour and 2 home leisure hours",
+          "expected": "contradicted",
+          "reason": "wrong context"
+        },
+        {
+          "dimension": "eligibility minimum years",
+          "value": "one year",
+          "expected": "unknown",
+          "reason": "range descriptive"
+        },
+        {
+          "dimension": "diagnosis",
+          "value": "screen performed",
+          "expected": "unknown",
+          "reason": "procedure gives no result"
+        }
+      ]
+    },
+    {
+      "keys": [
+        "protocol-31-cohort",
+        "protocol-31-access"
+      ],
+      "source": "PMC13732280",
+      "claim_refs": [
+        {
+          "id": "c-2b605687c3154acf991d74bdc1d99160",
+          "kind": "claim",
+          "revision": 1
+        },
+        {
+          "id": "c-0b2a1e5d170149139bb593780b5535f9",
+          "kind": "claim",
+          "revision": 1
+        }
+      ],
+      "frame": "School, counselling, university and online outreach with voluntary and targeted recruitment, 46 completers and 42 complete records.",
+      "eligibility": [
+        "grade 7 or 8",
+        "no previous touch typing",
+        "parent consent",
+        "student consent",
+        "dyslexia arm official reading disorder certification OR comparison parent confirmation of no diagnosed learning difficulties AND no other special needs AND no gifted identification"
+      ],
+      "observed": [
+        "Slovenian students",
+        "46 completers vs 42 complete records, 21 each"
+      ],
+      "setting": [
+        "two weeks",
+        "holidays 2020/21 or 2021/22",
+        "middle row QWERTZ",
+        "baseline self taught copying with corrections, no spellcheck or prediction"
+      ],
+      "risks": [
+        "No prior touch typing does not mean no keyboard use. Technical data loss is separate from exclusion. Device model unresolved."
+      ],
+      "cases": [
+        {
+          "dimension": "comparison arm",
+          "value": "parent confirms no learning difficulties or special needs, gifted missing",
+          "expected": "unknown",
+          "reason": "third confirmation missing"
+        },
+        {
+          "dimension": "comparison arm",
+          "value": "parent confirms gifted, others missing",
+          "expected": "contradicted",
+          "reason": "one failed condition"
+        },
+        {
+          "dimension": "dyslexia arm",
+          "value": "official reading disorder certificate, comparison confirmations absent",
+          "expected": "match",
+          "reason": "arm-specific"
+        },
+        {
+          "dimension": "experience",
+          "value": "self taught hunt and peck only",
+          "expected": "match",
+          "reason": "no touch typing"
+        },
+        {
+          "dimension": "eligibility",
+          "value": "technical data loss",
+          "expected": "unknown",
+          "reason": "loss does not establish failed screen"
+        }
+      ]
+    },
+    {
+      "keys": [
+        "protocol-32-cohort",
+        "protocol-32-access"
+      ],
+      "source": "PMC13398077",
+      "claim_refs": [
+        {
+          "id": "c-31500c879a3144b5a70ea1246e708feb",
+          "kind": "claim",
+          "revision": 1
+        },
+        {
+          "id": "c-d20958d663e54cb1bfe32f93a4718741",
+          "kind": "claim",
+          "revision": 1
+        }
+      ],
+      "frame": "January to June 2021, consecutive eligible cases among 150 surgeries, 30 recruited.",
+      "eligibility": [
+        "age 18 to 70",
+        "CTS in dominant OR writing hand",
+        "candidate open release",
+        "persistent OR worsening symptoms despite nonoperative care",
+        "positive moderate OR severe electrophysiology",
+        "QWERTY >3 times/week",
+        "daily smartphone communication AND recreation",
+        "Italian language exclusion wording uncertain",
+        "exclude electronic typing <2 times/week, previously surgically treated recurrent CTS, same-limb concurrent compressive neuropathy, psychiatric disorders or illiteracy"
+      ],
+      "observed": [
+        "Italian tertiary center January to June 2021",
+        "30 consecutive eligible cases from 150 surgeries"
+      ],
+      "setting": [
+        "supervised copying",
+        "PC QWERTY",
+        "own touchscreen phone using two thumbs"
+      ],
+      "risks": [
+        "More than three times per week differs from days per week. Frequency bands overlap at 3 and 5. Do not substitute the less-than-two exclusion for positive use criteria or infer occupational or split-keyboard skill. Recheck exact Italian language wording."
+      ],
+      "cases": [
+        {
+          "dimension": "QWERTY",
+          "value": "3 uses/week",
+          "expected": "contradicted",
+          "reason": "positive threshold unmet even if electronic exclusion clears"
+        },
+        {
+          "dimension": "QWERTY",
+          "value": "4 uses across 2 days/week",
+          "expected": "match",
+          "reason": "times are not distinct days"
+        },
+        {
+          "dimension": "day band",
+          "value": "5 days/week",
+          "expected": "unknown",
+          "reason": "moderate and high overlap"
+        },
+        {
+          "dimension": "Italian",
+          "value": "understands but cannot speak",
+          "expected": "unknown",
+          "reason": "language wording requires review"
+        },
+        {
+          "dimension": "exclusion",
+          "value": "same limb concurrent compressive neuropathy present, others absent from input",
+          "expected": "contradicted",
+          "reason": "independent exclusion"
+        },
+        {
+          "dimension": "exclusion",
+          "value": "recurrent CTS, prior surgery unreported",
+          "expected": "unknown",
+          "reason": "requires both"
+        },
+        {
+          "dimension": "smartphone",
+          "value": "daily communication only, never recreation",
+          "expected": "contradicted",
+          "reason": "both purposes required"
+        },
+        {
+          "dimension": "hand",
+          "value": "writing hand affected, nondominant",
+          "expected": "match",
+          "reason": "explicit alternative"
+        }
+      ]
+    },
+    {
+      "keys": [
+        "protocol-34-cohort",
+        "protocol-34-access"
+      ],
+      "source": "PMC13633126",
+      "claim_refs": [
+        {
+          "id": "c-f67dc1b620bd46b6b43407a0315d0c1d",
+          "kind": "claim",
+          "revision": 1
+        },
+        {
+          "id": "c-6c81b4304f674d4c8ce38578d9b8cf9c",
+          "kind": "claim",
+          "revision": 1
+        }
+      ],
+      "frame": "Two new session participants. A third supplied historical data only.",
+      "eligibility": [],
+      "observed": [
+        "BrainGate2 participants",
+        "two new sessions contributors versus one historical contributor"
+      ],
+      "setting": [
+        "residential",
+        "intracortical interface",
+        "attempted finger motions mapped to QWERTY"
+      ],
+      "risks": [
+        "Separate the two new participants from reused data. Trial eligibility not recovered here. Familiarity rationale is not an enrollment criterion or eye-gaze access."
+      ],
+      "cases": [
+        {
+          "dimension": "access",
+          "value": "residential intracortical attempted finger QWERTY",
+          "expected": "match",
+          "reason": "matches recorded access"
+        },
+        {
+          "dimension": "new session arm",
+          "value": "historical contributor only",
+          "expected": "contradicted",
+          "reason": "distinct role"
+        },
+        {
+          "dimension": "access",
+          "value": "residential eye gaze QWERTY only",
+          "expected": "contradicted",
+          "reason": "different input"
+        },
+        {
+          "dimension": "trial eligibility",
+          "value": "QWERTY familiarity",
+          "expected": "unknown",
+          "reason": "trial criteria not recovered"
+        }
+      ]
+    },
+    {
+      "keys": [
+        "protocol-42-cohort",
+        "protocol-42-access"
+      ],
+      "source": "PMC4137159",
+      "claim_refs": [
+        {
+          "id": "c-c21dc58f62c44ced801cc0e6ddec664b",
+          "kind": "claim",
+          "revision": 1
+        },
+        {
+          "id": "c-82e8ba97526d4c6c8633ff25694ea7d2",
+          "kind": "claim",
+          "revision": 1
+        }
+      ],
+      "frame": "12 native Japanese speakers participating as a course requirement.",
+      "eligibility": [],
+      "observed": [
+        "college course requirement",
+        "native Japanese speakers",
+        "normal or corrected vision",
+        "consistent alphabetic method for Japanese",
+        "non-touch typists"
+      ],
+      "setting": [
+        "PC E-Prime",
+        "overlap and nonoverlap mappings"
+      ],
+      "risks": [
+        "Non-touch input coexists with regular alphabetic method. Do not infer no prior keyboard use."
+      ],
+      "cases": [
+        {
+          "dimension": "method",
+          "value": "regular alphabetic without touch",
+          "expected": "match",
+          "reason": "prior use compatible"
+        },
+        {
+          "dimension": "experience",
+          "value": "expert touch typist",
+          "expected": "contradicted",
+          "reason": "sample non-touch"
+        },
+        {
+          "dimension": "language",
+          "value": "college in Japan only",
+          "expected": "unknown",
+          "reason": "location does not establish native language"
+        }
+      ]
+    },
+    {
+      "keys": [
+        "protocol-46-cohort",
+        "protocol-46-access"
+      ],
+      "source": "PMC4667996",
+      "claim_refs": [
+        {
+          "id": "c-06927ca2d32c4cc3a775ec55b32f2378",
+          "kind": "claim",
+          "revision": 2
+        },
+        {
+          "id": "c-cc12fde87ec4453da5b1525ea845ddb3",
+          "kind": "claim",
+          "revision": 1
+        }
+      ],
+      "frame": "18 recruited. Channel unconfirmed.",
+      "eligibility": [],
+      "observed": [
+        "age 20 to 31",
+        "right handed",
+        "no MSD history in neck, back, buttocks or extremities",
+        "no nonspecific pain same sites in preceding six months",
+        "no lift >5 kg preceding week",
+        "touch >35 WPM confirmed in 10 min laptop practice",
+        "some tablet use"
+      ],
+      "setting": [
+        "lab iPad",
+        "standard wide and split designs",
+        "assigned desk, lap or bed"
+      ],
+      "risks": [
+        "Recruitment channel unresolved. Some participants had used tablets. The desktop recruitment comparison and laptop confirmation cannot be assumed to be the same test.",
+        "Speed screen uses laptop. Recruitment comparison refers to desktop tests. Do not assert that these were the same test. No prior tablet experience implied. Recruitment channel unresolved."
+      ],
+      "cases": [
+        {
+          "dimension": "speed",
+          "value": "35 WPM laptop 10 minutes",
+          "expected": "contradicted",
+          "reason": "strictly above"
+        },
+        {
+          "dimension": "lifting",
+          "value": "maximum 5 kg last week",
+          "expected": "match",
+          "reason": "only over 5 outside sample"
+        },
+        {
+          "dimension": "pain",
+          "value": "buttocks pain 5 months ago other regions unknown",
+          "expected": "contradicted",
+          "reason": "one affected region outside sample"
+        },
+        {
+          "dimension": "history",
+          "value": "neck and back clear only",
+          "expected": "unknown",
+          "reason": "buttocks and extremities unresolved"
+        },
+        {
+          "dimension": "speed",
+          "value": "45 WPM desktop only",
+          "expected": "unknown",
+          "reason": "laptop confirmation separate"
+        }
+      ]
+    },
+    {
+      "keys": [
+        "protocol-47-cohort",
+        "protocol-47-access"
+      ],
+      "source": "PMC11516013",
+      "claim_refs": [
+        {
+          "id": "c-83a550fc6f9a4b94a7b27228d0cb0a10",
+          "kind": "claim",
+          "revision": 2
+        },
+        {
+          "id": "c-4d97856ecc7f4ad5a66c358f191e2aff",
+          "kind": "claim",
+          "revision": 2
+        }
+      ],
+      "frame": "20 students and staff at the authors’ university in the timed-copying evaluation.",
+      "eligibility": [],
+      "observed": [
+        "university students or staff",
+        "18 to 35",
+        "normal or corrected vision",
+        "no eye tracker experience",
+        "no gaze virtual keyboard experience",
+        "timed-copying group separate analytically from eye video reports"
+      ],
+      "setting": [
+        "infrared webcam above 24 inch LCD",
+        "two 30 minute sessions on different days",
+        "practice then timed copying"
+      ],
+      "risks": [
+        "Each of paragraphs 73 and 96 reports ten volunteers for eye video recording. Overlap between those reports and with the copying cohort is unknown. No disability or everyday communication inference."
+      ],
+      "cases": [
+        {
+          "dimension": "experience",
+          "value": "eye tracker used, keyboard history missing",
+          "expected": "contradicted",
+          "reason": "one exposure suffices"
+        },
+        {
+          "dimension": "experience",
+          "value": "no gaze keyboard use only",
+          "expected": "unknown",
+          "reason": "tracker history missing"
+        },
+        {
+          "dimension": "vision",
+          "value": "corrected to normal",
+          "expected": "match",
+          "reason": "allowed alternative"
+        },
+        {
+          "dimension": "overlap",
+          "value": "two ten volunteer reports",
+          "expected": "unknown",
+          "reason": "identity unresolved"
+        }
+      ]
+    },
+    {
+      "keys": [
+        "protocol-66-cohort",
+        "protocol-66-access"
+      ],
+      "source": "doi:10.3758/PBR.17.3.394",
+      "claim_refs": [
+        {
+          "id": "c-dee095388e55469e82640741c12acb31",
+          "kind": "claim",
+          "revision": 1
+        },
+        {
+          "id": "c-d62250e70a864ca9a29b7a4dd39a7c3a",
+          "kind": "claim",
+          "revision": 1
+        }
+      ],
+      "frame": "16 Vanderbilt students, Experiment 1 only.",
+      "eligibility": [
+        "reported 40 WPM ability"
+      ],
+      "observed": [
+        "16 Vanderbilt students Experiment 1",
+        "measured minimum 39"
+      ],
+      "setting": [
+        "keyboard deconstruction",
+        "regular and altered conditions"
+      ],
+      "risks": [
+        "Keep Experiment 2 separate and avoid interpreting self-report as observed threshold. No split-use duration."
+      ],
+      "cases": [
+        {
+          "dimension": "ability",
+          "value": "reports 40 measured 39",
+          "expected": "match",
+          "reason": "report controls"
+        },
+        {
+          "dimension": "ability",
+          "value": "measured 39 only",
+          "expected": "unknown",
+          "reason": "report missing"
+        },
+        {
+          "dimension": "experiment",
+          "value": "2",
+          "expected": "contradicted",
+          "reason": "different arm"
+        }
+      ]
+    },
+    {
+      "keys": [
+        "protocol-69-cohort",
+        "protocol-69-access"
+      ],
+      "source": "doi:10.3758/s13414-011-0208-5",
+      "claim_refs": [
+        {
+          "id": "c-7987416440b44354ac5b20dccee30194",
+          "kind": "claim",
+          "revision": 1
+        },
+        {
+          "id": "c-4f6be8033a8f4ad4b88372eaa221450b",
+          "kind": "claim",
+          "revision": 1
+        }
+      ],
+      "frame": "24 recruited. Channel unconfirmed.",
+      "eligibility": [
+        "formal training",
+        "reported >=40 WPM"
+      ],
+      "observed": [
+        "24 typists",
+        "uncovered observed 41.5 to 119.1 WPM"
+      ],
+      "setting": [
+        "standard PC QWERTY",
+        "hand visibility manipulated"
+      ],
+      "risks": [
+        "No split-keyboard requirement established. Formal training and reported ability are separate. Recruiting channel unresolved."
+      ],
+      "cases": [
+        {
+          "dimension": "ability",
+          "value": "reports 40",
+          "expected": "match",
+          "reason": "inclusive irrespective of measured range"
+        },
+        {
+          "dimension": "training",
+          "value": "self taught only reports 80",
+          "expected": "contradicted",
+          "reason": "training independent"
+        },
+        {
+          "dimension": "ability",
+          "value": "measured 55 uncovered",
+          "expected": "unknown",
+          "reason": "report missing"
+        }
+      ]
+    },
+    {
+      "keys": [
+        "protocol-74-cohort",
+        "protocol-74-access"
+      ],
+      "source": "doi:10.3390/mti4040084",
+      "claim_refs": [
+        {
+          "id": "c-a9d47a9852da4e7bb78b457deeb1048c",
+          "kind": "claim",
+          "revision": 1
+        },
+        {
+          "id": "c-8e387f876cd7491383a5e9ec8ba06028",
+          "kind": "claim",
+          "revision": 1
+        }
+      ],
+      "frame": "Five pilot users. Recruitment route unconfirmed.",
+      "eligibility": [],
+      "observed": [
+        "five described as able-bodied"
+      ],
+      "setting": [
+        "pilot",
+        "head movement and pressure based mouse and keyboard"
+      ],
+      "risks": [
+        "Design target differs from tested users. Prior keyboard history, recruitment and exclusions not established."
+      ],
+      "cases": [
+        {
+          "dimension": "interface",
+          "value": "head movement and pressure mouse and keyboard",
+          "expected": "match",
+          "reason": "matches pilot"
+        },
+        {
+          "dimension": "pilot population",
+          "value": "design target only",
+          "expected": "unknown",
+          "reason": "target does not establish sample"
+        },
+        {
+          "dimension": "interface",
+          "value": "head movement with pressure absent by design",
+          "expected": "contradicted",
+          "reason": "missing component by design"
+        },
+        {
+          "dimension": "prior use",
+          "value": "novice",
+          "expected": "unknown",
+          "reason": "history unknown"
+        }
+      ]
+    },
+    {
+      "keys": [
+        "protocol-75-cohort",
+        "protocol-75-access"
+      ],
+      "source": "doi:10.3390/mti6120104",
+      "claim_refs": [
+        {
+          "id": "c-01ffccc39d7648aca4b105d143bccf7a",
+          "kind": "claim",
+          "revision": 1
+        },
+        {
+          "id": "c-173be7bfe4a64c528c59f5a0d3eeaf65",
+          "kind": "claim",
+          "revision": 1
+        }
+      ],
+      "frame": "Three test users. Recruitment route unconfirmed.",
+      "eligibility": [],
+      "observed": [
+        "three test users without disabilities"
+      ],
+      "setting": [
+        "personalizable interface",
+        "calibration click and text entry",
+        "regular and alternative keyboards"
+      ],
+      "risks": [
+        "Target mobility population untested in this arm. Recruitment and previous access experience unknown."
+      ],
+      "cases": [
+        {
+          "dimension": "devices",
+          "value": "regular and alternative keyboards",
+          "expected": "match",
+          "reason": "both represented"
+        },
+        {
+          "dimension": "sample",
+          "value": "explicit mobility disability",
+          "expected": "contradicted",
+          "reason": "outside tested sample only"
+        },
+        {
+          "dimension": "experience",
+          "value": "no previous access use",
+          "expected": "unknown",
+          "reason": "history unavailable"
+        },
+        {
+          "dimension": "devices",
+          "value": "regular only",
+          "expected": "contradicted",
+          "reason": "comparison absent"
+        }
+      ]
+    },
+    {
+      "keys": [
+        "protocol-77-cohort",
+        "protocol-77-access"
+      ],
+      "source": "doi:10.3390/mti6080067",
+      "claim_refs": [
+        {
+          "id": "c-976afd0cbf8b45388036876081ab5029",
+          "kind": "claim",
+          "revision": 1
+        },
+        {
+          "id": "c-cfab0a5053e34198ad7d8f978c9635fb",
+          "kind": "claim",
+          "revision": 1
+        }
+      ],
+      "frame": "16 study participants in a nine-session study. Recruitment route unconfirmed.",
+      "eligibility": [],
+      "observed": [
+        "no reported motor impairment history",
+        "no reported speech impairment history",
+        "reported English proficiency",
+        "reported QWERTY familiarity"
+      ],
+      "setting": [
+        "nine sessions",
+        "alternative access",
+        "QWERTY reference last"
+      ],
+      "risks": [
+        "Do not extrapolate to users with motor impairments. Familiarity and order affect comparisons. Recruitment route unresolved."
+      ],
+      "cases": [
+        {
+          "dimension": "order",
+          "value": "QWERTY reference last",
+          "expected": "match",
+          "reason": "matches reference sequence"
+        },
+        {
+          "dimension": "history",
+          "value": "speech impairment reported, motor unknown",
+          "expected": "contradicted",
+          "reason": "one history contradicts sample"
+        },
+        {
+          "dimension": "history",
+          "value": "motor absent only",
+          "expected": "unknown",
+          "reason": "speech history unknown"
+        },
+        {
+          "dimension": "order",
+          "value": "QWERTY first",
+          "expected": "contradicted",
+          "reason": "reference was last"
+        },
+        {
+          "dimension": "familiarity",
+          "value": "English proficient",
+          "expected": "unknown",
+          "reason": "no QWERTY information"
+        }
+      ]
+    }
+  ]
+}

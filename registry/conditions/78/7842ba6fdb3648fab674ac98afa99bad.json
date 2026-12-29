@@ -1,0 +1,18 @@
+{
+  "claim_sha256": "ca38444476cfd364c258b6eee3021d4750b89c878dd8db8cdacf4fc25184d101",
+  "groups": {},
+  "legacy": {
+    "setting": "laboratory"
+  },
+  "manual": "Employment and age describe sample. Regular use by most does not imply universal use.",
+  "measures": {},
+  "no": [],
+  "observed": [
+    "laboratory",
+    "angle-and-separation"
+  ],
+  "yes": [
+    "laboratory",
+    "angle-and-separation"
+  ]
+}

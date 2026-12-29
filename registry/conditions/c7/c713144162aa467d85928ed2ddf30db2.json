@@ -1,0 +1,75 @@
+{
+  "claim_sha256": "302e92244bf20d7168c79f3e27469b1d3ca57c3a7c8d8bedea4bb3a37e3a3ad1",
+  "consistent": [
+    "current-head-neck-back-arm-injury",
+    "injury-sites-clear"
+  ],
+  "groups": {
+    "back-arm-clear": [
+      "all",
+      "current-back-injury",
+      "current-arm-injury"
+    ],
+    "exclusions": [
+      "all",
+      "current-head-neck-back-arm-injury",
+      "difficulty-typing-entire-day"
+    ],
+    "head-neck-clear": [
+      "all",
+      "current-head-injury",
+      "current-neck-injury"
+    ],
+    "injury-sites-clear": [
+      "all",
+      "head-neck-clear",
+      "back-arm-clear"
+    ],
+    "site-screen": [
+      "all",
+      "injury-sites-clear",
+      "difficulty-typing-entire-day"
+    ]
+  },
+  "legacy": {
+    "days": "split-experience",
+    "exclusions": true,
+    "speed": "configuration-a-net-10min"
+  },
+  "manual": "Numerical all-day duration and assistive status unspecified. Practice and test devices differ. Channels describe sampling only.",
+  "measures": {
+    "configuration-a-net-10min": {
+      "high": null,
+      "low": 40,
+      "uncertain": [],
+      "unit": "wpm"
+    },
+    "natural-elite-or-similar-touch": {
+      "high": null,
+      "low": 40,
+      "uncertain": [],
+      "unit": "wpm"
+    },
+    "split-experience": {
+      "high": null,
+      "low": 3,
+      "uncertain": [],
+      "unit": "days"
+    }
+  },
+  "no": [
+    "current-head-neck-back-arm-injury",
+    "difficulty-typing-entire-day",
+    "current-head-injury",
+    "current-neck-injury",
+    "current-back-injury",
+    "current-arm-injury"
+  ],
+  "observed": [
+    "skr-4200u-practice"
+  ],
+  "pair": "study-1",
+  "yes": [
+    "skr-4200u-practice"
+  ]
+}

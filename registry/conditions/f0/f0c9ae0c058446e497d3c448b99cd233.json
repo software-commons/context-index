@@ -1,0 +1,15 @@
+{
+  "claim_sha256": "7ce2e412468fb7084d1f7e3ca3865b8ec532fa8234298bfc17e37caa7b701a6f",
+  "groups": {},
+  "manual": "Nation membership only. Broader territories scope differs. Missing location unresolved.",
+  "measures": {},
+  "no": [
+    "puerto-rico",
+    "island-area",
+    "minor-outlying-island"
+  ],
+  "observed": [],
+  "yes": [
+    "state-or-dc"
+  ]
+}

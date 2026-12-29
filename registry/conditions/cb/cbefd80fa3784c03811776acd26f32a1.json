@@ -1,0 +1,39 @@
+{
+  "claim_sha256": "5bfb72f0f8fd554b1b135e81a8160b942b66a016859761af1e3fdf021e470566",
+  "groups": {
+    "eligible-response": [
+      "all",
+      "language-use",
+      "only-outside-home"
+    ],
+    "follow-up": [
+      "all",
+      "age",
+      "eligible-response"
+    ],
+    "language-use": [
+      "all",
+      "sometimes-or-always-nonenglish-at-home",
+      "few-expressions-or-slang"
+    ]
+  },
+  "manual": "ACS 14a age routing differs from 14b follow-up. Household status, locale and proficiency cannot be inferred.",
+  "measures": {
+    "age": {
+      "high": null,
+      "low": 5,
+      "uncertain": [],
+      "unit": "years"
+    }
+  },
+  "no": [
+    "only-outside-home",
+    "few-expressions-or-slang"
+  ],
+  "observed": [],
+  "yes": [
+    "sometimes-or-always-nonenglish-at-home",
+    "most-frequent-nonenglish",
+    "first-learned-if-frequency-unresolved"
+  ]
+}

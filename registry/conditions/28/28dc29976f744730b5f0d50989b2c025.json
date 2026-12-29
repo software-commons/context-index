@@ -1,0 +1,63 @@
+{
+  "claim_sha256": "24f424c143f22d696880bf2b655efac043dd6149e71a849bff771b83cc1e5fe2",
+  "groups": {
+    "activity": [
+      "any",
+      "creation",
+      "operation"
+    ],
+    "agency-activity": [
+      "all",
+      "covered-federal-agency",
+      "activity"
+    ],
+    "bounded-route": [
+      "all",
+      "agency-activity",
+      "exceptions-reviewed-and-cleared"
+    ],
+    "creation": [
+      "any",
+      "develop",
+      "procure"
+    ],
+    "earlier": [
+      "all",
+      "existing-component",
+      "earlier-appendix-d-compliant"
+    ],
+    "legacy": [
+      "all",
+      "earlier",
+      "altered-on-or-after-20180118"
+    ],
+    "operation": [
+      "any",
+      "maintain",
+      "use"
+    ]
+  },
+  "manual": "Historical scope only. Agency coverage, exceptions and equivalent facilitation need separate evidence. Activity alternatives are disjunctive. Affected portion only. Age alone insufficient.",
+  "measures": {
+    "compliance": {
+      "high": null,
+      "low": 20180118,
+      "uncertain": [],
+      "unit": "YYYYMMDD"
+    }
+  },
+  "no": [
+    "altered-on-or-after-20180118"
+  ],
+  "observed": [],
+  "yes": [
+    "covered-federal-agency",
+    "develop",
+    "procure",
+    "maintain",
+    "use",
+    "existing-component",
+    "earlier-appendix-d-compliant",
+    "exceptions-reviewed-and-cleared"
+  ]
+}

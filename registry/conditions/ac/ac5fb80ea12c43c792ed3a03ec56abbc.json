@@ -1,0 +1,28 @@
+{
+  "claim_sha256": "17920501d54a8fb196ab7e6046a1293e6b9ff17e03c129b73ec04ced07df4a2b",
+  "groups": {},
+  "legacy": {
+    "setting": "laboratory"
+  },
+  "manual": "Age describes sample. Recruitment and overlap unknown. Do not pool with adjacent study.",
+  "measures": {
+    "conditions": {
+      "high": 10,
+      "low": 10,
+      "uncertain": [],
+      "unit": "count"
+    }
+  },
+  "no": [],
+  "observed": [
+    "laboratory",
+    "alternate-keyboards",
+    "last-adjusted-for-comfort",
+    "conditions"
+  ],
+  "yes": [
+    "laboratory",
+    "alternate-keyboards",
+    "last-adjusted-for-comfort"
+  ]
+}

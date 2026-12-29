@@ -1,0 +1,25 @@
+{
+  "claim_sha256": "426451fb473527415bf3dea335ab29d80eebfc83c4567d006827906d45007ff8",
+  "groups": {},
+  "manual": "Novice terms only in non-pilot arm. Invitation of five top pilot performers does not prove expertise or participation.",
+  "measures": {
+    "sessions": {
+      "high": 6,
+      "low": 6,
+      "uncertain": [],
+      "unit": "count"
+    }
+  },
+  "no": [],
+  "observed": [
+    "vive-focus-3",
+    "controller-entry",
+    "daily-sessions",
+    "sessions"
+  ],
+  "yes": [
+    "vive-focus-3",
+    "controller-entry",
+    "daily-sessions"
+  ]
+}

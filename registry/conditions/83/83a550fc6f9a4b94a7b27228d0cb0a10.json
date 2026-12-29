@@ -1,0 +1,36 @@
+{
+  "claim_sha256": "ef0ed37e6851ca0138cd32c8feca1cd0f302ad99c58e7b2ebbf509e62d0f62c1",
+  "groups": {
+    "naive": [
+      "all",
+      "prior-eye-tracker",
+      "prior-gaze-keyboard"
+    ]
+  },
+  "legacy": {},
+  "manual": "Copying sample only. Eye video group overlap unresolved. No inference of everyday access or disability.",
+  "measures": {
+    "age": {
+      "high": 35,
+      "low": 18,
+      "uncertain": [],
+      "unit": "years"
+    }
+  },
+  "no": [
+    "prior-eye-tracker",
+    "prior-gaze-keyboard"
+  ],
+  "observed": [
+    "university-student-or-staff",
+    "normal-or-corrected-vision",
+    "prior-eye-tracker",
+    "prior-gaze-keyboard",
+    "age"
+  ],
+  "pair": "protocol-47-access",
+  "yes": [
+    "university-student-or-staff",
+    "normal-or-corrected-vision"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "claim_sha256": "379a06bb3352c03b7436d7aae3159a7e2e1e65208a5042c52f5e814b249cf592",
+  "groups": {},
+  "manual": "Observed uncovered 41.5–119.1 WPM descriptive. Recruitment channel unresolved. No split requirement.",
+  "measures": {},
+  "no": [],
+  "observed": [
+    "standard-qwerty-pc",
+    "visibility-manipulation"
+  ],
+  "yes": [
+    "standard-qwerty-pc",
+    "visibility-manipulation"
+  ]
+}

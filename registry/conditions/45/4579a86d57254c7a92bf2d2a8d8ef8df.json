@@ -1,0 +1,17 @@
+{
+  "claim_sha256": "1834f54718102669535f9013f75d85d15909b90ef93aadf2f0e3d3a299ec7823",
+  "codes": {
+    "nation": "010",
+    "state": "040"
+  },
+  "groups": {},
+  "manual": "Series-specific summary codes only. Do not equate state identity with summary level.",
+  "measures": {},
+  "no": [],
+  "observed": [],
+  "yes": [
+    "population-estimates-series",
+    "nation-010",
+    "state-040"
+  ]
+}
