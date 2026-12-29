@@ -4,7 +4,7 @@ Context Index describes who is represented, which conditions were documented and
 
 ## Applicability review
 
-Use [conditions and worked examples](docs/applicability.md) for the second candidate. The dataset remains at 1.0.0 with projection schema and rules 1.1.0. All 22 population and protocol pairs have record-specific condition tables under registry/conditions/. The [renewed audit](research/functional-audit.md) maps requirements, tests and limitations. Previous output decisions have no authority over the new package.
+Use [conditions and worked examples](docs/applicability.md) for the third candidate (RC3). The dataset remains at 1.0.0 with projection schema and rules 1.1.0. All 22 population and protocol pairs have record-specific condition tables under registry/conditions/. The [renewed audit](research/functional-audit.md) maps requirements, tests and limitations. Previous output decisions have no authority over the new package.
 
 ## Development status
 

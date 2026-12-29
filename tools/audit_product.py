@@ -25,8 +25,10 @@ def ledger(root):
         raise ValueError("Reconcile directional inventory")
     bindings = {}
     deadlines = set()
+    predicates = {p: [] for p in read(root / "sces/adoption.json")["predicates"]}
     for uid, row in rich.items():
         claim = resolve(root, row["claim"])
+        predicates[claim["predicate"]].append(uid)
         deadlines.add(claim["revalidation"]["due"])
         record = resolve(root, row["decision"])
         verification = resolve(root, record["review"])
@@ -43,7 +45,20 @@ def ledger(root):
         bindings[uid] = dict(claim=row["claim"], digest=row["sha256"], decision=row["decision"],
                              sources=sources, rich=digest(encode(row)))
     for row in doc["records"]:
-        bindings[row["id"]]["projection"] = digest(encode(row))
+        uid = row["id"]
+        binding = bindings[uid]
+        binding["projection"] = digest(encode(row))
+        raw = row["facts"]["plan"]["value"]
+        if raw:
+            plan = parse(raw.encode())
+            path = f"registry/conditions/{uid[:2]}/{uid}.json"
+            if plan != read(root / path) or plan["claim_sha256"] != binding["digest"]:
+                raise ValueError("Untraceable interpretation")
+            # The plan gives exact branch inputs and roles. Resolve each UID via bindings.
+            paired = [link["id"] for link in row["links"] if link["relation"] in ("protocol", "population")]
+            inherited = {k: fact["evidence"] for k, fact in row["facts"].items()
+                         if fact["evidence"] != [uid]}
+            binding["comparison"] = dict(plan=path, manual=[uid, *paired], inherited=inherited)
     cases = read(package / "cases.json")
     operations = {}
     for case in cases:
@@ -67,7 +82,7 @@ def ledger(root):
     return dict(status="candidate", published=False, identity=reader.identity,
                 engine=VERSION, reader=ENGINE, baseline=POLICY, standard=STANDARD,
                 policy=BUNDLE, selection=report["selection_sha256"], inputs=report["inputs_sha256"],
-                earliest_recheck=min(deadlines), bindings=bindings, operations=operations,
+                earliest_recheck=min(deadlines), bindings=bindings, predicates=predicates, operations=operations,
                 evidence=digest(encode(doc["evidence"])), artifacts={
                     p.relative_to(root).as_posix(): digest(p.read_bytes()) for p in paths})
 

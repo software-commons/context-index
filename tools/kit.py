@@ -32,7 +32,7 @@ def package(standard, baseline, wheel, output):
         raise ValueError("Expected the reviewed reader wheel")
     content["reader/" + wheel.name] = wheel.read_bytes()
     content["BUILD.txt"] = (
-        "Context Index 1.0.0 candidate with rules 1.1.0 only. Read docs/release.md before use.\n"
+        "Context Index 1.0.0 RC3 with rules 1.1.0 only. Read docs/release.md before use.\n"
         f"Git tree {git(ROOT, 'rev-parse', 'HEAD^{tree}').decode().strip()}\n"
         f"Reader source software-commons/commons-engine at {ENGINE}\n"
         "Unmodified shared schemas under contracts/ from software-commons/.github at the named commits.\n"
