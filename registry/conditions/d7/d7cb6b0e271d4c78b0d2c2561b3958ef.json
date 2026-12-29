@@ -1,0 +1,23 @@
+{
+  "claim_sha256": "1014fe82b792da931d6104a8fbe22f21fd44c323e3255f338160e852b1c7d12e",
+  "groups": {},
+  "manual": "Part 1 only. Recruitment channels descriptive. Do not substitute symptoms for reported disorders. Split use unreported.",
+  "measures": {
+    "keyboards": {
+      "high": 5,
+      "low": 5,
+      "uncertain": [],
+      "unit": "count"
+    }
+  },
+  "no": [],
+  "observed": [
+    "conventional-qwerty",
+    "spacing-variation",
+    "keyboards"
+  ],
+  "yes": [
+    "conventional-qwerty",
+    "spacing-variation"
+  ]
+}

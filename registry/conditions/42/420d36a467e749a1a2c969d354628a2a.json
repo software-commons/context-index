@@ -1,0 +1,27 @@
+{
+  "claim_sha256": "0ce5c5bb1328c133db71d4835f8d6f7c9b6af49bbb971175c500b014bf816c83",
+  "groups": {},
+  "manual": "Experiment 1 initial phase only. Do not transfer to free association, Experiment 2 or AAC reliance.",
+  "measures": {
+    "keys": {
+      "high": 28,
+      "low": 28,
+      "uncertain": [],
+      "unit": "count"
+    }
+  },
+  "no": [],
+  "observed": [
+    "initial-classification",
+    "noninvasive-visual-speller",
+    "qwerty",
+    "template-training",
+    "keys"
+  ],
+  "yes": [
+    "initial-classification",
+    "noninvasive-visual-speller",
+    "qwerty",
+    "template-training"
+  ]
+}

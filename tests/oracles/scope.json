@@ -1,0 +1,2327 @@
+{
+ "NAICS-2017-511110": {
+  "boundary": false,
+  "edition": "2017",
+  "id": "578e2420ce784c3b9db8bb5b776af1cd",
+  "kind": "industry",
+  "links": [
+   {
+    "code": "513110",
+    "merged": true,
+    "split": false
+   }
+  ],
+  "revision": 1,
+  "sha256": "2229acc06fef4cbbf317e1aa178c05469965d7fb8023fb1b7c4b65625bee6c95"
+ },
+ "NAICS-2017-511120": {
+  "boundary": false,
+  "edition": "2017",
+  "id": "2c91e5e7ff3a4e4ca0ebda78736fc574",
+  "kind": "industry",
+  "links": [
+   {
+    "code": "513120",
+    "merged": true,
+    "split": false
+   }
+  ],
+  "revision": 1,
+  "sha256": "b5187930313928068833d4852bd9dfd30b3e93f0186e9487ea6962fa1177e169"
+ },
+ "NAICS-2017-511130": {
+  "boundary": false,
+  "edition": "2017",
+  "id": "2717caabea0241bdaccce30f456faee3",
+  "kind": "industry",
+  "links": [
+   {
+    "code": "513130",
+    "merged": true,
+    "split": false
+   }
+  ],
+  "revision": 1,
+  "sha256": "2a2a4c5dea9a3160d250ca7ee1bafe6a5d44ff4ce1ddde78a8046fa0b9365b91"
+ },
+ "NAICS-2017-511140": {
+  "boundary": false,
+  "edition": "2017",
+  "id": "d0a4efa770e74b50b885e970ae44d00f",
+  "kind": "industry",
+  "links": [
+   {
+    "code": "513140",
+    "merged": true,
+    "split": false
+   }
+  ],
+  "revision": 1,
+  "sha256": "1b2d90b38e78e072b43fd2b475d5e817113774172f4503eb8c9d3bddd7823020"
+ },
+ "NAICS-2017-511191": {
+  "boundary": false,
+  "edition": "2017",
+  "id": "7bf82dfe6a9547928ce693a55ca8a2cd",
+  "kind": "industry",
+  "links": [
+   {
+    "code": "513191",
+    "merged": true,
+    "split": false
+   }
+  ],
+  "revision": 1,
+  "sha256": "91f85fa7fb678918713f37d497bedb017d415288b5f14d6fee6086f5837cb9a2"
+ },
+ "NAICS-2017-511199": {
+  "boundary": false,
+  "edition": "2017",
+  "id": "ac5b420e9c834a3897489c3e90943727",
+  "kind": "industry",
+  "links": [
+   {
+    "code": "513199",
+    "merged": true,
+    "split": false
+   }
+  ],
+  "revision": 1,
+  "sha256": "a6e05808aaa31407080566b5bfd0cfa31c1fe739dc6f15d9259d689d61cc37d7"
+ },
+ "NAICS-2017-511210": {
+  "boundary": false,
+  "edition": "2017",
+  "id": "2c21ae6b65874f2796e71f1cb69766f0",
+  "kind": "industry",
+  "links": [
+   {
+    "code": "513210",
+    "merged": false,
+    "split": false
+   }
+  ],
+  "revision": 1,
+  "sha256": "1f2895f5b292cab05cdf08abe4387640ac5dab924ba01098d4487c4c26f738d8"
+ },
+ "NAICS-2017-519130": {
+  "boundary": true,
+  "edition": "2017",
+  "id": "a4de9052d4f14dfcb0168226e773250d",
+  "kind": "industry",
+  "links": [
+   {
+    "code": "513110",
+    "merged": true,
+    "split": true
+   },
+   {
+    "code": "513120",
+    "merged": true,
+    "split": true
+   },
+   {
+    "code": "513130",
+    "merged": true,
+    "split": true
+   },
+   {
+    "code": "513140",
+    "merged": true,
+    "split": true
+   },
+   {
+    "code": "513191",
+    "merged": true,
+    "split": true
+   },
+   {
+    "code": "513199",
+    "merged": true,
+    "split": true
+   },
+   {
+    "code": "516210",
+    "merged": false,
+    "split": true
+   },
+   {
+    "code": "519290",
+    "merged": false,
+    "split": true
+   }
+  ],
+  "revision": 1,
+  "sha256": "186da3e659b044d333be63233568165bbe5a48258cf8f77c9f1a9e4540f95c1f"
+ },
+ "NAICS-2022-513110": {
+  "boundary": false,
+  "edition": "2022",
+  "id": "daf1c8445d224ced8c06d30389765d11",
+  "kind": "industry",
+  "links": [],
+  "revision": 1,
+  "sha256": "33e94b42f6666737f0eb3ec43e4baf6ed14e1ce626abca0a58fea4cbed982e41"
+ },
+ "NAICS-2022-513120": {
+  "boundary": false,
+  "edition": "2022",
+  "id": "28562508bed44dc2bbbdebb7992adcf6",
+  "kind": "industry",
+  "links": [],
+  "revision": 1,
+  "sha256": "f992bb8596f4edad149d66ae3d982ff5ceb15c3f8eee6b1c54df3c4d27096866"
+ },
+ "NAICS-2022-513130": {
+  "boundary": false,
+  "edition": "2022",
+  "id": "35e50ec18f46402b9eb82e18da628e41",
+  "kind": "industry",
+  "links": [],
+  "revision": 1,
+  "sha256": "c6f12a2d797292445e1a707c466aabefd1141438835ae8ef2c1b566d5574db6f"
+ },
+ "NAICS-2022-513140": {
+  "boundary": false,
+  "edition": "2022",
+  "id": "19b345846edd4494a5f3d3c2eea341b5",
+  "kind": "industry",
+  "links": [],
+  "revision": 1,
+  "sha256": "e69910ada5b468c1de111164bd2f6bfb4fc96f268211e1915e2ddb2cdf7da717"
+ },
+ "NAICS-2022-513191": {
+  "boundary": false,
+  "edition": "2022",
+  "id": "ac60669e18084bf4ae070759fdeb215c",
+  "kind": "industry",
+  "links": [],
+  "revision": 1,
+  "sha256": "bc0e864322253cd6b71b08248300de4d82b3e4fa861ce5464b0f41329add7531"
+ },
+ "NAICS-2022-513199": {
+  "boundary": false,
+  "edition": "2022",
+  "id": "0148f7e2a5474e61a2990db1fdfd500c",
+  "kind": "industry",
+  "links": [],
+  "revision": 1,
+  "sha256": "88c9140507bb9bb39a6fb4cbb1ff3b6e0c7e4c2a1a28b3b9586fe6255bec8ff7"
+ },
+ "NAICS-2022-513210": {
+  "boundary": false,
+  "edition": "2022",
+  "id": "6f737716ea3c40b8976f059d99011196",
+  "kind": "industry",
+  "links": [],
+  "revision": 1,
+  "sha256": "0120a11d3a33d9814a706e1d241b42916ffa75dcc6e4524b0c924e429dfd2372"
+ },
+ "NAICS-2022-516210": {
+  "boundary": true,
+  "edition": "2022",
+  "id": "27b4aaeeaad24e88a45d7b04c04dd597",
+  "kind": "industry",
+  "links": [],
+  "revision": 1,
+  "sha256": "a59effce422c4d96fd6d6ebdcef67bce211c6a1a56f976ffc14139d1d58ae6f1"
+ },
+ "NAICS-2022-519290": {
+  "boundary": true,
+  "edition": "2022",
+  "id": "2d171bd9c447438b910b00dc576a2465",
+  "kind": "industry",
+  "links": [],
+  "revision": 1,
+  "sha256": "59395e9108e4319dc5bddd773a4f0209808082d57b7008f01293eb8f927be3ad"
+ },
+ "SOC-2010-15-1111": {
+  "boundary": false,
+  "edition": "2010",
+  "id": "b26e57b10fde4d1788202bc432ba47c7",
+  "kind": "occupation",
+  "links": [
+   {
+    "code": "15-1221",
+    "merged": false,
+    "split": false
+   }
+  ],
+  "revision": 1,
+  "sha256": "124f240cb5dc5db357abd9f4d13c264e2fb6378bec6cd132e7dfc0ba234846b3"
+ },
+ "SOC-2010-15-1121": {
+  "boundary": false,
+  "edition": "2010",
+  "id": "8e47e70b1b4d454d80a90ba70dfa625b",
+  "kind": "occupation",
+  "links": [
+   {
+    "code": "15-1211",
+    "merged": false,
+    "split": false
+   }
+  ],
+  "revision": 1,
+  "sha256": "0694bbb969f57585163b775b9364cb5b44a37ee328b7fee735a70c7bcae84603"
+ },
+ "SOC-2010-15-1122": {
+  "boundary": false,
+  "edition": "2010",
+  "id": "4abad9d4a7d34fd2bd97cac0590b0413",
+  "kind": "occupation",
+  "links": [
+   {
+    "code": "15-1212",
+    "merged": false,
+    "split": false
+   }
+  ],
+  "revision": 1,
+  "sha256": "9854fb42e07989d5fabcb085bcaded71479dae2395c5f553909350edc38b307e"
+ },
+ "SOC-2010-15-1131": {
+  "boundary": false,
+  "edition": "2010",
+  "id": "ae0bb6723dec441bbc398c6042c6eac4",
+  "kind": "occupation",
+  "links": [
+   {
+    "code": "15-1251",
+    "merged": false,
+    "split": false
+   }
+  ],
+  "revision": 1,
+  "sha256": "33509d162edaae5bd0ddde5d2bb58dc9dd4403f453d30ef9920fc86376effb75"
+ },
+ "SOC-2010-15-1132": {
+  "boundary": false,
+  "edition": "2010",
+  "id": "89882bf3043e4f1c9bb62f09fb69cf6c",
+  "kind": "occupation",
+  "links": [
+   {
+    "code": "15-1252",
+    "merged": true,
+    "split": true
+   },
+   {
+    "code": "15-1253",
+    "merged": true,
+    "split": true
+   }
+  ],
+  "revision": 1,
+  "sha256": "01a834dd1a4bf22db1abc40971caddbff2b6c6a9eb493a96d0b3706aa9e484c1"
+ },
+ "SOC-2010-15-1133": {
+  "boundary": false,
+  "edition": "2010",
+  "id": "9bc600c494ad4b7b8ee620e7e37152f9",
+  "kind": "occupation",
+  "links": [
+   {
+    "code": "15-1252",
+    "merged": true,
+    "split": true
+   },
+   {
+    "code": "15-1253",
+    "merged": true,
+    "split": true
+   }
+  ],
+  "revision": 1,
+  "sha256": "38d91aa7d7d884b634743f9b38da84e14374f1f1288eead504f6eec84022983b"
+ },
+ "SOC-2010-15-1134": {
+  "boundary": false,
+  "edition": "2010",
+  "id": "1d39acd6279140c49d451174055158d9",
+  "kind": "occupation",
+  "links": [
+   {
+    "code": "15-1254",
+    "merged": false,
+    "split": true
+   },
+   {
+    "code": "15-1255",
+    "merged": true,
+    "split": true
+   }
+  ],
+  "revision": 1,
+  "sha256": "175cbf89666afcce4a975e800c336d024b86e51c02affd827e4aa78f1e0fbf53"
+ },
+ "SOC-2010-15-1141": {
+  "boundary": false,
+  "edition": "2010",
+  "id": "f83c30da083640b3b13edf445c00753f",
+  "kind": "occupation",
+  "links": [
+   {
+    "code": "15-1242",
+    "merged": false,
+    "split": true
+   },
+   {
+    "code": "15-1243",
+    "merged": true,
+    "split": true
+   }
+  ],
+  "revision": 1,
+  "sha256": "fa740eb9bd0717b73ad19371a7e579c4d400741e7918fa596fb8887214b988d0"
+ },
+ "SOC-2010-15-1142": {
+  "boundary": false,
+  "edition": "2010",
+  "id": "7d1309bf990a4c9da5510d41b891e795",
+  "kind": "occupation",
+  "links": [
+   {
+    "code": "15-1244",
+    "merged": false,
+    "split": false
+   }
+  ],
+  "revision": 1,
+  "sha256": "01e66bddc479c6c13fe8c88e2d6e3fc96f0c50bfc5d1dd57a4ebaeb27990dd41"
+ },
+ "SOC-2010-15-1143": {
+  "boundary": false,
+  "edition": "2010",
+  "id": "deaa160eba7e4ba9b81f8e3f7af21a13",
+  "kind": "occupation",
+  "links": [
+   {
+    "code": "15-1241",
+    "merged": false,
+    "split": false
+   }
+  ],
+  "revision": 1,
+  "sha256": "dda795a98c44286601f2e4591fb86a23220c2955167c4602f4311beb533c7eff"
+ },
+ "SOC-2010-15-1151": {
+  "boundary": false,
+  "edition": "2010",
+  "id": "c2153b8d62064e85b5a0eb209e980b9d",
+  "kind": "occupation",
+  "links": [
+   {
+    "code": "15-1232",
+    "merged": false,
+    "split": false
+   }
+  ],
+  "revision": 1,
+  "sha256": "5fc818a677588ce3607403b77dd4f8a586894ecab6e1a4612838ecebca066fa7"
+ },
+ "SOC-2010-15-1152": {
+  "boundary": false,
+  "edition": "2010",
+  "id": "1510093ffa7d4d23acbd87e3d965d387",
+  "kind": "occupation",
+  "links": [
+   {
+    "code": "15-1231",
+    "merged": false,
+    "split": false
+   }
+  ],
+  "revision": 1,
+  "sha256": "671b2e6cd73687cea6290821b63698e50528ce6254e31988cd8bccbaedc2fd19"
+ },
+ "SOC-2010-15-1199": {
+  "boundary": false,
+  "edition": "2010",
+  "id": "0f44fe6508bb46cf88a9655910273975",
+  "kind": "occupation",
+  "links": [
+   {
+    "code": "13-1082",
+    "merged": false,
+    "split": true
+   },
+   {
+    "code": "15-1243",
+    "merged": true,
+    "split": true
+   },
+   {
+    "code": "15-1253",
+    "merged": true,
+    "split": true
+   },
+   {
+    "code": "15-1255",
+    "merged": true,
+    "split": true
+   },
+   {
+    "code": "15-1299",
+    "merged": true,
+    "split": true
+   }
+  ],
+  "revision": 1,
+  "sha256": "597a9416ce590804132c27f4b395fa971087ac7f8c2343e21cd0e8a54c13ce83"
+ },
+ "SOC-2010-15-2011": {
+  "boundary": false,
+  "edition": "2010",
+  "id": "3f692801e18545888eea715903f4d9e0",
+  "kind": "occupation",
+  "links": [
+   {
+    "code": "15-2011",
+    "merged": false,
+    "split": false
+   }
+  ],
+  "revision": 1,
+  "sha256": "a4356dcab3cb3d55c00e381e2168dfe47628fade020a7ef07c0ce28bf6797027"
+ },
+ "SOC-2010-15-2021": {
+  "boundary": false,
+  "edition": "2010",
+  "id": "a75358257d824149850a91e9454ee7d6",
+  "kind": "occupation",
+  "links": [
+   {
+    "code": "15-2021",
+    "merged": false,
+    "split": false
+   }
+  ],
+  "revision": 1,
+  "sha256": "bee21e7729df7d9ce314f8e6360b75bfe4c266cea1f2c76da816c5a51f8c997b"
+ },
+ "SOC-2010-15-2031": {
+  "boundary": false,
+  "edition": "2010",
+  "id": "22e84917faf3449893f97b77c1ee3097",
+  "kind": "occupation",
+  "links": [
+   {
+    "code": "15-2031",
+    "merged": false,
+    "split": false
+   }
+  ],
+  "revision": 1,
+  "sha256": "705c8c45e2ed1c96e10a76e3cf70292a4d274212caaee2e19a6c92d3e1b7048c"
+ },
+ "SOC-2010-15-2041": {
+  "boundary": false,
+  "edition": "2010",
+  "id": "1c699161d33e49d8a976d09e826aa0c6",
+  "kind": "occupation",
+  "links": [
+   {
+    "code": "15-2041",
+    "merged": false,
+    "split": false
+   }
+  ],
+  "revision": 1,
+  "sha256": "1986a4b4240da6230aefc5aa06b8d9fe5a3eeb26aa2c3a7788ab634dc84343bc"
+ },
+ "SOC-2010-15-2091": {
+  "boundary": false,
+  "edition": "2010",
+  "id": "1d9ec766b6e94a809b8be8443cf4f92e",
+  "kind": "occupation",
+  "links": [
+   {
+    "code": "15-2099",
+    "merged": true,
+    "split": false
+   }
+  ],
+  "revision": 1,
+  "sha256": "aa9dd25a603898f8d167830d75536b5d1e979c4a9a5df63ca424a1f567732beb"
+ },
+ "SOC-2010-15-2099": {
+  "boundary": false,
+  "edition": "2010",
+  "id": "6041dcdc5b894d12bf9110200e25c848",
+  "kind": "occupation",
+  "links": [
+   {
+    "code": "15-2051",
+    "merged": false,
+    "split": true
+   },
+   {
+    "code": "15-2099",
+    "merged": true,
+    "split": true
+   }
+  ],
+  "revision": 1,
+  "sha256": "d5979a34858142fa7992e2e0606663a0d452d9ae5236560890af85500849c585"
+ },
+ "SOC-2010-43-9011": {
+  "boundary": true,
+  "edition": "2010",
+  "id": "089163c05b7c4c999cd117869f964c22",
+  "kind": "occupation",
+  "links": [
+   {
+    "code": "15-1299",
+    "merged": true,
+    "split": false
+   }
+  ],
+  "revision": 1,
+  "sha256": "030066209a321184eb0ef8af0f848d7438ae9b33f8c19b261870bed66d9bdabc"
+ },
+ "SOC-2018-13-1082": {
+  "boundary": true,
+  "edition": "2018",
+  "id": "f0beab1caa874d06b14f68e20b78dcd9",
+  "kind": "occupation",
+  "links": [],
+  "revision": 1,
+  "sha256": "837b7b0a5a406d2428f4de48611bce1b44a4426f1724e5cabc990591fdbcb26e"
+ },
+ "SOC-2018-15-1211": {
+  "boundary": false,
+  "edition": "2018",
+  "id": "b298cf5959f4426bae659e0d1c49120a",
+  "kind": "occupation",
+  "links": [],
+  "revision": 1,
+  "sha256": "d9cbab095d275cd29a38b948c78dce2c0452f403d118a772df6779729a24651e"
+ },
+ "SOC-2018-15-1212": {
+  "boundary": false,
+  "edition": "2018",
+  "id": "13d8bcb895b5487ca429ee3771cc91ee",
+  "kind": "occupation",
+  "links": [],
+  "revision": 1,
+  "sha256": "278e5d4f85e269e66b8aa13b4091fa9dbeed5f9d36c9a356c1f17fff34152faf"
+ },
+ "SOC-2018-15-1221": {
+  "boundary": false,
+  "edition": "2018",
+  "id": "48f6b67a59a04c1f9fa2f3ba24eee4a3",
+  "kind": "occupation",
+  "links": [],
+  "revision": 1,
+  "sha256": "c143d23398993903f3836ab605fdfc2129adc0d8b33819db24bc1deb5804291b"
+ },
+ "SOC-2018-15-1231": {
+  "boundary": false,
+  "edition": "2018",
+  "id": "b84c3c87a1da4597940f55769e7239d3",
+  "kind": "occupation",
+  "links": [],
+  "revision": 1,
+  "sha256": "e21dc9fd96d2c94607c323f8f3294a46a3429e0496d76baf030eadad33cf7aaa"
+ },
+ "SOC-2018-15-1232": {
+  "boundary": false,
+  "edition": "2018",
+  "id": "b46d12c7a2984118b9b3f9c1c24af273",
+  "kind": "occupation",
+  "links": [],
+  "revision": 1,
+  "sha256": "19fdff70b432b53fb3cfa50259e3cd2b64023e6e28e406c1ffe40ac821a251f0"
+ },
+ "SOC-2018-15-1241": {
+  "boundary": false,
+  "edition": "2018",
+  "id": "0e7739cebb5140cb86eef293386aaead",
+  "kind": "occupation",
+  "links": [],
+  "revision": 1,
+  "sha256": "20899d5a29793a4543aaf42af0b27bffc3c9d7a720e053be805be603ce35625b"
+ },
+ "SOC-2018-15-1242": {
+  "boundary": false,
+  "edition": "2018",
+  "id": "5be2fe58f82a4d4d9fa7c3866b6daeaf",
+  "kind": "occupation",
+  "links": [],
+  "revision": 1,
+  "sha256": "7a2fb7038a799d9ec3e38b318176c8568493e41e098b45ad4452562ba57c82a8"
+ },
+ "SOC-2018-15-1243": {
+  "boundary": false,
+  "edition": "2018",
+  "id": "bc550b14129f44fea24dc28fd62b51ff",
+  "kind": "occupation",
+  "links": [],
+  "revision": 1,
+  "sha256": "c54bb4746ac16998899bfc8158569852551d92c3d821b1c0db46bab9bfa183c8"
+ },
+ "SOC-2018-15-1244": {
+  "boundary": false,
+  "edition": "2018",
+  "id": "460f321c16b6485a9eede5c450d8f86d",
+  "kind": "occupation",
+  "links": [],
+  "revision": 1,
+  "sha256": "c9a7d815739bad4e12a9b10853b08eeb562562f7d03c12df3b49734e3fd0bd0f"
+ },
+ "SOC-2018-15-1251": {
+  "boundary": false,
+  "edition": "2018",
+  "id": "bcfc78b2efe24d8abcbfbc7c539fe1e6",
+  "kind": "occupation",
+  "links": [],
+  "revision": 1,
+  "sha256": "3d92e318aef2c860124f92fe628b327977f140ccfeea7822bee31c8aac1ffa14"
+ },
+ "SOC-2018-15-1252": {
+  "boundary": false,
+  "edition": "2018",
+  "id": "5414bed7c35247adaa3ca5d147e0734e",
+  "kind": "occupation",
+  "links": [],
+  "revision": 1,
+  "sha256": "f87a511acae4d0bc5d9965925286922e307044e71acee228cf2f412c97bec3dc"
+ },
+ "SOC-2018-15-1253": {
+  "boundary": false,
+  "edition": "2018",
+  "id": "9e4d3fa8d49849afaf77618ca3d125ef",
+  "kind": "occupation",
+  "links": [],
+  "revision": 1,
+  "sha256": "38b998bc458db3a267c82d236a4b80eb903df7c0cefb292704e3e823ad2a903a"
+ },
+ "SOC-2018-15-1254": {
+  "boundary": false,
+  "edition": "2018",
+  "id": "d3b62914e5c448d6ad1988add157cd62",
+  "kind": "occupation",
+  "links": [],
+  "revision": 1,
+  "sha256": "9fb9726405819feadaed7625bc8942aa7b33583fedf6f1bb81df8083f8073ce0"
+ },
+ "SOC-2018-15-1255": {
+  "boundary": false,
+  "edition": "2018",
+  "id": "fcf11757268d4283908d8d80e1c761a5",
+  "kind": "occupation",
+  "links": [],
+  "revision": 1,
+  "sha256": "8532620f62285f4f3c8c208278433115eb51e955f68e8468d80516d2dc884dd6"
+ },
+ "SOC-2018-15-1299": {
+  "boundary": false,
+  "edition": "2018",
+  "id": "299dbbde0288415e979728b1368349fc",
+  "kind": "occupation",
+  "links": [],
+  "revision": 1,
+  "sha256": "ae9dfdcc315e5da75692db2b7c00bb7e208675c4f969ee1dbb9bc23a9f4ae430"
+ },
+ "SOC-2018-15-2011": {
+  "boundary": false,
+  "edition": "2018",
+  "id": "2cbdd752dc3640fbbcceb757d0a8eb93",
+  "kind": "occupation",
+  "links": [],
+  "revision": 1,
+  "sha256": "a8643a21cb2b192e550349097ae25b4261bfb5072c863b849a55d7db4cf942e1"
+ },
+ "SOC-2018-15-2021": {
+  "boundary": false,
+  "edition": "2018",
+  "id": "b3083b21a74b4604b0c4d39a1d58bd0d",
+  "kind": "occupation",
+  "links": [],
+  "revision": 1,
+  "sha256": "426b3f7b0601fd1ddee392953546dc31808cb061965a62e0940dc5fd3fef2c3c"
+ },
+ "SOC-2018-15-2031": {
+  "boundary": false,
+  "edition": "2018",
+  "id": "1c0000c4b49b42cebd0fe16e7cae91a9",
+  "kind": "occupation",
+  "links": [],
+  "revision": 1,
+  "sha256": "105f211dce4b4a71605958bc1386f799d176c54d69ba96916ffe4980339c6bc1"
+ },
+ "SOC-2018-15-2041": {
+  "boundary": false,
+  "edition": "2018",
+  "id": "067c96a729c44e168e9b875a07046194",
+  "kind": "occupation",
+  "links": [],
+  "revision": 1,
+  "sha256": "19efa092df7133d9fcc7c1322a63427858ca9f9c2811c3c3b059a05b72a85a28"
+ },
+ "SOC-2018-15-2051": {
+  "boundary": false,
+  "edition": "2018",
+  "id": "efaeadf6fb484143b7c9b651608adc27",
+  "kind": "occupation",
+  "links": [],
+  "revision": 1,
+  "sha256": "ac7250b86f918c96c95a59383e6305ab696ff861cf5624ec326dee5f5b969550"
+ },
+ "SOC-2018-15-2099": {
+  "boundary": false,
+  "edition": "2018",
+  "id": "c8293c0c10f3492aa7156649b28ed07a",
+  "kind": "occupation",
+  "links": [],
+  "revision": 1,
+  "sha256": "23bd1757242f8d7c323d169a9a70a086fa49714cce54cd380ee65bf9129efacc"
+ },
+ "SUSB-annual-01": {
+  "edition": "2017",
+  "id": "4cad005dfc9043b18fdf2a208231f244",
+  "kind": "size",
+  "no": [],
+  "revision": 1,
+  "sha256": "8b43153bef0d098bfadc28ac4654c12fd373adce61e968ef936ec967b970d231",
+  "yes": [
+   0
+  ]
+ },
+ "SUSB-annual-02": {
+  "edition": "2017",
+  "id": "048b51b474bd4295ae1220ad3df87fdb",
+  "kind": "size",
+  "no": [
+   5
+  ],
+  "revision": 1,
+  "sha256": "d3ad97ecbd4815da59c20e2caf6773825d413f90dc34e222aa4f8ca23b60bb8b",
+  "yes": [
+   0,
+   4
+  ]
+ },
+ "SUSB-annual-03": {
+  "edition": "2017",
+  "id": "807482732e924ab9a4f7ee2ec79b7b91",
+  "kind": "size",
+  "no": [
+   4,
+   10
+  ],
+  "revision": 1,
+  "sha256": "a0e7122c4cb8861d6922be986e5d0cbeeeb664136c523c11b92fc5aebc2953b6",
+  "yes": [
+   5,
+   9
+  ]
+ },
+ "SUSB-annual-04": {
+  "edition": "2017",
+  "id": "2811b3f97d4b45ac8bee2996226eab59",
+  "kind": "size",
+  "no": [
+   9,
+   20
+  ],
+  "revision": 1,
+  "sha256": "a4e7a803eb4a7d3e0be974981c39ed7b2f254c95dac6873b03ad581363fe584c",
+  "yes": [
+   10,
+   19
+  ]
+ },
+ "SUSB-annual-05": {
+  "edition": "2017",
+  "id": "a51b6fa79a884b27ab726c435e2a9285",
+  "kind": "size",
+  "no": [
+   20
+  ],
+  "revision": 1,
+  "sha256": "3243d5e3e5e130555de6fe975bd7cca7c48b527cc16cfd185dbe92bdcf7cf19d",
+  "yes": [
+   0,
+   19
+  ]
+ },
+ "SUSB-annual-06": {
+  "edition": "2017",
+  "id": "d28eba53f83044e28d8c0b02cc3b1439",
+  "kind": "size",
+  "no": [
+   19,
+   100
+  ],
+  "revision": 1,
+  "sha256": "42518fb68104c372ead869f1c60a944361d0c922a846e58fbe1ff606ec0e90d1",
+  "yes": [
+   20,
+   99
+  ]
+ },
+ "SUSB-annual-07": {
+  "edition": "2017",
+  "id": "c8a49c122ab24ee589c954559f3f3d5c",
+  "kind": "size",
+  "no": [
+   99,
+   500
+  ],
+  "revision": 1,
+  "sha256": "748e9796532ff98e4e2a24fb1c497379d70d60694c7b382af6cf8cd4850b1e21",
+  "yes": [
+   100,
+   499
+  ]
+ },
+ "SUSB-annual-08": {
+  "edition": "2017",
+  "id": "581fa482e9744902bdb2a9f63c89d188",
+  "kind": "size",
+  "no": [
+   500
+  ],
+  "revision": 1,
+  "sha256": "8a59d7586e332a3c3251c43fc873caa623db562f1566abf03520977b0b907e1d",
+  "yes": [
+   0,
+   499
+  ]
+ },
+ "SUSB-annual-09": {
+  "edition": "2017",
+  "id": "d0297f23aeb64aaa89e485fd69b3069f",
+  "kind": "size",
+  "no": [
+   499
+  ],
+  "revision": 1,
+  "sha256": "26c0e0f4b3126cbe1a41c7fa35383bc69a7885291b079ff15056e11ebc4fc164",
+  "yes": [
+   500
+  ]
+ },
+ "SUSB-detail-01": {
+  "edition": "2017",
+  "id": "f32ebb931ecf4838a5aa951b04c741fe",
+  "kind": "size",
+  "no": [],
+  "revision": 1,
+  "sha256": "20086865196d4afd5047cf796dfff980a0f48ac1b30f9b89b4369a387ffbbec9",
+  "yes": [
+   0
+  ]
+ },
+ "SUSB-detail-02": {
+  "edition": "2017",
+  "id": "a0ef1da69f1d4ba38b847e339bb79522",
+  "kind": "size",
+  "no": [
+   5
+  ],
+  "revision": 1,
+  "sha256": "176c1cc6abcb91e3c7d81ed7f3a0307be7a0dd9bcc1eb82c9aab467d9ffe6f76",
+  "yes": [
+   0,
+   4
+  ]
+ },
+ "SUSB-detail-03": {
+  "edition": "2017",
+  "id": "df57d505cd464a9f8af1bf3b4fc9244b",
+  "kind": "size",
+  "no": [
+   4,
+   10
+  ],
+  "revision": 1,
+  "sha256": "d63f995ad592aa80a7d8e65ba19335bdcb10dce93d4f97dd4a54fba99dcee55d",
+  "yes": [
+   5,
+   9
+  ]
+ },
+ "SUSB-detail-04": {
+  "edition": "2017",
+  "id": "98faa7cfd4ca46a98bc3c89e85ff83d6",
+  "kind": "size",
+  "no": [
+   9,
+   15
+  ],
+  "revision": 1,
+  "sha256": "f3959fbc0bd98ff5138e2f5af6d1ae8be56a0954b935de13088054e7ac55d9f9",
+  "yes": [
+   10,
+   14
+  ]
+ },
+ "SUSB-detail-05": {
+  "edition": "2017",
+  "id": "9461619a979e499bb42f39669c1266d8",
+  "kind": "size",
+  "no": [
+   14,
+   20
+  ],
+  "revision": 1,
+  "sha256": "56c67779af31ff06221bc1f7ce7b4579366e1129e72043e0d854cf49432e5ce6",
+  "yes": [
+   15,
+   19
+  ]
+ },
+ "SUSB-detail-06": {
+  "edition": "2017",
+  "id": "49ce4561239b45da9f4c9a850e03b6b2",
+  "kind": "size",
+  "no": [
+   20
+  ],
+  "revision": 1,
+  "sha256": "21e2feb8bb34cb1553eff762aa095d63285fc2a86d869c883af0f716a620162d",
+  "yes": [
+   0,
+   19
+  ]
+ },
+ "SUSB-detail-07": {
+  "edition": "2017",
+  "id": "319553140dd54942983abafbbf94c5ac",
+  "kind": "size",
+  "no": [
+   19,
+   25
+  ],
+  "revision": 1,
+  "sha256": "6c4a8c6a0dc6b638e3409a349e78dc8017ef56f157f10b4433431b697085e9b4",
+  "yes": [
+   20,
+   24
+  ]
+ },
+ "SUSB-detail-08": {
+  "edition": "2017",
+  "id": "5b151bebc03f4fa59726e998f993eb87",
+  "kind": "size",
+  "no": [
+   24,
+   30
+  ],
+  "revision": 1,
+  "sha256": "42fe4dfb1a01e7c6c8f4c17a9a21996d584f0f0befb9c7fc7f340516221da8cf",
+  "yes": [
+   25,
+   29
+  ]
+ },
+ "SUSB-detail-09": {
+  "edition": "2017",
+  "id": "d2032bcb920741a682d7148e9caccd85",
+  "kind": "size",
+  "no": [
+   29,
+   35
+  ],
+  "revision": 1,
+  "sha256": "19203cab8a8df101423cea852fb0b0b809a63685008c8c59f68e2eac1180668d",
+  "yes": [
+   30,
+   34
+  ]
+ },
+ "SUSB-detail-10": {
+  "edition": "2017",
+  "id": "f981b1778893411d94cb1377026832ab",
+  "kind": "size",
+  "no": [
+   34,
+   40
+  ],
+  "revision": 1,
+  "sha256": "326f85534355f11088f7d798545823aef76fee3a9a7cf7e13c3e71f03cafb508",
+  "yes": [
+   35,
+   39
+  ]
+ },
+ "SUSB-detail-11": {
+  "edition": "2017",
+  "id": "d2137c16f9964a30b5e335e11e269625",
+  "kind": "size",
+  "no": [
+   39,
+   50
+  ],
+  "revision": 1,
+  "sha256": "6b9147e94cb48aff1c2b34382fede09f5b0e44bb8cbaebdbf7887b51f0fcfef6",
+  "yes": [
+   40,
+   49
+  ]
+ },
+ "SUSB-detail-12": {
+  "edition": "2017",
+  "id": "b10704f95bc148ecbb397c833165bfb1",
+  "kind": "size",
+  "no": [
+   49,
+   75
+  ],
+  "revision": 1,
+  "sha256": "4a4a4e90697386c7a36f54d7ca384c9622ddae3e1918281811adcb71f8270b79",
+  "yes": [
+   50,
+   74
+  ]
+ },
+ "SUSB-detail-13": {
+  "edition": "2017",
+  "id": "0203d81f4dc84b079053b0fde3d9d994",
+  "kind": "size",
+  "no": [
+   74,
+   100
+  ],
+  "revision": 1,
+  "sha256": "9c9f9629ef917619503178f285a3cfd10834bc01518eb0c0da0c8fc2b61882cb",
+  "yes": [
+   75,
+   99
+  ]
+ },
+ "SUSB-detail-14": {
+  "edition": "2017",
+  "id": "30030893825347b6b41c42103a5274a0",
+  "kind": "size",
+  "no": [
+   99,
+   150
+  ],
+  "revision": 1,
+  "sha256": "7c2ad3a7d3ca2538621f6d971e56b05b52bace7c1bf2ff3fa9c90298843601be",
+  "yes": [
+   100,
+   149
+  ]
+ },
+ "SUSB-detail-15": {
+  "edition": "2017",
+  "id": "8fb5d0151fcc4c3d9e2482f5c1b6fa58",
+  "kind": "size",
+  "no": [
+   149,
+   200
+  ],
+  "revision": 1,
+  "sha256": "53e75da060c7f03156eea7bac1b44052720bd0b52ee231e2a3ac470b27a4144e",
+  "yes": [
+   150,
+   199
+  ]
+ },
+ "SUSB-detail-16": {
+  "edition": "2017",
+  "id": "e6cd0b4c92a44d59a8ec57835f2001a6",
+  "kind": "size",
+  "no": [
+   199,
+   300
+  ],
+  "revision": 1,
+  "sha256": "c16510a3b84d39ece395a93f67a6f5040314549ec2dd1095fdf8320e0af33441",
+  "yes": [
+   200,
+   299
+  ]
+ },
+ "SUSB-detail-17": {
+  "edition": "2017",
+  "id": "2555270c558c4306b666c725fa61e973",
+  "kind": "size",
+  "no": [
+   299,
+   400
+  ],
+  "revision": 1,
+  "sha256": "478e0ddacbdd6a03cb492654de8ba4f790bc5c20a3a3d7b19be04e4ba3a9e0d4",
+  "yes": [
+   300,
+   399
+  ]
+ },
+ "SUSB-detail-18": {
+  "edition": "2017",
+  "id": "a0b4a9d0ed6746e688607c36c812b91f",
+  "kind": "size",
+  "no": [
+   399,
+   500
+  ],
+  "revision": 1,
+  "sha256": "80ab21feb68a9238f39b1ae5e45422e7248aad5f0f683109fcfd7593e981ecc0",
+  "yes": [
+   400,
+   499
+  ]
+ },
+ "SUSB-detail-19": {
+  "edition": "2017",
+  "id": "53667e14b9c74bf99d26d1cfee6e741e",
+  "kind": "size",
+  "no": [
+   500
+  ],
+  "revision": 1,
+  "sha256": "cb4c06d08ebbc384fc26a569ce18f16d39bce0c2fd485fa25a0f8397207345e3",
+  "yes": [
+   0,
+   499
+  ]
+ },
+ "SUSB-detail-20": {
+  "edition": "2017",
+  "id": "ca10beff5b1843d9b52433f976f2267f",
+  "kind": "size",
+  "no": [
+   499,
+   750
+  ],
+  "revision": 1,
+  "sha256": "6474155908847ffb753a0758bdba687c2e7f906519f6201e2fff6398dd07a5ac",
+  "yes": [
+   500,
+   749
+  ]
+ },
+ "SUSB-detail-21": {
+  "edition": "2017",
+  "id": "bf192e7644974579bab0e48d98e31a04",
+  "kind": "size",
+  "no": [
+   749,
+   1000
+  ],
+  "revision": 1,
+  "sha256": "a94932f06b2b8e3d4cbf9cf04f3e7a3e1d77506e1267e854d5d8a42ac9186f14",
+  "yes": [
+   750,
+   999
+  ]
+ },
+ "SUSB-detail-22": {
+  "edition": "2017",
+  "id": "f09ee260969143b89de884c4e2380fab",
+  "kind": "size",
+  "no": [
+   999,
+   1500
+  ],
+  "revision": 1,
+  "sha256": "f2ceda4db844141aa50ecf579ad334a2a0505bd4f2266fa0436ee43271f1f40d",
+  "yes": [
+   1000,
+   1499
+  ]
+ },
+ "SUSB-detail-23": {
+  "edition": "2017",
+  "id": "4e738ef1f99645249290a76e2011c4ad",
+  "kind": "size",
+  "no": [
+   1499,
+   2000
+  ],
+  "revision": 1,
+  "sha256": "4fcffe8858b2d300be458259dcfc2ddd60a676452075b72969fa8892e1c03cc5",
+  "yes": [
+   1500,
+   1999
+  ]
+ },
+ "SUSB-detail-24": {
+  "edition": "2017",
+  "id": "6f3f45e7443e46f298129526ba02dfbd",
+  "kind": "size",
+  "no": [
+   1999,
+   2500
+  ],
+  "revision": 1,
+  "sha256": "eb9c98e71f5e55cbc3f4b958971eb6c16cf0af6c607fc59d4d1e329bb80249b7",
+  "yes": [
+   2000,
+   2499
+  ]
+ },
+ "SUSB-detail-25": {
+  "edition": "2017",
+  "id": "df0cbd8eee2f4631852c2c5c3bef23ea",
+  "kind": "size",
+  "no": [
+   2499,
+   5000
+  ],
+  "revision": 1,
+  "sha256": "10957bb48f45f48346388870575016205aff3a31c11d4f0f92d491b197eebb7d",
+  "yes": [
+   2500,
+   4999
+  ]
+ },
+ "SUSB-detail-26": {
+  "edition": "2017",
+  "id": "7a524b22bbe94cb1bd4b2052a78accbc",
+  "kind": "size",
+  "no": [
+   4999
+  ],
+  "revision": 1,
+  "sha256": "efa692af12f980c17c3659bf77996e7e0a7b58e9a793c37c420e1fa8a7db5168",
+  "yes": [
+   5000
+  ]
+ },
+ "ci01-correction": {
+  "edition": "2018-00848",
+  "expect": "20180221 comment cutoff and 20180323 conditional date. Even on and after that date, legal effect unresolved. E202.5 -> E202.6 cross-reference only.",
+  "id": "fe4287b275e74e4a81a24342e7c9ae2e",
+  "kind": "place-time",
+  "locators": [
+   "correction DATES and amendment 2(b)",
+   "revised E202.6"
+  ],
+  "revision": 1,
+  "sha256": "2db3e51e9a61f577d7be1c14cc67d34366f977e0c5505eb1e31a7ee81e2c137a"
+ },
+ "ci01-delay": {
+  "edition": "2017-04059",
+  "expect": "20170320 below effective, 20170321 inclusive. 20180117 below compliance, 20180118 inclusive. Reject invalid calendar dates. Section 255 out of scope.",
+  "id": "ff91964671eb438993430feda5fbdbbe",
+  "kind": "place-time",
+  "locators": [
+   "delay DATES and SUMMARY",
+   "revised DATES as first published"
+  ],
+  "revision": 1,
+  "sha256": "1e4fbe872bbfdf98922bc38eca26a220664baa90f559afb028872b39eaf62efa"
+ },
+ "ci01-fpc-hearing": {
+  "edition": "82-FR-5790-2017-00395",
+  "expect": "Audible mode triggers at least one mode without hearing.",
+  "id": "5f5dc2fe5ce74a59b8f2bf617c864bcc",
+  "kind": "access",
+  "locators": [
+   "revised 1194.1, E101, E103 Agency and Alteration, E201-E202, E204.1 and 302.4",
+   "delay DATES and SUMMARY"
+  ],
+  "revision": 1,
+  "sha256": "fa67564801b3189e53dea5d4fe2f0e4d84c5bc0532b3801e6b3f28bfc804f198"
+ },
+ "ci01-fpc-manual": {
+  "edition": "82-FR-5790-2017-00395",
+  "expect": "Manual mode triggers at least one same mode requiring neither fine motor control nor simultaneous manual operations. Two modes each meeting one condition insufficient.",
+  "id": "aaa71df3206a48299a8eaf74c76fc756",
+  "kind": "access",
+  "locators": [
+   "revised 1194.1, E101, E103 Agency and Alteration, E201-E202, E204.1 and 302.7",
+   "delay DATES and SUMMARY"
+  ],
+  "revision": 1,
+  "sha256": "cad4197bde2ecd4da1360db5e2c8f8cb5ce57371deac7449dbb1ebd03df65846"
+ },
+ "ci01-fpc-speech": {
+  "edition": "82-FR-5790-2017-00395",
+  "expect": "Speech input OR control OR operation triggers at least one speech-free mode. Output alone insufficient.",
+  "id": "4b25e5dbe6ca4479a7fc1b4a2a0fc444",
+  "kind": "access",
+  "locators": [
+   "revised 1194.1, E101, E103 Agency and Alteration, E201-E202, E204.1 and 302.6",
+   "delay DATES and SUMMARY"
+  ],
+  "revision": 1,
+  "sha256": "bf8ddd868558dbc666f7397607423102d225726a08dad63922023b524d6ec7d0"
+ },
+ "ci01-fpc-vision": {
+  "edition": "82-FR-5790-2017-00395",
+  "expect": "Visual mode triggers at least one mode without vision.",
+  "id": "32305fbe2fa54826bdae9eb43634a639",
+  "kind": "access",
+  "locators": [
+   "revised 1194.1, E101, E103 Agency and Alteration, E201-E202, E204.1 and 302.1",
+   "delay DATES and SUMMARY"
+  ],
+  "revision": 1,
+  "sha256": "b4ebe253f7ca6c3e1bf1b3aa9a56150dcf0b470e65fd9c381689a55bd7bc19b5"
+ },
+ "ci01-home-language": {
+  "edition": "2023-ACS",
+  "expect": "2023 ACS Q14a/b ages 4/5. Sometimes or always non-English at home. Exclude only outside home or few expressions/slang. Most frequent then first learned. No household, device locale, proficiency inference.",
+  "id": "cbefd80fa3784c03811776acd26f32a1",
+  "kind": "place-time",
+  "locators": [
+   "acs Language Spoken at Home by the Respondent and Household Language",
+   "instrument Question 14a-c"
+  ],
+  "revision": 1,
+  "sha256": "5bfb72f0f8fd554b1b135e81a8160b942b66a016859761af1e3fdf021e470566"
+ },
+ "ci01-input": {
+  "edition": "82-FR-5790-2017-00395",
+  "expect": "Hardware transmits information OR has UI, not AT hardware. Normal-operation parts. 407.3 exception requires personal use AND audibly discernible without activation AND touch operation. Each function requires a conforming control. No alphabetic keys makes only QWERTY/F/J limb inapplicable.",
+  "id": "b039f6120f8a4b9fb5daa8ae2ac65b11",
+  "kind": "access",
+  "locators": [
+   "revised 1194.1, E101, E103 Agency and Alteration, E201-E202, E206.1, 401.1, 407.1 and 407.3-407.3.2",
+   "delay DATES and SUMMARY"
+  ],
+  "revision": 1,
+  "sha256": "0a4da4b27624baa2ecc95d2317cf67e708b5a8c20c59e59c004cc499f0b08860"
+ },
+ "ci01-legacy": {
+  "edition": "82-FR-5790-2017-00395",
+  "expect": "Test E202.2 separately before excluding. Existing component AND Appendix D conformity AND no alteration since 20180118 inclusive. Latest qualifying change 20180117 passes date limb, 20180118 fails. Earlier conformity unknown remains unresolved.",
+  "id": "28dc29976f744730b5f0d50989b2c025",
+  "kind": "place-time",
+  "locators": [
+   "revised 1194.1, E101, E103 Agency and Alteration, E201-E202, E202.2",
+   "delay DATES and SUMMARY"
+  ],
+  "revision": 1,
+  "sha256": "24f424c143f22d696880bf2b655efac043dd6149e71a849bff771b83cc1e5fe2"
+ },
+ "ci01-nation": {
+  "edition": "2026-10-20-revision",
+  "expect": "50 states and DC inside Nation. Puerto Rico outside Nation, inside United States and Territories. Missing territory unresolved.",
+  "id": "f0c9ae0c058446e497d3c448b99cd233",
+  "kind": "place-time",
+  "locators": [
+   "nation States and Equivalent Entities, United States, United States and Territories"
+  ],
+  "revision": 1,
+  "sha256": "7ce2e412468fb7084d1f7e3ca3865b8ec532fa8234298bfc17e37caa7b701a6f"
+ },
+ "ci01-original": {
+  "edition": "65-FR-80500-00-32017",
+  "expect": "20010219 below / 20010220 inclusive. Covered agency and EIT activity. Separate employees with disabilities and public with disabilities seeking agency information or services. Required contractor use differs from incidental acquisition. Review 1194.2/3.",
+  "id": "77e13e00c6174791a3caf3d93ec1b698",
+  "kind": "place-time",
+  "locators": [
+   "original DATES and 36 CFR 1194.1-3"
+  ],
+  "revision": 1,
+  "sha256": "2feb77f779dee22bd477d9469478d87b6462d2cd1435c93e89bbb5c7453b951a"
+ },
+ "ci01-original-keyboard": {
+  "edition": "65-FR-80500-00-32017",
+  "expect": "Original gate plus software designed for keyboard system AND (function OR result textually discernible). Each alone triggers. Neither fails trigger. Unknown second with first false unresolved. Keyboard execution separate.",
+  "id": "1b73d79bcc5841bf8f94142ee981f408",
+  "kind": "access",
+  "locators": [
+   "original DATES, 1194.1-3, 1194.21(a)"
+  ],
+  "revision": 1,
+  "sha256": "04a72c95f6278791d0981fa19b3704ad147d590ab88abcb70a09383d9e188f6e"
+ },
+ "ci01-original-output": {
+  "edition": "65-FR-80500-00-32017",
+  "expect": "Original gate. Nonvisual mode for operation AND retrieval OR suitable AT support. Either alternative sufficient. Both explicitly absent fail alternatives. Missing one with other false unresolved.",
+  "id": "cd25b6b4f6924174891123f6ae09b198",
+  "kind": "access",
+  "locators": [
+   "original DATES, 1194.1-3 and 1194.31(a)"
+  ],
+  "revision": 1,
+  "sha256": "dcbc3b923f1c5a277a91cdbf1bdbb2f760c63f80769bc41ff76ab284020dca4a"
+ },
+ "ci01-output": {
+  "edition": "82-FR-5790-2017-00395",
+  "expect": "Same hardware route, audible cue conveying info, indicating action or prompting response. Sole versus redundant means. No cue fails trigger only. Do not import personal-use input exception.",
+  "id": "cb4405f63aaa46fb81f22618f1f2e97e",
+  "kind": "access",
+  "locators": [
+   "revised 1194.1, E101, E103 Agency and Alteration, E201-E202, E206.1, 401.1 and 411.1",
+   "delay DATES and SUMMARY"
+  ],
+  "revision": 1,
+  "sha256": "d6cce2796939bcc51b9bc0be7cb538cf10d3ed0ff31a24946ee8a4c6e9b1d12d"
+ },
+ "ci01-revised": {
+  "edition": "82-FR-5790-2017-00395",
+  "expect": "Covered US agency and any one ICT activity, E202 exception status. Incidental contractor acquisition or national security systems excluded for stated route. Partial exemptions require separate review. Direct access OR AT. Employee and public populations distinct.",
+  "id": "d6b42fbb0b3d4dd29ca783163ccd1a06",
+  "kind": "place-time",
+  "locators": [
+   "revised 1194.1, E101, E103 Agency and Alteration, E201-E202, E203",
+   "delay DATES and SUMMARY"
+  ],
+  "revision": 1,
+  "sha256": "2a30f9a919ea1983b5048e379b967db04da623b773ad00ccb093879e5c30f673"
+ },
+ "ci01-state-ca": {
+  "edition": "STATE-STUSAB-STATE-NAME-STATENS-HTTP-Last-Modified-2013-03-13",
+  "expect": "STATE 06, STUSAB CA, STATENS 01779778. Reject malformed 6. NY differs.",
+  "id": "c130fd50a327414c81d95aa06ab123f1",
+  "kind": "place-time",
+  "locators": [
+   "states header and California row"
+  ],
+  "revision": 1,
+  "sha256": "1a0ef0ff402f1776e869e79b19f968a5f6556ec99b452d1e3487c4f91120f8ab"
+ },
+ "ci01-state-ny": {
+  "edition": "STATE-STUSAB-STATE-NAME-STATENS-HTTP-Last-Modified-2013-03-13",
+  "expect": "STATE 36, STUSAB NY, STATENS 01779796. CA differs. Do not substitute field or residence.",
+  "id": "62a0823c5b384baba814cef5f2bb3b7c",
+  "kind": "place-time",
+  "locators": [
+   "states header and New York row"
+  ],
+  "revision": 1,
+  "sha256": "aa0d01eb6d6f2cf767ff5157ecfb7627b98049b54fe6c862570a91ace4d8743f"
+ },
+ "ci01-summary": {
+  "edition": "2021-12-16-revision",
+  "expect": "Subcounty Population Estimates 010 Nation / 040 State. Other series unresolved. Reject 40.",
+  "id": "4579a86d57254c7a92bf2d2a8d8ef8df",
+  "kind": "place-time",
+  "locators": [
+   "levels Geographic summary levels"
+  ],
+  "revision": 1,
+  "sha256": "1834f54718102669535f9013f75d85d15909b90ef93aadf2f0e3d3a299ec7823"
+ },
+ "ci01-workplace": {
+  "edition": "2023-ACS",
+  "expect": "2023 ACS Q31 age 15/16, at work reference week including Armed Forces. Actual work branch beats residence and headquarters. Most hours if multiple, regular daily multiple use starting address otherwise area worked most. Ties unresolved.",
+  "id": "fda6e306b4b94c16ad2d60717fe5e7a5",
+  "kind": "place-time",
+  "locators": [
+   "acs Journey to Work, Place of Work",
+   "instrument Question 31, work last week"
+  ],
+  "revision": 1,
+  "sha256": "d5f067ba733204e6a2c843823a45ca22196a9e588f371dbf84007d090f1c58fc"
+ },
+ "onet-15-1211.00": {
+  "edition": "30.0",
+  "id": "2c1fcce96b93445ea609c754f2db2b01",
+  "kind": "profile",
+  "parent": "SOC-2018-15-1211",
+  "ratings": 70,
+  "revision": 1,
+  "sha256": "4e8ab02ed350fa862439299077f272ec30cb26f83f01816111fec954ff78e337",
+  "tasks": 22,
+  "withholdLV": {}
+ },
+ "onet-15-1211.01": {
+  "edition": "30.0",
+  "id": "74cd3899b6384932aa1f701f3c4cb9e4",
+  "kind": "profile",
+  "parent": "SOC-2018-15-1211",
+  "ratings": 70,
+  "revision": 1,
+  "sha256": "c5c800484431b4053557d82c1f39861f13e63fbf04ac2c6328637e3229733dff",
+  "tasks": 17,
+  "withholdLV": {
+   "2.B.3.j": [
+    "Not Relevant"
+   ],
+   "2.B.3.l": [
+    "Not Relevant"
+   ]
+  }
+ },
+ "onet-15-1212.00": {
+  "edition": "30.0",
+  "id": "f1d9409d096f425b996180a7a753b160",
+  "kind": "profile",
+  "parent": "SOC-2018-15-1212",
+  "ratings": 70,
+  "revision": 1,
+  "sha256": "4c37817b7bf8f29e539e4ec525beffd6f68518e35bdfa5e33f72ed06a32c8575",
+  "tasks": 11,
+  "withholdLV": {}
+ },
+ "onet-15-1221.00": {
+  "edition": "30.0",
+  "id": "8053997637154885812864fc02380420",
+  "kind": "profile",
+  "parent": "SOC-2018-15-1221",
+  "ratings": 70,
+  "revision": 1,
+  "sha256": "804bcaa5b1b4826a912d69112b45cf1f12bc86f08652343784f7c275674e8d4e",
+  "tasks": 15,
+  "withholdLV": {
+   "2.B.3.d": [
+    "Not Relevant"
+   ],
+   "2.B.3.j": [
+    "Not Relevant"
+   ],
+   "2.B.3.l": [
+    "Not Relevant"
+   ]
+  }
+ },
+ "onet-15-1231.00": {
+  "edition": "30.0",
+  "id": "8ba42ce9f12342dc8cd8aaee2bf992b3",
+  "kind": "profile",
+  "parent": "SOC-2018-15-1231",
+  "ratings": 70,
+  "revision": 1,
+  "sha256": "fb88c66bcc883516add35d4ed90114516091d5cc03a35d02a9dab7da7b7fd776",
+  "tasks": 26,
+  "withholdLV": {
+   "2.B.3.e": [
+    "Recommend Suppress"
+   ]
+  }
+ },
+ "onet-15-1232.00": {
+  "edition": "30.0",
+  "id": "33a03717090b4997a45d36505f951291",
+  "kind": "profile",
+  "parent": "SOC-2018-15-1232",
+  "ratings": 70,
+  "revision": 1,
+  "sha256": "71a0d62308b9789954fe5d4e8c92ad8d8cc537272ef171e2553e3e6780a8630a",
+  "tasks": 16,
+  "withholdLV": {}
+ },
+ "onet-15-1241.00": {
+  "edition": "30.0",
+  "id": "2b0036fb2b4b4b94b6110c4de1a851c4",
+  "kind": "profile",
+  "parent": "SOC-2018-15-1241",
+  "ratings": 70,
+  "revision": 1,
+  "sha256": "a20482289599d6903985d1c51360e302a3059a064f589278514606b063b6d4e2",
+  "tasks": 33,
+  "withholdLV": {}
+ },
+ "onet-15-1241.01": {
+  "edition": "30.0",
+  "id": "6fc5217d54e14fd8887e127748eb74d9",
+  "kind": "profile",
+  "parent": "SOC-2018-15-1241",
+  "ratings": 70,
+  "revision": 1,
+  "sha256": "67feeaf67718b899d57274c685b796990dceb8aca4b0984532831f50dd11f29a",
+  "tasks": 26,
+  "withholdLV": {}
+ },
+ "onet-15-1242.00": {
+  "edition": "30.0",
+  "id": "7c7e33bdb721450da0cb41479cc2c07d",
+  "kind": "profile",
+  "parent": "SOC-2018-15-1242",
+  "ratings": 70,
+  "revision": 1,
+  "sha256": "eb782f6fd1f9a4f862d28b8b6dff0aec238c1f07d6cf48eb8f48b9da91cacf77",
+  "tasks": 18,
+  "withholdLV": {
+   "2.B.3.d": [
+    "Not Relevant"
+   ],
+   "2.B.3.j": [
+    "Not Relevant"
+   ],
+   "2.B.3.l": [
+    "Not Relevant"
+   ]
+  }
+ },
+ "onet-15-1243.00": {
+  "edition": "30.0",
+  "id": "47a3b36d68794e6db135ce4af582f189",
+  "kind": "profile",
+  "parent": "SOC-2018-15-1243",
+  "ratings": 70,
+  "revision": 1,
+  "sha256": "3e62115d170e4928c51529483f125c5f08e6763e2d7314946ce7875ff35d42cd",
+  "tasks": 25,
+  "withholdLV": {
+   "2.B.3.j": [
+    "Not Relevant"
+   ],
+   "2.B.3.l": [
+    "Not Relevant"
+   ]
+  }
+ },
+ "onet-15-1243.01": {
+  "edition": "30.0",
+  "id": "f576d51a4a004713b4199926fdbbb98e",
+  "kind": "profile",
+  "parent": "SOC-2018-15-1243",
+  "ratings": 70,
+  "revision": 1,
+  "sha256": "b60cf3cc6c862792b4d8ef88f688d449072af120f6cd2991d5b75664bf865f87",
+  "tasks": 18,
+  "withholdLV": {
+   "2.A.1.f": [
+    "Recommend Suppress"
+   ],
+   "2.B.3.b": [
+    "Recommend Suppress"
+   ],
+   "2.B.3.c": [
+    "Recommend Suppress",
+    "Not Relevant"
+   ],
+   "2.B.3.d": [
+    "Not Relevant"
+   ],
+   "2.B.3.h": [
+    "Recommend Suppress"
+   ],
+   "2.B.3.j": [
+    "Not Relevant"
+   ],
+   "2.B.3.l": [
+    "Not Relevant"
+   ],
+   "2.B.3.m": [
+    "Recommend Suppress"
+   ]
+  }
+ },
+ "onet-15-1244.00": {
+  "edition": "30.0",
+  "id": "6551600de55440ad823d70b8afd26513",
+  "kind": "profile",
+  "parent": "SOC-2018-15-1244",
+  "ratings": 70,
+  "revision": 1,
+  "sha256": "564306a63efaad5b7ee53e3fcff79eb7d8e867a0af2bff445dae0e2d54ebd6aa",
+  "tasks": 20,
+  "withholdLV": {}
+ },
+ "onet-15-1251.00": {
+  "edition": "30.0",
+  "id": "3296cfac88254b82b98222bd3f91dd88",
+  "kind": "profile",
+  "parent": "SOC-2018-15-1251",
+  "ratings": 70,
+  "revision": 1,
+  "sha256": "09e6eb622bf0deabcabfd23c9287dc12ddfd0cdfd7b3eee60280ae8db1fc2efd",
+  "tasks": 17,
+  "withholdLV": {
+   "2.B.3.c": [
+    "Not Relevant"
+   ],
+   "2.B.3.d": [
+    "Not Relevant"
+   ],
+   "2.B.3.h": [
+    "Not Relevant"
+   ],
+   "2.B.3.j": [
+    "Not Relevant"
+   ],
+   "2.B.3.l": [
+    "Not Relevant"
+   ]
+  }
+ },
+ "onet-15-1252.00": {
+  "edition": "30.0",
+  "id": "39be8b256ecb456aad52bf2d349fc77a",
+  "kind": "profile",
+  "parent": "SOC-2018-15-1252",
+  "ratings": 70,
+  "revision": 1,
+  "sha256": "4b95d9bacb396e8232a36b9161e3bfd9f04921bb2e088d65f63e9ff8f08e61d1",
+  "tasks": 17,
+  "withholdLV": {
+   "2.A.1.f": [
+    "Recommend Suppress"
+   ],
+   "2.B.3.a": [
+    "Recommend Suppress"
+   ],
+   "2.B.3.c": [
+    "Recommend Suppress"
+   ],
+   "2.B.3.e": [
+    "Recommend Suppress"
+   ],
+   "2.B.3.h": [
+    "Recommend Suppress"
+   ],
+   "2.B.3.j": [
+    "Not Relevant"
+   ],
+   "2.B.3.l": [
+    "Not Relevant"
+   ],
+   "2.B.3.m": [
+    "Recommend Suppress"
+   ]
+  }
+ },
+ "onet-15-1253.00": {
+  "edition": "30.0",
+  "id": "6dd0224d7bc94c12851d91e5a242733c",
+  "kind": "profile",
+  "parent": "SOC-2018-15-1253",
+  "ratings": 70,
+  "revision": 1,
+  "sha256": "26b7c8da6f957e5b3ca0911852cb57a623032ab6736e2e86e61dda6c12094336",
+  "tasks": 30,
+  "withholdLV": {
+   "2.B.3.j": [
+    "Not Relevant"
+   ],
+   "2.B.3.l": [
+    "Not Relevant"
+   ]
+  }
+ },
+ "onet-15-1254.00": {
+  "edition": "30.0",
+  "id": "62e993a242354f18901673fd66baaee2",
+  "kind": "profile",
+  "parent": "SOC-2018-15-1254",
+  "ratings": 70,
+  "revision": 1,
+  "sha256": "fb28561b1c40055d2f8fab07ac3392135234b0cb2a0eb10c7d9d4c72ccc6f251",
+  "tasks": 29,
+  "withholdLV": {
+   "2.B.3.d": [
+    "Not Relevant"
+   ],
+   "2.B.3.j": [
+    "Not Relevant"
+   ],
+   "2.B.3.l": [
+    "Not Relevant"
+   ]
+  }
+ },
+ "onet-15-1255.00": {
+  "edition": "30.0",
+  "id": "1ee7dcb6243f4663909f077e5618bcad",
+  "kind": "profile",
+  "parent": "SOC-2018-15-1255",
+  "ratings": 0,
+  "revision": 1,
+  "sha256": "a49c2ae1b40bb40502cfbbea1041e65f60e702757fb9193fb2c8e9885263d355",
+  "tasks": 30,
+  "withholdLV": {}
+ },
+ "onet-15-1255.01": {
+  "edition": "30.0",
+  "id": "58cd166ac3574638aa729511ccf5952e",
+  "kind": "profile",
+  "parent": "SOC-2018-15-1255",
+  "ratings": 70,
+  "revision": 1,
+  "sha256": "453c4123aded8a1e4e212aafd278f4ef7e42366c9d69973459888acf50d5d9a1",
+  "tasks": 24,
+  "withholdLV": {
+   "2.B.3.c": [
+    "Not Relevant"
+   ],
+   "2.B.3.d": [
+    "Not Relevant"
+   ],
+   "2.B.3.h": [
+    "Not Relevant"
+   ],
+   "2.B.3.j": [
+    "Not Relevant"
+   ],
+   "2.B.3.k": [
+    "Not Relevant"
+   ],
+   "2.B.3.l": [
+    "Not Relevant"
+   ]
+  }
+ },
+ "onet-15-1299.00": {
+  "edition": "30.0",
+  "id": "d2db7c7ca4cd4682a3f3b72a4ca49848",
+  "kind": "profile",
+  "parent": "SOC-2018-15-1299",
+  "ratings": 0,
+  "revision": 1,
+  "sha256": "e110ab93c7a6f1a8ac5cf25432c2e9feec8378782fd9141bcec3efbb84f998e9",
+  "tasks": 0,
+  "withholdLV": {}
+ },
+ "onet-15-1299.01": {
+  "edition": "30.0",
+  "id": "e5905808ba594137bcfb6dfabd1e55a9",
+  "kind": "profile",
+  "parent": "SOC-2018-15-1299",
+  "ratings": 70,
+  "revision": 1,
+  "sha256": "a823ddffc7bc1258595be1b5be92b0dddd2f3e13ea78871a9eaa28705bfde065",
+  "tasks": 35,
+  "withholdLV": {
+   "2.B.3.c": [
+    "Recommend Suppress"
+   ],
+   "2.B.3.j": [
+    "Not Relevant"
+   ],
+   "2.B.3.l": [
+    "Not Relevant"
+   ]
+  }
+ },
+ "onet-15-1299.02": {
+  "edition": "30.0",
+  "id": "8b3df626ed6b42d99592459fa2820ae4",
+  "kind": "profile",
+  "parent": "SOC-2018-15-1299",
+  "ratings": 70,
+  "revision": 1,
+  "sha256": "5a6c52b6edc1e3ffbb9d77c36cacd3bec460bcd789a8f7e7d7a2acfdcdb7618f",
+  "tasks": 29,
+  "withholdLV": {
+   "2.A.1.e": [
+    "Recommend Suppress"
+   ],
+   "2.B.3.a": [
+    "Recommend Suppress"
+   ],
+   "2.B.3.c": [
+    "Not Relevant"
+   ],
+   "2.B.3.d": [
+    "Not Relevant"
+   ],
+   "2.B.3.e": [
+    "Recommend Suppress"
+   ],
+   "2.B.3.j": [
+    "Not Relevant"
+   ],
+   "2.B.3.k": [
+    "Not Relevant"
+   ],
+   "2.B.3.l": [
+    "Not Relevant"
+   ],
+   "2.B.3.m": [
+    "Not Relevant"
+   ]
+  }
+ },
+ "onet-15-1299.03": {
+  "edition": "30.0",
+  "id": "0fd1874bd8d84a96b1cf6b75cce4b4b9",
+  "kind": "profile",
+  "parent": "SOC-2018-15-1299",
+  "ratings": 70,
+  "revision": 1,
+  "sha256": "1003cc28643446f26972c1f85d3d4d36977ae234d1db03af1c6337a99eb724e0",
+  "tasks": 23,
+  "withholdLV": {
+   "2.A.1.f": [
+    "Not Relevant"
+   ],
+   "2.B.3.c": [
+    "Not Relevant"
+   ],
+   "2.B.3.d": [
+    "Not Relevant"
+   ],
+   "2.B.3.h": [
+    "Not Relevant"
+   ],
+   "2.B.3.j": [
+    "Not Relevant"
+   ],
+   "2.B.3.k": [
+    "Not Relevant"
+   ],
+   "2.B.3.l": [
+    "Not Relevant"
+   ]
+  }
+ },
+ "onet-15-1299.04": {
+  "edition": "30.0",
+  "id": "bdaf9334bac44a3098a19b6fde44565a",
+  "kind": "profile",
+  "parent": "SOC-2018-15-1299",
+  "ratings": 0,
+  "revision": 1,
+  "sha256": "7ec8d21abe7342a080f0155d0782300969865b378bef1b7057aebfb83ef3e0af",
+  "tasks": 22,
+  "withholdLV": {}
+ },
+ "onet-15-1299.05": {
+  "edition": "30.0",
+  "id": "283eeb76416e4273a0a2833db1a12c7a",
+  "kind": "profile",
+  "parent": "SOC-2018-15-1299",
+  "ratings": 70,
+  "revision": 1,
+  "sha256": "93c8463410453154bca4f4027f4be29b13d66112a515e7099b78eb5efd452ecf",
+  "tasks": 20,
+  "withholdLV": {
+   "2.A.1.f": [
+    "Recommend Suppress"
+   ],
+   "2.B.3.a": [
+    "Recommend Suppress"
+   ],
+   "2.B.3.b": [
+    "Recommend Suppress"
+   ],
+   "2.B.3.c": [
+    "Recommend Suppress"
+   ],
+   "2.B.3.d": [
+    "Recommend Suppress"
+   ],
+   "2.B.3.h": [
+    "Recommend Suppress"
+   ],
+   "2.B.3.j": [
+    "Recommend Suppress",
+    "Not Relevant"
+   ],
+   "2.B.3.l": [
+    "Recommend Suppress"
+   ],
+   "2.B.3.m": [
+    "Recommend Suppress"
+   ]
+  }
+ },
+ "onet-15-1299.06": {
+  "edition": "30.0",
+  "id": "ee103bf6d8f0450b88f7a8733a5e4911",
+  "kind": "profile",
+  "parent": "SOC-2018-15-1299",
+  "ratings": 0,
+  "revision": 1,
+  "sha256": "619be658936dd9ae98764a37e3dad9bb7270f63cf622a136c271efed56c3e4d4",
+  "tasks": 20,
+  "withholdLV": {}
+ },
+ "onet-15-1299.07": {
+  "edition": "30.0",
+  "id": "eae9d7f0229945edb0576d6dfbd46f76",
+  "kind": "profile",
+  "parent": "SOC-2018-15-1299",
+  "ratings": 0,
+  "revision": 1,
+  "sha256": "a54aed435b5c3399eecabd5fbabe668a1d82d4eb5d7f0eb04e790ae52bf8aa64",
+  "tasks": 17,
+  "withholdLV": {}
+ },
+ "onet-15-1299.08": {
+  "edition": "30.0",
+  "id": "51aac7a362d14d87b0204e92a3ae141e",
+  "kind": "profile",
+  "parent": "SOC-2018-15-1299",
+  "ratings": 70,
+  "revision": 1,
+  "sha256": "5e62fd79a17da978f6a34a37a2bd492b9f65266a3b15970274ced4bbce80f4c1",
+  "tasks": 28,
+  "withholdLV": {}
+ },
+ "onet-15-1299.09": {
+  "edition": "30.0",
+  "id": "7a15ec88519949cd9da5ff8cb9e80470",
+  "kind": "profile",
+  "parent": "SOC-2018-15-1299",
+  "ratings": 70,
+  "revision": 1,
+  "sha256": "baac72ac39275d28b591908ed89ea3d97d6152813bd3fa8ae79685b0d99fc764",
+  "tasks": 21,
+  "withholdLV": {
+   "2.B.3.c": [
+    "Not Relevant"
+   ],
+   "2.B.3.d": [
+    "Not Relevant"
+   ],
+   "2.B.3.h": [
+    "Not Relevant"
+   ],
+   "2.B.3.j": [
+    "Not Relevant"
+   ],
+   "2.B.3.l": [
+    "Not Relevant"
+   ]
+  }
+ },
+ "onet-15-2011.00": {
+  "edition": "30.0",
+  "id": "f3e479f0874a4a9880718da3ec80f8d7",
+  "kind": "profile",
+  "parent": "SOC-2018-15-2011",
+  "ratings": 70,
+  "revision": 1,
+  "sha256": "2428561c2e77154f131484536c17a80434ebb404f6d0d22739f5ee06b4cb3ea9",
+  "tasks": 15,
+  "withholdLV": {
+   "2.B.3.c": [
+    "Not Relevant"
+   ],
+   "2.B.3.d": [
+    "Not Relevant"
+   ],
+   "2.B.3.h": [
+    "Not Relevant"
+   ],
+   "2.B.3.j": [
+    "Not Relevant"
+   ],
+   "2.B.3.k": [
+    "Not Relevant"
+   ],
+   "2.B.3.l": [
+    "Not Relevant"
+   ]
+  }
+ },
+ "onet-15-2021.00": {
+  "edition": "30.0",
+  "id": "85f8a316c28b4f46b0a46c5e2df752b0",
+  "kind": "profile",
+  "parent": "SOC-2018-15-2021",
+  "ratings": 70,
+  "revision": 1,
+  "sha256": "33b424524557561b47d4fc138d6082f259ec71d13179a09c4a98be8ab4f7889d",
+  "tasks": 12,
+  "withholdLV": {
+   "2.B.3.c": [
+    "Not Relevant"
+   ],
+   "2.B.3.d": [
+    "Not Relevant"
+   ],
+   "2.B.3.h": [
+    "Not Relevant"
+   ],
+   "2.B.3.j": [
+    "Not Relevant"
+   ],
+   "2.B.3.k": [
+    "Not Relevant"
+   ],
+   "2.B.3.l": [
+    "Not Relevant"
+   ]
+  }
+ },
+ "onet-15-2031.00": {
+  "edition": "30.0",
+  "id": "2e2fc05aed3945319b04b9d16703d93f",
+  "kind": "profile",
+  "parent": "SOC-2018-15-2031",
+  "ratings": 70,
+  "revision": 1,
+  "sha256": "ae52c8f0ffb25be6fe56cfbd4ba2c907a6909ea942803a4b9dc8dd1d696dc238",
+  "tasks": 17,
+  "withholdLV": {
+   "2.B.3.c": [
+    "Not Relevant"
+   ],
+   "2.B.3.d": [
+    "Not Relevant"
+   ],
+   "2.B.3.h": [
+    "Not Relevant"
+   ],
+   "2.B.3.j": [
+    "Not Relevant"
+   ],
+   "2.B.3.k": [
+    "Not Relevant"
+   ],
+   "2.B.3.l": [
+    "Not Relevant"
+   ]
+  }
+ },
+ "onet-15-2041.00": {
+  "edition": "30.0",
+  "id": "bbac5efa35024bb2af91fe55f5432ae0",
+  "kind": "profile",
+  "parent": "SOC-2018-15-2041",
+  "ratings": 70,
+  "revision": 1,
+  "sha256": "407bb53143732077975c08b23cbe3d82e791e2970064209c7dc0c5a979d22433",
+  "tasks": 19,
+  "withholdLV": {
+   "2.B.3.c": [
+    "Not Relevant"
+   ],
+   "2.B.3.d": [
+    "Not Relevant"
+   ],
+   "2.B.3.h": [
+    "Not Relevant"
+   ],
+   "2.B.3.j": [
+    "Not Relevant"
+   ],
+   "2.B.3.k": [
+    "Not Relevant"
+   ],
+   "2.B.3.l": [
+    "Not Relevant"
+   ]
+  }
+ },
+ "onet-15-2041.01": {
+  "edition": "30.0",
+  "id": "d69167259f874c78b4e5814f3037ac2f",
+  "kind": "profile",
+  "parent": "SOC-2018-15-2041",
+  "ratings": 70,
+  "revision": 1,
+  "sha256": "e52ccd98b3d5a898af891d0f890dc3acc715a4a45457424e11381023cbe31765",
+  "tasks": 25,
+  "withholdLV": {
+   "2.B.3.d": [
+    "Not Relevant"
+   ],
+   "2.B.3.h": [
+    "Not Relevant"
+   ],
+   "2.B.3.j": [
+    "Not Relevant"
+   ],
+   "2.B.3.k": [
+    "Not Relevant"
+   ],
+   "2.B.3.l": [
+    "Not Relevant"
+   ]
+  }
+ },
+ "onet-15-2051.00": {
+  "edition": "30.0",
+  "id": "856952568c4d408ea59e8b673d2354d8",
+  "kind": "profile",
+  "parent": "SOC-2018-15-2051",
+  "ratings": 0,
+  "revision": 1,
+  "sha256": "8b2b17249f07d72fc6b3faf9685e4e0548fa2ce0b6aee0f85495aa3faff657c6",
+  "tasks": 16,
+  "withholdLV": {}
+ },
+ "onet-15-2051.01": {
+  "edition": "30.0",
+  "id": "a51b4aed6aa74b60826f0a07091906fb",
+  "kind": "profile",
+  "parent": "SOC-2018-15-2051",
+  "ratings": 70,
+  "revision": 1,
+  "sha256": "1be2a49624533d216961fa4e5f258417ef066cc1a982690b42ad65c39d961f00",
+  "tasks": 17,
+  "withholdLV": {
+   "2.B.3.c": [
+    "Not Relevant"
+   ],
+   "2.B.3.d": [
+    "Not Relevant"
+   ],
+   "2.B.3.j": [
+    "Not Relevant"
+   ],
+   "2.B.3.k": [
+    "Not Relevant"
+   ],
+   "2.B.3.l": [
+    "Not Relevant"
+   ]
+  }
+ },
+ "onet-15-2051.02": {
+  "edition": "30.0",
+  "id": "2da62a78fbd4408495f6f05c8fa30787",
+  "kind": "profile",
+  "parent": "SOC-2018-15-2051",
+  "ratings": 70,
+  "revision": 1,
+  "sha256": "f310b518c74c42a7827b0cf355942e3a69de52a7a55ca59ccab19f8081871433",
+  "tasks": 21,
+  "withholdLV": {
+   "2.B.3.d": [
+    "Not Relevant"
+   ],
+   "2.B.3.j": [
+    "Not Relevant"
+   ],
+   "2.B.3.l": [
+    "Not Relevant"
+   ]
+  }
+ },
+ "onet-15-2099.00": {
+  "edition": "30.0",
+  "id": "a5d6f6d81c254d29ad86a335d4e3b459",
+  "kind": "profile",
+  "parent": "SOC-2018-15-2099",
+  "ratings": 0,
+  "revision": 1,
+  "sha256": "ff6ec0ef6a378c614fa70cf3df416a8bbb09fd33661d3cbd78f282ab47a883ad",
+  "tasks": 0,
+  "withholdLV": {}
+ },
+ "onet-15-2099.01": {
+  "edition": "30.0",
+  "id": "999356ab8f3842baa3ba123d1e9576fa",
+  "kind": "profile",
+  "parent": "SOC-2018-15-2099",
+  "ratings": 70,
+  "revision": 1,
+  "sha256": "2ab043e7fb2512ade0dc1308a5083462d953ee2fe708dd89143060311aa5bce2",
+  "tasks": 19,
+  "withholdLV": {
+   "2.B.3.a": [
+    "Recommend Suppress"
+   ],
+   "2.B.3.b": [
+    "Recommend Suppress"
+   ],
+   "2.B.3.c": [
+    "Not Relevant"
+   ],
+   "2.B.3.d": [
+    "Not Relevant"
+   ],
+   "2.B.3.h": [
+    "Not Relevant"
+   ],
+   "2.B.3.j": [
+    "Not Relevant"
+   ],
+   "2.B.3.k": [
+    "Not Relevant"
+   ],
+   "2.B.3.l": [
+    "Not Relevant"
+   ],
+   "2.B.3.m": [
+    "Recommend Suppress"
+   ]
+  }
+ },
+ "susb-frame": {
+  "edition": "2026-12",
+  "expect": "US Business Register enterprise. 1 establishment single, 2+ multi. March 12 pay period zero can coexist with annual paid work. Exclude self-employed, private household, railroad and agricultural production employees. Most government excluded, 511130 listed exception. Other government cases unresolved without explicit evidence. Non-profit alone insufficient.",
+  "id": "a43e83b20343476a8ac0665d59d35023",
+  "kind": "frame",
+  "revision": 1,
+  "sha256": "70b8e33dc38519b5e417e0b3cd28e4e5a0d088ca257aa4677a8ca27af1b2be09"
+ }
+}

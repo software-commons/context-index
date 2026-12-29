@@ -1,0 +1,99 @@
+{
+  "claim_sha256": "0a4da4b27624baa2ecc95d2317cf67e708b5a8c20c59e59c004cc499f0b08860",
+  "groups": {
+    "activity": [
+      "any",
+      "creation",
+      "operation"
+    ],
+    "agency-activity": [
+      "all",
+      "covered-federal-agency",
+      "activity"
+    ],
+    "bounded-route": [
+      "all",
+      "agency-activity",
+      "exceptions-reviewed-and-cleared"
+    ],
+    "controls": [
+      "all",
+      "audible-without-activation",
+      "touch-operable"
+    ],
+    "creation": [
+      "any",
+      "develop",
+      "procure"
+    ],
+    "hardware": [
+      "any",
+      "transmits-information",
+      "has-user-interface"
+    ],
+    "hardware-route": [
+      "all",
+      "is-hardware",
+      "hardware"
+    ],
+    "layout": [
+      "all",
+      "qwerty-based",
+      "distinct-f-and-j"
+    ],
+    "non-assistive-route": [
+      "all",
+      "hardware-route",
+      "assistive-hardware"
+    ],
+    "operation": [
+      "any",
+      "maintain",
+      "use"
+    ],
+    "personal-exception": [
+      "all",
+      "personal-device",
+      "controls"
+    ],
+    "prescriptive-route": [
+      "all",
+      "non-assistive-route",
+      "chapter-4-route"
+    ]
+  },
+  "manual": "Historical scope only. Agency coverage, exceptions and equivalent facilitation need separate evidence. Activity alternatives are disjunctive. Check alphabetic layout only where individual alphabetic keys exist. Evaluate personal exception before applying control requirements.",
+  "measures": {
+    "compliance": {
+      "high": null,
+      "low": 20180118,
+      "uncertain": [],
+      "unit": "YYYYMMDD"
+    }
+  },
+  "no": [
+    "assistive-hardware"
+  ],
+  "observed": [],
+  "yes": [
+    "covered-federal-agency",
+    "develop",
+    "procure",
+    "maintain",
+    "use",
+    "transmits-information",
+    "has-user-interface",
+    "chapter-4-route",
+    "normal-operation",
+    "personal-device",
+    "audible-without-activation",
+    "touch-operable",
+    "conforming-control-each-function",
+    "tactile-without-activation",
+    "alphabetic-keys",
+    "qwerty-based",
+    "distinct-f-and-j",
+    "is-hardware",
+    "exceptions-reviewed-and-cleared"
+  ]
+}

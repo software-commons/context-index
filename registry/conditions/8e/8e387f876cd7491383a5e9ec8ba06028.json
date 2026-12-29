@@ -1,0 +1,25 @@
+{
+  "claim_sha256": "e39c7f88c61c867141e0bf48c01c6bbabd752c0173e86067de9c9150dcd51140",
+  "groups": {
+    "interface": [
+      "all",
+      "head-movement",
+      "pressure-input"
+    ]
+  },
+  "manual": "Tested sample only. Target users, prior use, recruitment and exclusions unresolved.",
+  "measures": {},
+  "no": [],
+  "observed": [
+    "pilot",
+    "head-movement",
+    "pressure-input",
+    "mouse-and-keyboard"
+  ],
+  "yes": [
+    "pilot",
+    "head-movement",
+    "pressure-input",
+    "mouse-and-keyboard"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "claim_sha256": "6f44a3c8660c701c1a4713da4add8ca26e2a4e549187d9a10a4da16e8afb7961",
+  "groups": {
+    "performance": [
+      "all",
+      "touch-ability",
+      "errors"
+    ]
+  },
+  "legacy": {},
+  "manual": "Employment and age describe sample. Regular use by most does not imply universal use.",
+  "measures": {
+    "age": {
+      "high": 50,
+      "low": 19,
+      "uncertain": [],
+      "unit": "years"
+    },
+    "errors": {
+      "high": 500,
+      "low": 0,
+      "uncertain": [],
+      "unit": "basis-points"
+    },
+    "touch-ability": {
+      "high": null,
+      "low": 40,
+      "uncertain": [],
+      "unit": "wpm"
+    }
+  },
+  "no": [
+    "past-upper-extremity-disorder",
+    "primarily-data-entry-job"
+  ],
+  "observed": [
+    "primarily-data-entry-job",
+    "age"
+  ],
+  "pair": "protocol-19-access",
+  "yes": [
+    "touch-typist"
+  ]
+}

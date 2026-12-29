@@ -1,0 +1,15 @@
+{
+  "claim_sha256": "1368e5324e167c920fb728eb3bb9870724b22c7d35146fdf3d208379133ccba2",
+  "groups": {},
+  "legacy": {},
+  "manual": "Sample description only. Target mobility population untested. Experience and recruitment unknown.",
+  "measures": {},
+  "no": [
+    "reported-disability"
+  ],
+  "observed": [
+    "reported-disability"
+  ],
+  "pair": "protocol-75-access",
+  "yes": []
+}

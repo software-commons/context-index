@@ -1,0 +1,22 @@
+{
+  "claim_sha256": "9c4f6279c4118202b60dbdf403e896a65d718f710e6aed6b32f4dd464b6b7a6a",
+  "groups": {},
+  "legacy": {
+    "setting": "laboratory"
+  },
+  "manual": "Sample features and laptop confirmation. Do not equate desktop and laptop tests. Prior tablet experience not implied. Position assignment distinct from ability.",
+  "measures": {},
+  "no": [],
+  "observed": [
+    "laboratory",
+    "ipad",
+    "standard-wide-split-designs",
+    "assigned-desk-lap-or-bed"
+  ],
+  "yes": [
+    "laboratory",
+    "ipad",
+    "standard-wide-split-designs",
+    "assigned-desk-lap-or-bed"
+  ]
+}

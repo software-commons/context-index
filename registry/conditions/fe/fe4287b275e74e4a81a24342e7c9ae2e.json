@@ -1,0 +1,24 @@
+{
+  "claim_sha256": "2db3e51e9a61f577d7be1c14cc67d34366f977e0c5505eb1e31a7ee81e2c137a",
+  "groups": {},
+  "manual": "Historical scope only. Only the conditional schedule is compared. Adverse-comment outcome and actual legal effect unestablished.",
+  "measures": {
+    "comment-cutoff": {
+      "high": 20180221,
+      "low": 0,
+      "uncertain": [],
+      "unit": "YYYYMMDD"
+    },
+    "conditional-effective": {
+      "high": null,
+      "low": 20180323,
+      "uncertain": [],
+      "unit": "YYYYMMDD"
+    }
+  },
+  "no": [],
+  "observed": [],
+  "yes": [
+    "cross-reference-E202.6"
+  ]
+}

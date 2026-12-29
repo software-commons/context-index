@@ -1,0 +1,46 @@
+{
+  "claim_sha256": "a69c1b633fd113071c7b035f10bb8973da25e94ac87e6538e885305f7578ca06",
+  "groups": {
+    "comparison": [
+      "all",
+      "comparison-needs",
+      "parent-confirms-no-gifted-identification"
+    ],
+    "comparison-needs": [
+      "all",
+      "parent-confirms-no-diagnosed-learning-difficulties",
+      "parent-confirms-no-other-special-needs"
+    ],
+    "consent": [
+      "all",
+      "parent-consent",
+      "student-consent"
+    ]
+  },
+  "legacy": {},
+  "manual": "Use only the named arm. School recruitment descriptive. Prior keyboard use possible. Data loss separate from eligibility. School breaks 2020/21 or 2021/22. Device unspecified.",
+  "measures": {
+    "school-grade": {
+      "high": 8,
+      "low": 7,
+      "uncertain": [],
+      "unit": "grade"
+    }
+  },
+  "no": [
+    "prior-touch-typing"
+  ],
+  "observed": [
+    "slovenian"
+  ],
+  "pair": "protocol-31-access",
+  "yes": [
+    "slovenian",
+    "parent-consent",
+    "student-consent",
+    "dyslexia-arm-official-reading-certification",
+    "parent-confirms-no-diagnosed-learning-difficulties",
+    "parent-confirms-no-other-special-needs",
+    "parent-confirms-no-gifted-identification"
+  ]
+}

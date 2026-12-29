@@ -1,0 +1,18 @@
+{
+  "claim_sha256": "960a8c45774af43c016ebc56931ac3507c3381bbc4e6d7d97aefb2ec33136885",
+  "groups": {},
+  "legacy": {},
+  "manual": "Experiment 1 initial phase only. Do not transfer to free association, Experiment 2 or AAC reliance.",
+  "measures": {},
+  "no": [
+    "prior-bci"
+  ],
+  "observed": [
+    "qwerty-familiar",
+    "prior-bci"
+  ],
+  "pair": "protocol-4-access",
+  "yes": [
+    "qwerty-familiar"
+  ]
+}

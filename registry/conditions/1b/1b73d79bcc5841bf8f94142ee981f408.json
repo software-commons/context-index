@@ -1,0 +1,68 @@
+{
+  "claim_sha256": "04a72c95f6278791d0981fa19b3704ad147d590ab88abcb70a09383d9e188f6e",
+  "groups": {
+    "activity": [
+      "any",
+      "creation",
+      "operation"
+    ],
+    "agency-activity": [
+      "all",
+      "covered-federal-agency",
+      "activity"
+    ],
+    "bounded-route": [
+      "all",
+      "agency-activity",
+      "exceptions-reviewed-and-cleared"
+    ],
+    "creation": [
+      "any",
+      "develop",
+      "procure"
+    ],
+    "operation": [
+      "any",
+      "maintain",
+      "use"
+    ],
+    "original-trigger": [
+      "all",
+      "trigger",
+      "software-function"
+    ],
+    "textual": [
+      "any",
+      "function-textual",
+      "result-textual"
+    ],
+    "trigger": [
+      "all",
+      "keyboard-by-design",
+      "textual"
+    ]
+  },
+  "manual": "Historical scope only. Agency coverage, exceptions and equivalent facilitation need separate evidence. Activity alternatives are disjunctive. Applies to software functions only. Check 1194.2 and 1194.3.",
+  "measures": {
+    "original-effective": {
+      "high": null,
+      "low": 20010220,
+      "uncertain": [],
+      "unit": "YYYYMMDD"
+    }
+  },
+  "no": [],
+  "observed": [],
+  "yes": [
+    "covered-federal-agency",
+    "develop",
+    "procure",
+    "maintain",
+    "use",
+    "keyboard-by-design",
+    "function-textual",
+    "result-textual",
+    "exceptions-reviewed-and-cleared",
+    "software-function"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "claim_sha256": "f12da8c4c75a9d12cc68af0c701812ba8342ed853824cd66a5508517d57aa9a7",
+  "groups": {},
+  "legacy": {},
+  "manual": "Tested sample only. Target users, prior use, recruitment and exclusions unresolved.",
+  "measures": {},
+  "no": [],
+  "observed": [
+    "reported-able-bodied"
+  ],
+  "pair": "protocol-74-access",
+  "yes": [
+    "reported-able-bodied"
+  ]
+}

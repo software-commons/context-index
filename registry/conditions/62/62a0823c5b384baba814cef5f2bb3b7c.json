@@ -1,0 +1,21 @@
+{
+  "claim_sha256": "aa0d01eb6d6f2cf767ff5157ecfb7627b98049b54fe6c862570a91ace4d8743f",
+  "codes": {
+    "STATE": "36",
+    "STATENS": "01779796",
+    "STUSAB": "NY"
+  },
+  "groups": {},
+  "legacy": {
+    "geography": "US-NY"
+  },
+  "manual": "Field-specific code identity only. No inference about residence, employer, work location or jurisdiction.",
+  "measures": {},
+  "no": [],
+  "observed": [],
+  "yes": [
+    "STATE-36",
+    "STUSAB-NY",
+    "STATENS-01779796"
+  ]
+}

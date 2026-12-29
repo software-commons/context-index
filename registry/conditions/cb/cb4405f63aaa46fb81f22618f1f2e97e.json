@@ -1,0 +1,77 @@
+{
+  "claim_sha256": "d6cce2796939bcc51b9bc0be7cb538cf10d3ed0ff31a24946ee8a4c6e9b1d12d",
+  "groups": {
+    "activity": [
+      "any",
+      "creation",
+      "operation"
+    ],
+    "agency-activity": [
+      "all",
+      "covered-federal-agency",
+      "activity"
+    ],
+    "bounded-route": [
+      "all",
+      "agency-activity",
+      "exceptions-reviewed-and-cleared"
+    ],
+    "creation": [
+      "any",
+      "develop",
+      "procure"
+    ],
+    "hardware": [
+      "any",
+      "transmits-information",
+      "has-user-interface"
+    ],
+    "hardware-route": [
+      "all",
+      "is-hardware",
+      "hardware"
+    ],
+    "non-assistive-route": [
+      "all",
+      "hardware-route",
+      "assistive-hardware"
+    ],
+    "operation": [
+      "any",
+      "maintain",
+      "use"
+    ],
+    "prescriptive-route": [
+      "all",
+      "non-assistive-route",
+      "chapter-4-route"
+    ]
+  },
+  "manual": "Historical scope only. Agency coverage, exceptions and equivalent facilitation need separate evidence. Activity alternatives are disjunctive. Silence alone never establishes compliance. Hardware signals only.",
+  "measures": {
+    "compliance": {
+      "high": null,
+      "low": 20180118,
+      "uncertain": [],
+      "unit": "YYYYMMDD"
+    }
+  },
+  "no": [
+    "assistive-hardware",
+    "sole-audible-information-action-or-prompt"
+  ],
+  "observed": [],
+  "yes": [
+    "covered-federal-agency",
+    "develop",
+    "procure",
+    "maintain",
+    "use",
+    "transmits-information",
+    "has-user-interface",
+    "chapter-4-route",
+    "audible-cues",
+    "is-hardware",
+    "exceptions-reviewed-and-cleared"
+  ]
+}

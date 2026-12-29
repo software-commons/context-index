@@ -1,0 +1,46 @@
+{
+  "claim_sha256": "855bc77131d004aa924173e03905a8159ea3f13d554f817bea85cd8b7428e67f",
+  "groups": {},
+  "legacy": {},
+  "manual": "Health wording requires direct confirmation. Screening does not establish diagnosis. Fixed split, adjustable split and vertically inclined arms separate. Recruitment and job history descriptive.",
+  "measures": {
+    "age": {
+      "high": 58,
+      "low": 21,
+      "uncertain": [],
+      "unit": "years"
+    },
+    "conventional-use": {
+      "high": null,
+      "low": 120,
+      "uncertain": [],
+      "unit": "minutes-per-workday"
+    },
+    "typing-job-history": {
+      "high": 45,
+      "low": 2,
+      "uncertain": [],
+      "unit": "years"
+    }
+  },
+  "no": [
+    "musculoskeletal-symptoms-or-pain-interfering-with-typing"
+  ],
+  "observed": [
+    "professional",
+    "ten-digit-touch",
+    "healthy",
+    "carpal-tunnel-screened",
+    "musculoskeletal-symptoms-or-pain-interfering-with-typing",
+    "age",
+    "conventional-use",
+    "typing-job-history"
+  ],
+  "pair": "protocol-20-access",
+  "yes": [
+    "professional",
+    "ten-digit-touch",
+    "healthy",
+    "carpal-tunnel-screened"
+  ]
+}

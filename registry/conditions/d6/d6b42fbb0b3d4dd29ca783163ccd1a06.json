@@ -1,0 +1,76 @@
+{
+  "claim_sha256": "2a30f9a919ea1983b5048e379b967db04da623b773ad00ccb093879e5c30f673",
+  "groups": {
+    "activity": [
+      "any",
+      "creation",
+      "operation"
+    ],
+    "agency-activity": [
+      "all",
+      "covered-federal-agency",
+      "activity"
+    ],
+    "agency-scope": [
+      "all",
+      "bounded-route",
+      "excluded-systems-clear"
+    ],
+    "alternative": [
+      "any",
+      "direct-access",
+      "assistive-support"
+    ],
+    "audience": [
+      "any",
+      "federal-employee-with-disability",
+      "public-user-with-disability-seeking-information-or-data"
+    ],
+    "bounded-route": [
+      "all",
+      "agency-activity",
+      "exceptions-reviewed-and-cleared"
+    ],
+    "creation": [
+      "any",
+      "develop",
+      "procure"
+    ],
+    "excluded-systems-clear": [
+      "all",
+      "incidental-contractor-ict",
+      "national-security-system"
+    ],
+    "operation": [
+      "any",
+      "maintain",
+      "use"
+    ]
+  },
+  "manual": "Historical scope only. Agency coverage, exceptions and equivalent facilitation need separate evidence. Activity alternatives are disjunctive. E203 comparable access requires further evaluation.",
+  "measures": {
+    "compliance": {
+      "high": null,
+      "low": 20180118,
+      "uncertain": [],
+      "unit": "YYYYMMDD"
+    }
+  },
+  "no": [
+    "incidental-contractor-ict",
+    "national-security-system"
+  ],
+  "observed": [],
+  "yes": [
+    "covered-federal-agency",
+    "develop",
+    "procure",
+    "maintain",
+    "use",
+    "direct-access",
+    "assistive-support",
+    "federal-employee-with-disability",
+    "public-user-with-disability-seeking-information-or-data",
+    "exceptions-reviewed-and-cleared"
+  ]
+}

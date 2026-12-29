@@ -2,6 +2,10 @@
 
 Context Index describes who is represented, which conditions were documented and what remains unknown. The 1.0.0 candidate includes [full records](knowledge/context.json), [executable knowledge](knowledge/knowledge.json), [reference cases](knowledge/cases.json) and [offline instructions](docs/release.md). Publication and current trust require a separate external decision.
 
+## Applicability review
+
+Use [conditions and worked examples](docs/applicability.md) for the second candidate. The dataset remains at 1.0.0 with projection schema and rules 1.1.0. All 22 population and protocol pairs have record-specific condition tables under registry/conditions/. The [renewed audit](research/functional-audit.md) maps requirements, tests and limitations. Previous output decisions have no authority over the new package.
+
 ## Development status
 
 The first source snapshot covers 196 reviewed records. See [screening decisions](research/closure.md) and the [operation register](docs/interpretation.md). Protected adoption is complete. See [governance and decisions](docs/governance.md), the [research protocol](research/protocol.md), [evidence inventory](research/inventory.md) and [separate synthetic checks](docs/fixtures.md). Independent admission does not authorize publication.

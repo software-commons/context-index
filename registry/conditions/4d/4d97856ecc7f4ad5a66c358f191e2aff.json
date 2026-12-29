@@ -1,0 +1,39 @@
+{
+  "claim_sha256": "384f34b5eec872d5fc5471e46587609095fa49075f2f204faa6c77beb4f9968d",
+  "groups": {},
+  "manual": "Copying sample only. Eye video group overlap unresolved. No inference of everyday access or disability.",
+  "measures": {
+    "lcd": {
+      "high": 24,
+      "low": 24,
+      "uncertain": [],
+      "unit": "inches"
+    },
+    "session-duration": {
+      "high": 30,
+      "low": 30,
+      "uncertain": [],
+      "unit": "minutes"
+    },
+    "sessions": {
+      "high": 2,
+      "low": 2,
+      "uncertain": [],
+      "unit": "count"
+    }
+  },
+  "no": [],
+  "observed": [
+    "infrared-webcam-above-lcd",
+    "separate-days",
+    "practice-then-timed-copying",
+    "lcd",
+    "sessions",
+    "session-duration"
+  ],
+  "yes": [
+    "infrared-webcam-above-lcd",
+    "separate-days",
+    "practice-then-timed-copying"
+  ]
+}

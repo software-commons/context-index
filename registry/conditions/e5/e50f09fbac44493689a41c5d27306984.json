@@ -1,0 +1,63 @@
+{
+  "claim_sha256": "fab242548b1454e2f4821c7617697efb47258b7df88753008dd14f9f5f9760bb",
+  "groups": {
+    "men-large": [
+      "any",
+      "men-right-middle-length",
+      "men-right-pip-breadth"
+    ],
+    "women-small": [
+      "any",
+      "women-right-middle-length",
+      "women-right-pip-breadth"
+    ]
+  },
+  "legacy": {},
+  "manual": "Choose group explicitly. Equality for the women’s group disputed. No numeric experience floor. Size and group confounded.",
+  "measures": {
+    "age": {
+      "high": 65,
+      "low": 18,
+      "uncertain": [],
+      "unit": "years"
+    },
+    "men-right-middle-length": {
+      "high": null,
+      "low": 837,
+      "uncertain": [],
+      "unit": "hundredth-cm"
+    },
+    "men-right-pip-breadth": {
+      "high": null,
+      "low": 224,
+      "uncertain": [],
+      "unit": "hundredth-cm"
+    },
+    "women-right-middle-length": {
+      "high": 770,
+      "low": 1,
+      "uncertain": [
+        771
+      ],
+      "unit": "hundredth-cm"
+    },
+    "women-right-pip-breadth": {
+      "high": 192,
+      "low": 1,
+      "uncertain": [
+        193
+      ],
+      "unit": "hundredth-cm"
+    }
+  },
+  "no": [
+    "upper-extremity-symptoms"
+  ],
+  "observed": [
+    "experienced-touch-typist"
+  ],
+  "pair": "protocol-6-access",
+  "yes": [
+    "experienced-touch-typist"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "claim_sha256": "aecdcff53f08bbee8fac5de6e52b9668416efe209d1817024203ab3b6c18aacd",
+  "groups": {
+    "field-setup": [
+      "all",
+      "field-pceye-mini-is4-surface",
+      "retained-prediction"
+    ],
+    "laboratory-setup": [
+      "all",
+      "laboratory-i16",
+      "cleared-prediction"
+    ]
+  },
+  "manual": "Cognitive criterion lacks test or cutoff. No daily minimum. Distinct participants and coupled apparatus conditions preclude crossing settings. Software identity disputed.",
+  "measures": {},
+  "no": [],
+  "observed": [
+    "laboratory-i16",
+    "cleared-prediction",
+    "field-pceye-mini-is4-surface",
+    "retained-prediction"
+  ],
+  "yes": [
+    "laboratory-i16",
+    "cleared-prediction",
+    "field-pceye-mini-is4-surface",
+    "retained-prediction"
+  ]
+}

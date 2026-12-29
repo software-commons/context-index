@@ -1,0 +1,29 @@
+{
+  "claim_sha256": "02b89bea4c3ce44977faead9e254772f3b128c5fcb21105e0eb041a8618a2340",
+  "groups": {},
+  "manual": "January–June 2021 cohort. Italian wording ambiguous. Overlapping frequency bands at 3 and 5 cannot assign unique group. Use times per week, never days. No diagnosis inferred.",
+  "measures": {
+    "recruitment": {
+      "high": 20210630,
+      "low": 20210101,
+      "uncertain": [],
+      "unit": "YYYYMMDD"
+    }
+  },
+  "no": [],
+  "observed": [
+    "participating-italian-center",
+    "supervised-copying",
+    "pc-qwerty",
+    "own-touchscreen-smartphone",
+    "two-thumbs",
+    "recruitment"
+  ],
+  "yes": [
+    "participating-italian-center",
+    "supervised-copying",
+    "pc-qwerty",
+    "own-touchscreen-smartphone",
+    "two-thumbs"
+  ]
+}

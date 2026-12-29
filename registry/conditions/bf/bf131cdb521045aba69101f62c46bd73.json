@@ -1,0 +1,16 @@
+{
+  "claim_sha256": "98269fe08e77a31af42ccfca2e11cbac2d6ab440a14148bb1fd3855b1875f855",
+  "groups": {},
+  "legacy": {
+    "assistive": "eye-gaze-AAC"
+  },
+  "manual": "Cognitive criterion lacks test or cutoff. No daily minimum. Distinct participants and coupled apparatus conditions preclude crossing settings. Software identity disputed.",
+  "measures": {},
+  "no": [],
+  "observed": [],
+  "pair": "study-3",
+  "yes": [
+    "eye-gaze-aac-experience",
+    "everyday-eye-tracking-communication"
+  ]
+}

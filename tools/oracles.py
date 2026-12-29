@@ -21,7 +21,8 @@ def cases(doc, keys):
     out = []
     pos, neg, edge, clash = "positive", "negative", "boundary", "conflict"
 
-    def record(name, case, value, **inputs):
+    def record(name, case, expected, **inputs):
+        value = expected
         status = "unresolved" if value is None or name in ("lookup", "bands") else "unqualified"
         expect = {"status": status}
         if name == "lookup":
@@ -45,7 +46,9 @@ def cases(doc, keys):
         values = dict(kind="size", scheme=scheme, code=code, edition="2017", basis=BASIS,
                       frame=FRAME, minimum=lo, maximum=hi, open=hi is None, active=True,
                       aggregate=False, device=None, setting=None, geography=None, assistive=None,
-                      days=None, speed=None, effective=None, undecided=None)
+                      days=None, speed=None, effective=None, undecided=None,
+                      owner="Census", plan=None, exclusions=False, unknownText=None,
+                      yes=[], no=[], metrics=[], either=[], both=[], codes=[], codeFields=[], available=[], withheld=[])
         row = dict(id=uid, label=label, links=[], evidence=[uid], aliases=sorted([key, alias, code]),
                    facts={k: dict(value=v, evidence=[uid]) for k, v in values.items()})
         record("lookup", case, row, id={pos: uid, neg: key, edge: key.lower(), clash: alias}[case])
@@ -164,4 +167,6 @@ def cases(doc, keys):
         (edge, "ci01-delay", 20180118, True), (clash, "ci01-original", 20170321, None),
     ]:
         record("effective", case, result, id=keys[target], day=day)
+    from additional import examples
+    examples(record, keys)
     return out

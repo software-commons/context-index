@@ -1,0 +1,15 @@
+{
+  "claim_sha256": "e035268bb8e415347ae61dfdae419a4bdd45b2591238bbe45052d9cebeba55cd",
+  "groups": {},
+  "manual": "Experiment 1 only. Pool and measured 16.4–109.8 WPM descriptive. Separate Dvorak experiment. No measured recruitment floor.",
+  "measures": {},
+  "no": [],
+  "observed": [
+    "experiment-1",
+    "qwerty-free-recall-then-test"
+  ],
+  "yes": [
+    "experiment-1",
+    "qwerty-free-recall-then-test"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "claim_sha256": "51053983efdf247a394ff9aed9050fbe1477b9f53b60b61c16fdb32c9fe0171b",
+  "groups": {
+    "history": [
+      "all",
+      "speech-impairment-history",
+      "motor-impairment-history"
+    ]
+  },
+  "legacy": {},
+  "manual": "Reported characteristics only. No transfer to untested populations. Order and familiarity limit comparisons.",
+  "measures": {},
+  "no": [
+    "speech-impairment-history",
+    "motor-impairment-history"
+  ],
+  "observed": [
+    "reported-english-proficiency",
+    "qwerty-familiar",
+    "speech-impairment-history",
+    "motor-impairment-history"
+  ],
+  "pair": "protocol-77-access",
+  "yes": [
+    "reported-english-proficiency",
+    "qwerty-familiar"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "claim_sha256": "b4ebe253f7ca6c3e1bf1b3aa9a56150dcf0b470e65fd9c381689a55bd7bc19b5",
+  "groups": {
+    "activity": [
+      "any",
+      "creation",
+      "operation"
+    ],
+    "agency-activity": [
+      "all",
+      "covered-federal-agency",
+      "activity"
+    ],
+    "bounded-route": [
+      "all",
+      "agency-activity",
+      "exceptions-reviewed-and-cleared"
+    ],
+    "creation": [
+      "any",
+      "develop",
+      "procure"
+    ],
+    "operation": [
+      "any",
+      "maintain",
+      "use"
+    ],
+    "trigger": [
+      "all",
+      "e204-unaddressed-by-chapters-4-and-5",
+      "visual-mode"
+    ]
+  },
+  "manual": "Historical scope only. Agency coverage, exceptions and equivalent facilitation need separate evidence. Activity alternatives are disjunctive. Test trigger and qualifying option separately. E101.2 or exceptions may change assessment.",
+  "measures": {
+    "compliance": {
+      "high": null,
+      "low": 20180118,
+      "uncertain": [],
+      "unit": "YYYYMMDD"
+    }
+  },
+  "no": [],
+  "observed": [],
+  "yes": [
+    "covered-federal-agency",
+    "develop",
+    "procure",
+    "maintain",
+    "use",
+    "e204-unaddressed-by-chapters-4-and-5",
+    "visual-mode",
+    "vision-free-mode",
+    "exceptions-reviewed-and-cleared"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "claim_sha256": "1afded592c184f0c65d8af91748c0448df16518790748821c7319efed1b01f4b",
+  "groups": {},
+  "legacy": {},
+  "manual": "Observed uncovered 41.5–119.1 WPM descriptive. Recruitment channel unresolved. No split requirement.",
+  "measures": {
+    "self-reported-ability": {
+      "high": null,
+      "low": 40,
+      "uncertain": [],
+      "unit": "wpm"
+    }
+  },
+  "no": [],
+  "observed": [],
+  "pair": "protocol-69-access",
+  "yes": [
+    "formal-training"
+  ]
+}

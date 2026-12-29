@@ -1,0 +1,31 @@
+{
+  "claim_sha256": "db505d90525c181eb6edea67deba4e653f550c5f0d887085ddd832e05e63c3e7",
+  "groups": {},
+  "legacy": {
+    "device": "modified-GTU-0077",
+    "setting": "laboratory"
+  },
+  "manual": "Numerical all-day duration and assistive status unspecified. Practice and test devices differ. Channels describe sampling only.",
+  "measures": {
+    "conditions": {
+      "high": 7,
+      "low": 7,
+      "uncertain": [],
+      "unit": "count"
+    }
+  },
+  "no": [],
+  "observed": [
+    "modified-gtu-0077",
+    "laboratory",
+    "two-wrist-supports",
+    "extended-opening",
+    "conditions"
+  ],
+  "yes": [
+    "modified-gtu-0077",
+    "laboratory",
+    "two-wrist-supports",
+    "extended-opening"
+  ]
+}

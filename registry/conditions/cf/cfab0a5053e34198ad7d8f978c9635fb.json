@@ -1,0 +1,25 @@
+{
+  "claim_sha256": "09826bded9f15d04a850d5fed3af557f6cef61984ff6359e1e3c28df4896af45",
+  "groups": {},
+  "manual": "Reported characteristics only. No transfer to untested populations. Order and familiarity limit comparisons.",
+  "measures": {
+    "sessions": {
+      "high": 9,
+      "low": 9,
+      "uncertain": [],
+      "unit": "count"
+    }
+  },
+  "no": [],
+  "observed": [
+    "alternative-access",
+    "qwerty-reference-last",
+    "separate-sessions",
+    "sessions"
+  ],
+  "yes": [
+    "alternative-access",
+    "qwerty-reference-last",
+    "separate-sessions"
+  ]
+}

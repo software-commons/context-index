@@ -1,0 +1,26 @@
+{
+  "claim_sha256": "9eeefb852b276b3f62d663f38ba6250ed84828f6f037d053e05b7ccdfe23e17d",
+  "groups": {},
+  "legacy": {
+    "setting": "laboratory"
+  },
+  "manual": "Choose group explicitly. Equality for the women’s group disputed. No numeric experience floor. Size and group confounded.",
+  "measures": {
+    "spacing-conditions": {
+      "high": 5,
+      "low": 5,
+      "uncertain": [],
+      "unit": "count"
+    }
+  },
+  "no": [],
+  "observed": [
+    "laboratory",
+    "vertical-spacing",
+    "spacing-conditions"
+  ],
+  "yes": [
+    "laboratory",
+    "vertical-spacing"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "claim_sha256": "1a0ef0ff402f1776e869e79b19f968a5f6556ec99b452d1e3487c4f91120f8ab",
+  "codes": {
+    "STATE": "06",
+    "STATENS": "01779778",
+    "STUSAB": "CA"
+  },
+  "groups": {},
+  "legacy": {
+    "geography": "US-CA"
+  },
+  "manual": "Field-specific code identity only. No inference about residence, employer, work location or jurisdiction.",
+  "measures": {},
+  "no": [],
+  "observed": [],
+  "yes": [
+    "STATE-06",
+    "STUSAB-CA",
+    "STATENS-01779778"
+  ]
+}

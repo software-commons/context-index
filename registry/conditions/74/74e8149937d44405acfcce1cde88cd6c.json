@@ -1,0 +1,42 @@
+{
+  "claim_sha256": "3c13aaa468c26a29364f05365092859c374368e950d744698a2c4bcd2208cd94",
+  "groups": {
+    "performance": [
+      "all",
+      "touch-ability",
+      "errors"
+    ]
+  },
+  "legacy": {},
+  "manual": "Age describes sample. Recruitment and overlap unknown. Do not pool with adjacent study.",
+  "measures": {
+    "age": {
+      "high": 49,
+      "low": 21,
+      "uncertain": [],
+      "unit": "years"
+    },
+    "errors": {
+      "high": 500,
+      "low": 0,
+      "uncertain": [],
+      "unit": "basis-points"
+    },
+    "touch-ability": {
+      "high": null,
+      "low": 45,
+      "uncertain": [],
+      "unit": "wpm"
+    }
+  },
+  "no": [
+    "past-upper-extremity-disorder"
+  ],
+  "observed": [
+    "age"
+  ],
+  "pair": "protocol-18-access",
+  "yes": [
+    "touch-typist"
+  ]
+}

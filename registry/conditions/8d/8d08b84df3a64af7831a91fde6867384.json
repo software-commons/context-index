@@ -1,0 +1,62 @@
+{
+  "claim_sha256": "f3232c0392c185c31fccc762cb427a56b8039ed8687785716431bf4bcaf1d86f",
+  "groups": {
+    "exclusions-clear": [
+      "all",
+      "screening",
+      "medication"
+    ],
+    "injuries": [
+      "all",
+      "severe-hand-injury",
+      "severe-wrist-injury"
+    ],
+    "medication": [
+      "all",
+      "arthritis",
+      "anti-inflammatory-use"
+    ],
+    "screening": [
+      "all",
+      "injuries",
+      "signs"
+    ],
+    "signs": [
+      "all",
+      "median-nerve-symptoms",
+      "work-related-musculoskeletal-signs"
+    ]
+  },
+  "legacy": {},
+  "manual": "Phalen and/or Tinel logic ambiguous. Questionnaire is a procedure. Standard keyboard exposure differs from split experience. Recruitment unclear.",
+  "measures": {
+    "standard-use": {
+      "high": null,
+      "low": 20,
+      "uncertain": [],
+      "unit": "hours-per-week"
+    },
+    "ten-digit-touch-speed": {
+      "high": null,
+      "low": 45,
+      "uncertain": [],
+      "unit": "wpm"
+    }
+  },
+  "no": [
+    "median-nerve-symptoms",
+    "work-related-musculoskeletal-signs",
+    "severe-hand-injury",
+    "severe-wrist-injury",
+    "arthritis",
+    "anti-inflammatory-use"
+  ],
+  "observed": [
+    "nordic-questionnaire"
+  ],
+  "pair": "protocol-13-access",
+  "yes": [
+    "ten-digit-touch",
+    "nordic-questionnaire"
+  ]
+}

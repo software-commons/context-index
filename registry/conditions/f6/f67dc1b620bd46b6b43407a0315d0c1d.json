@@ -1,0 +1,17 @@
+{
+  "claim_sha256": "8d40d9869f65b1a037cc6740b6244d9cd55cb846ebc8885cf90931c6ba230ad7",
+  "groups": {},
+  "legacy": {},
+  "manual": "Trial eligibility unknown. Two new participants and data reused from a third.",
+  "measures": {},
+  "no": [],
+  "observed": [
+    "braingate2-participation",
+    "new-session-contributor"
+  ],
+  "pair": "protocol-34-access",
+  "yes": [
+    "braingate2-participation",
+    "new-session-contributor"
+  ]
+}

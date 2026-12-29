@@ -1,0 +1,46 @@
+{
+  "claim_sha256": "f7ff3affb11c1e1325f9e807e4dbb542de9690c7362da52ceca8bf23bf4c3956",
+  "groups": {
+    "large": [
+      "any",
+      "middle-length",
+      "pip-breadth"
+    ]
+  },
+  "legacy": {},
+  "manual": "Part 1 only. Recruitment channels descriptive. Do not substitute symptoms for reported disorders. Split use unreported.",
+  "measures": {
+    "age": {
+      "high": 65,
+      "low": 18,
+      "uncertain": [],
+      "unit": "years"
+    },
+    "middle-length": {
+      "high": null,
+      "low": 870,
+      "uncertain": [],
+      "unit": "hundredth-cm"
+    },
+    "pip-breadth": {
+      "high": null,
+      "low": 230,
+      "uncertain": [],
+      "unit": "hundredth-cm"
+    },
+    "touch-ability": {
+      "high": null,
+      "low": 30,
+      "uncertain": [],
+      "unit": "wpm"
+    }
+  },
+  "no": [
+    "reported-current-upper-extremity-musculoskeletal-disorder"
+  ],
+  "observed": [],
+  "pair": "protocol-8-access",
+  "yes": [
+    "men-group"
+  ]
+}

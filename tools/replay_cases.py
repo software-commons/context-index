@@ -18,6 +18,9 @@ for case in cases:
             or result["status"] != expected["status"]
             or digest(encode(result["value"])) != expected.get("sha256", digest(encode(expected.get("value"))))):
         raise SystemExit(f"Unexpected result {name}")
-if len(cases) != 84 or len(set(case["operation"] for case in cases)) != 18:
+operations = reader.describe()["operations"]
+if (len(cases) != sum(len(r["receipts"]) for r in ledger["operations"].values())
+        or {c["operation"] for c in cases} != set(operations)
+        or digest(encode(cases)) != ledger["artifacts"]["knowledge/cases.json"]):
     raise SystemExit("Incomplete examples")
-print("84 cases across 18 operations reproduced without publication approval.")
+print(f"{len(cases)} cases across {len(operations)} operations reproduced without publication approval.")
