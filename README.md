@@ -18,7 +18,7 @@ Keep dated snapshots and current.json under registry/coverage/. Record methods i
 
 ## Purpose
 
-Describe who does the work and where evidence applies. This domain merits independent stewardship because its identities, evidence, revisions, and maintenance cadence differ from those of its neighbors. A completed index should let a reader identify the relevant subject, distinguish its variants and conditions, trace its evidence, and understand where the answer is unknown. Software Commons can reuse that reference across domains; engineers can use it to make decisions without conflating different meanings or contexts.
+Describe who does the work and where evidence applies. This domain merits independent stewardship because its identities, evidence, revisions, and maintenance cadence differ from those of its neighbors. A completed index should let a reader identify the relevant subject, distinguish its variants and conditions, trace its evidence, and understand where the answer is unknown.
 
 ## Information coverage
 
@@ -31,45 +31,12 @@ These are illustrative modeling examples, not qualified research findings:
 - A classification revision that splits one occupation into two retains an ambiguous crosswalk until evidence resolves it.
 - Two overlapping professional populations cannot be added to estimate distinct users without accounting for overlap.
 
-## Scope and ownership boundaries
+## Scope limits
 
-Reference external classifications at exact editions. Keep customer details, budget limits and local policies in private scenarios. No worldwide legal or business directory. References to entities governed elsewhere should identify the owner and immutable release or revision; they do not transfer authority. Distinguish an external source citation from a cross-index data dependency.
+Reference classifications at exact editions. Keep customer details, budgets and local policies private. Exclude worldwide legal and business directories.
 
-## Dependencies
-
-Required inputs apply to the named cross-index output at the proposed scope, not to all independent research. Conditional inputs become necessary for the specific assertion or question that activates them. An external source can be consulted without requiring a Commons release.
-
-### Required upstream data
-
-None.
-
-### Conditional upstream data
-
-None.
-
-### Independent external evidence
-
-Versioned classification publishers, occupational surveys, scope documents and official applicability sources.
-
-### Direct downstream consumers
-
-- [workflow-index](https://github.com/software-commons/workflow-index) — role and sector bindings.
-- [workload-index](https://github.com/software-commons/workload-index) — population and organization context.
-- [observation-index](https://github.com/software-commons/observation-index) — cohort and geographic scope.
-- [software-atlas](https://github.com/software-commons/software-atlas) — population and applicability.
+[Software Commons knowledge architecture](https://github.com/software-commons/.github/blob/main/docs/KNOWLEDGE_ARCHITECTURE.md)
 
 ## Evidence and methodology
 
 Use the [admission and screening register](research/closure.md), [operation register](docs/interpretation.md), [selection](sces/publication.json) and [candidate ledger](qualification/candidate.json) together. See [governance](docs/governance.md) for policy revisions. A successful build does not authorize a release.
-
-## Relationship to Software Atlas
-
-[Software Atlas](https://github.com/software-commons/software-atlas) is intended to use independently versioned knowledge to compare existing alternatives and evaluate opportunities for improvement. For example, a classification revision that splits one occupation into two retains an ambiguous crosswalk until evidence resolves it. Atlas would combine the applicable evidence with a user's requirements and scenario, retaining uncertainty rather than treating this example as a finding.
-
-## Related repositories
-
-- [workflow-index](https://github.com/software-commons/workflow-index) — Represent how work gets done and which combinations of abilities can achieve it.
-- [workload-index](https://github.com/software-commons/workload-index) — Specify how much work, of what mix, must be handled under which conditions.
-- [observation-index](https://github.com/software-commons/observation-index) — Preserve comparable observations about demand, supply and actual outcomes over time.
-- [software-atlas](https://github.com/software-commons/software-atlas) — Help managers choose an intervention and developers judge the incremental value of a proposed project.
-- [Software Commons governance](https://github.com/software-commons/.github) — shared mission, policies and standards.
