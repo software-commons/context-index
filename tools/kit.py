@@ -78,7 +78,7 @@ def package(standard, baseline, wheel, output):
             content[f"contracts/{pin}/{name}"] = git(repo, "show", f"{pin}:{name}")
     content["reader/" + wheel.name] = read_wheel(wheel, ENGINE)
     content["BUILD.txt"] = (
-        "Context Index 1.0.0 RC3 with rules 1.1.0 only. Read docs/release.md before use.\n"
+        "ON HOLD. Context Index 1.0.0 RC3, rules 1.1.0. Historical replay only. Read docs/release.md.\n"
         f"Git tree {git(ROOT, 'rev-parse', 'HEAD^{tree}').decode().strip()}\n"
         f"Reader source software-commons/commons-engine at {ENGINE}\n"
         "Unmodified shared schemas under contracts/ from software-commons/.github at the named commits.\n"

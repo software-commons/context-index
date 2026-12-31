@@ -30,6 +30,8 @@ class DecisionTests(unittest.TestCase):
         self.file.write_bytes(b"example credits")
         (self.root / "qualification").mkdir()
         self.state = dict(identity=dict(source="fixture"), policy="example", published=False,
+                          selection=digest(b"fixture"),
+                          bindings={"fixture": {"claim": {"kind": "claim", "id": "c-fixture", "revision": 1}}},
                           earliest_recheck=(self.now + timedelta(days=1)).isoformat(),
                           artifacts={self.credit: digest(self.file.read_bytes())})
         self.prepare()
@@ -55,6 +57,39 @@ class DecisionTests(unittest.TestCase):
 
     def check(self, raw):
         return decision.check(self.root, raw, digest(raw), self.archive)
+
+    def test_held_selection_and_each_unresolved_binding(self):
+        root = Path(__file__).resolve().parents[1]
+        state = json.loads((root / self.ledger).read_bytes())
+        self.assertEqual(state["selection"], decision.HELD_SELECTION)
+        self.assertEqual(len(decision.HELD_CLAIMS), 2)
+        with self.assertRaisesRegex(ValueError, "on hold"):
+            decision.check_selected_revisions(state)
+        self.state["selection"] = decision.HELD_SELECTION
+        self.prepare()
+        with self.assertRaisesRegex(ValueError, "on hold"):
+            self.check(self.fixture())
+        self.state["selection"] = digest(b"another selection")
+        for name, rev in sorted(decision.HELD_CLAIMS):
+            key = name[2:]
+            ref = state["bindings"][key]["claim"]
+            self.assertEqual(ref, {"kind": "claim", "id": name, "revision": rev})
+            self.state["bindings"] = {key: {"claim": ref}}
+            self.prepare()
+            for role in ("scientific", "technical"):
+                with self.subTest(claim=name, role=role), self.assertRaisesRegex(ValueError, "protocol 75"):
+                    self.check(self.fixture(role=role))
+
+    def test_invalid_selection_references(self):
+        for value in (None, False, " ", "?" * 64, "A" * 64):
+            with self.subTest(selection=value), self.assertRaises(ValueError):
+                decision.check_selected_revisions(dict(self.state, selection=value))
+        ref = self.state["bindings"]["fixture"]["claim"]
+        for value in (None, {}, [], {"fixture": None}, {"fixture": {}},
+                      {"alias": {"claim": ref}}, {"fixture": {"claim": dict(ref, kind="source")}},
+                      *({"fixture": {"claim": dict(ref, revision=bad)}} for bad in (1.0, True, "1", None, -1, 0))):
+            with self.subTest(bindings=value), self.assertRaises(ValueError):
+                decision.check_selected_revisions(dict(self.state, bindings=value))
 
     def test_matching_records(self):
         technical = self.check(self.fixture())

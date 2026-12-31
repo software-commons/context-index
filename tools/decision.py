@@ -13,6 +13,35 @@ from zipfile import BadZipFile, ZipFile
 LEDGER = "qualification/candidate.json"
 
 
+# Keep the original release and exact affected revisions available for replay only.
+# Repackaging the files cannot resolve an evidence question.
+HELD_SELECTION = "b41609d78422024507f819bade5cce9953c0b73e102761e6d04dd9c2022c6642"
+HELD_CLAIMS = {
+    ("c-01ffccc39d7648aca4b105d143bccf7a", 1),
+    ("c-173be7bfe4a64c528c59f5a0d3eeaf65", 1),
+}
+
+
+def check_selected_revisions(state):
+    """A new selection must omit or replace both disputed protocol 75 revisions."""
+    selection = state.get("selection")
+    bindings = state.get("bindings")
+    if (not isinstance(selection, str) or len(selection) != 64
+            or any(c not in "0123456789abcdef" for c in selection)
+            or not isinstance(bindings, dict) or not bindings):
+        raise ValueError("Missing or invalid candidate selection")
+    if selection == HELD_SELECTION:
+        raise ValueError("Context 1.0.0 is on hold for protocol 75 review")
+    for uid, binding in bindings.items():
+        claim = binding.get("claim") if isinstance(binding, dict) else None
+        if (not isinstance(claim, dict) or claim.get("kind") != "claim"
+                or claim.get("id") != "c-" + uid
+                or type(claim.get("revision")) is not int or claim["revision"] < 1):
+            raise ValueError("Invalid candidate claim reference")
+        if (claim["id"], claim["revision"]) in HELD_CLAIMS:
+            raise ValueError("Unresolved protocol 75 review in candidate selection")
+
+
 def digest(data):
     return hashlib.sha256(data).hexdigest()
 
@@ -77,6 +106,7 @@ def check(root, raw, pin, archive):
     review = json.loads(raw, object_pairs_hook=unique_fields)
     ledger = (root / LEDGER).read_bytes()
     state = json.loads(ledger, object_pairs_hook=unique_fields)
+    check_selected_revisions(state)
     execution_key(review["execution"])
     if (review["decision"] != "pass" or review["published"] is not False
             or review["role"] not in ("technical", "scientific")

@@ -1,10 +1,15 @@
 # Context Index 1.0.0 candidate
 
-Use this edition for evaluation and historical comparison. No publication authorization accompanies these files. A true predicate is only a scoped result. Preserve unresolved conditions and the approval state returned by the interpreter.
+**On hold for protocol 75.** Use this edition for historical comparison only.
+See the [affected records and replacement steps](../research/protocol-75-review.md).
+The review checker rejects this selection and both affected claim revisions
+even when the archive and external record digests match. Earlier offline
+copies predate this hold. The instructions below describe the historical
+build and the checks required for a replacement. No publication authorization accompanies these files. A true predicate is only a scoped result. Preserve unresolved conditions and the approval state returned by the interpreter.
 
 ## Third candidate · explainable client
 
-This package supersedes both prior candidates for evaluation. It retains the RC2 knowledge, cases, interpreter and frozen evidence. The client, comparison receipts, tests and audit register changed. Use the new archive and ledger digests together with two fresh external decisions. Neither earlier decision applies. No tag, release or current authority accompanies RC3.
+This package supersedes both prior candidates for evaluation. It retains the RC2 knowledge, cases, interpreter and frozen evidence. The client, comparison receipts, tests and audit register changed. Historical decisions do not resolve the current hold. Neither earlier decision applies. No tag, release or current authority accompanies RC3.
 
 | Historical package | Protected main | Archive SHA-256 |
 | --- | --- | --- |
@@ -34,7 +39,7 @@ python -I -B replay_cases.py
 
 The first command checks file integrity only. The examples return evidence, reasons and pre-approval status. A blank condition cannot prove exclusion. For the same old developer profile retain both successor candidates. The unchanged actuary code still belongs to a different edition. Keep a separate business function, organization address, work location, language, locale and population in the caller. The example's choices are illustrative.
 
-## Rebuild and qualify in a full Git checkout
+## Reproduce historical qualification in a full Git checkout
 
 Use the exact policy, standard and reader commits in AGENTS.md and docs/governance.md. Keep the policy Git checkout at ../baseline, the organization standard at ../standard and the engine source at ../reader. Use Python 3.12 with the pinned SCES requirements, setuptools 80.9.0, wheel 0.45.1 and the reader installed with no build isolation. Run these commands at the repository root with clean output directories outside the checkout. Git history is required for the full SCES check. The offline archive does not replace it.
 
@@ -71,7 +76,7 @@ The delivery note identifies the decision digests received from separate reviewe
 
 Use distinct scientific and technical execution IDs. Enter each as a nonblank string without control characters or surrounding whitespace. Alternative spellings of a UUID identify one execution. Do not use a nil UUID or malformed UUID URN. Other IDs are compared exactly, including case. Authenticate the underlying executions and their independence separately. Different labels alone cannot establish independent review. Use a completion time with a time zone accepted by Python datetime.fromisoformat. Use unique JSON keys throughout each record. Both reviewers must name the same archive and the same candidate ledger. The verifier compares the embedded ledger and every artifact it lists, including [attribution](../ATTRIBUTION.md), with this checkout. A matching archive digest and a matching checkout digest alone cannot establish that they belong together.
 
-Keep the previous kit, ledger and decisions together for replay under their original controls. This ledger adds the attribution file and covers the revised verifier, tests and instructions. Obtain fresh decisions for the rebuilt kit. The separate archive inventory, evidence checks, reader verification and current authorization checks still apply.
+Keep the previous kit, ledger and decisions together for replay under their original controls. This ledger adds the attribution file and covers the revised verifier, tests and instructions. Obtain fresh decisions after correcting and replacing the selection. The separate archive inventory, evidence checks, reader verification and current authorization checks still apply.
 
 ## Archive rebuild
 
