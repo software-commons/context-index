@@ -67,7 +67,11 @@ Original code is Apache-2.0. Original data and documentation are CC BY 4.0. See 
 
 ## Verify independent records
 
-The delivery note identifies the decision digests received from separate reviewer executions. From the checkout run python -B tools/decision.py KIT SCIENTIFIC_JSON SCIENTIFIC_PIN TECHNICAL_JSON TECHNICAL_PIN using pins received independently of the dataset. This checks the review scope, artifact ledger and archive against those records. It cannot authenticate an arbitrary digest, establish an absence of later revocations or activate publication. Keep the decision files outside the package.
+The delivery note identifies the decision digests received from separate reviewer executions. From the checkout run python -B tools/decision.py KIT SCIENTIFIC_JSON SCIENTIFIC_PIN TECHNICAL_JSON TECHNICAL_PIN using pins received independently of the dataset. This checks each review digest, its role and execution ID, the pass decision and unpublished state, source, policy, ledger and archive digests, completion time and the ledger's recheck deadline. Independently verify the full review scope and limitations, validity, reader, archive inventory, current authorization and revocations. The command cannot authenticate a digest or activate publication. Keep the decision files outside the package.
+
+Use distinct scientific and technical execution IDs. Enter each as a nonblank string without control characters or surrounding whitespace. Alternative spellings of a UUID identify one execution. Do not use a nil UUID or malformed UUID URN. Other IDs are compared exactly, including case. Authenticate the underlying executions and their independence separately. Different labels alone cannot establish independent review. Use a completion time with a time zone accepted by Python datetime.fromisoformat. Use unique JSON keys throughout each record. Both reviewers must name the same archive and the same candidate ledger. The verifier compares the embedded ledger and every artifact it lists, including [attribution](../ATTRIBUTION.md), with this checkout. A matching archive digest and a matching checkout digest alone cannot establish that they belong together.
+
+Keep the previous kit, ledger and decisions together for replay under their original controls. This ledger adds the attribution file and covers the revised verifier, tests and instructions. Obtain fresh decisions for the rebuilt kit. The separate archive inventory, evidence checks, reader verification and current authorization checks still apply.
 
 ## Archive rebuild
 
