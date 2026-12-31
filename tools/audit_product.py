@@ -75,7 +75,7 @@ def ledger(root):
     if set(operations) != set(reader.describe()["operations"]):
         raise ValueError("Missing operation receipts")
     paths = [root / name for name in ("sces/publication.json", "sces/adoption.json",
-             "registry/coverage/current.json", "LICENSE", "NOTICE", "AGENTS.md", "README.md")]
+             "registry/coverage/current.json", "LICENSE", "NOTICE", "ATTRIBUTION.md", "AGENTS.md", "README.md")]
     for folder in [package, report_dir, root / "registry/conditions", root / "schemas/domain", root / "docs", root / "LICENSES",
                    root / ".github/workflows", root / "tools", root / "tests", root / "research"]:
         paths.extend(p for p in folder.rglob("*") if p.is_file() and "__pycache__" not in p.parts)
