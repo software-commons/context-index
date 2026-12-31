@@ -1,5 +1,10 @@
 # Context Index
 
+**Context 1.0.0 is on hold.** Use the selected files for historical
+replay only. Two protocol 75 checklists overstate the uncertainty about
+experience. Read the [review and affected records](research/protocol-75-review.md)
+before using the examples. The proposed revisions are outside the selection.
+
 Context Index describes who is represented, which conditions were documented and what remains unknown. The 1.0.0 candidate includes [full records](knowledge/context.json), [executable knowledge](knowledge/knowledge.json), [reference cases](knowledge/cases.json) and [offline instructions](docs/release.md). Publication and current trust require a separate external decision.
 
 ## Applicability review
